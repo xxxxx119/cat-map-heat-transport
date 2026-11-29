@@ -1,5 +1,7 @@
 # Reproduction guide — public edition
 
+> **Frozen-version verification:** For the original public-v1 file manifest, use the [versioned Zenodo archive](https://doi.org/10.5281/zenodo.24657701) or [the exact 334-file GitHub commit](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6), rather than a later live main checkout. The historical manifest and SHA-256 list remain unchanged. Later citation/navigation edits to `CITATION.cff`, `README_JP.md`, `PUBLICATION.md`, and `REPRODUCE.md` are outside that original snapshot. The original fixed proof and Lean files are unchanged.
+
 This edition preserves the project sources and inherited verification evidence. The original complete source-build archive included external package ZIPs, generated ProofWidgets assets, a large raw checker export, and internal run logs. They are not redistributed in this public edition. **An independent full rebuild requires acquiring the pinned dependencies and generated assets; it has not been run for this edition.**
 
 ## 1. Inspect and verify the public files

@@ -1,5 +1,9 @@
 # A dynamic law of large numbers for heat transport under cat-map forcing
 
+**Versioned preprint on Zenodo:** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [Record](https://zenodo.org/records/24657701). Published 30 November 2026, version `public-v1`, creator `xxxxx119` (no affiliation listed). The DOI identifies the fixed 334-file snapshot at [commit `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6), not subsequent changes to the live branch. Independent expert review and priority assessment remain pending.
+
+**Citation:** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701
+
 **Language / 言語:** English (this page) · [日本語で読む](PUBLICATION_JP.md) · [研究概要の全文日本語訳](summary/Japanese_Summary.md)
 
 **H2PATH — preliminary research record.** Mathematical manuscript fixed on 26 November 2026 (submission v3). Independent expert review and priority assessment are pending. This is not a claim of peer-reviewed correctness, an unconditional Lean proof of the final cat theorem, or world-first priority.

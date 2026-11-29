@@ -1,5 +1,11 @@
 # H2PATH — public research archive v1
 
+**Versioned preprint on Zenodo:** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [Record](https://zenodo.org/records/24657701). Published 30 November 2026, version `public-v1`, creator `xxxxx119` (no affiliation listed). The DOI identifies the fixed 334-file snapshot at [commit `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6), not subsequent changes to the live branch. Independent expert review and priority assessment remain pending.
+
+**Citation:** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701
+
+The DOI archives the original snapshot; later citation and navigation changes are not part of it. The frozen manifest applies to that snapshot.
+
 **Preliminary research record, independent expert review and priority assessment pending.** This edition is based on the frozen 26 November 2026 H2PATH proof and the v3 expert-review submission. It does not assert peer-reviewed correctness, unconditional Lean formalization of the cat theorem, or world-first priority.
 
 ## Read the research

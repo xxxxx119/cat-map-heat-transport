@@ -1,5 +1,7 @@
 # 再現手順 — 公開版
 
+> **固定版の照合：** 元のpublic-v1のmanifestを検査する場合は、後続のmainブランチではなく、[Zenodoの固定版](https://doi.org/10.5281/zenodo.24657701) または [334ファイルの固定コミット](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6) を使用する。過去のmanifestとSHA-256一覧は変更しない。後日追加した引用・案内情報により、`CITATION.cff`、`README_JP.md`、`PUBLICATION.md`、`REPRODUCE.md` は元の固定版と異なる。元の数学原稿・Leanファイルは変更していない。
+
 [英語原文](REPRODUCE.md)
 
 この版はプロジェクトのソースと継承した検証証拠を保全する。元の完全ソースビルド用アーカイブには、外部パッケージZIP、生成済みProofWidgets資産、大容量のraw checker export、内部実行ログが含まれていた。これらは公開版では再配布しない。**独立した全再ビルドには固定依存と生成資産の取得が必要であり、この公開版については実行していない。**

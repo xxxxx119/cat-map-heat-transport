@@ -1,5 +1,11 @@
 # H2PATH — 公開研究資料 v1（日本語）
 
+**Zenodo固定版（プレプリント）：** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [公開記録](https://zenodo.org/records/24657701)。2026年11月30日公開、版 `public-v1`、著者表記 `xxxxx119`（所属表記なし）。DOIは[固定コミット `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6) の334ファイルを識別するもので、後続のmainブランチの変更を含まない。独立した専門家による検証・優先権評価は未完である。
+
+**引用形式：** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701
+
+固定版のmanifestはその時点の資料に適用される。後続の引用・案内文書の変更は固定版には含まれない。
+
 [英語原文](PUBLICATION.md) · [英文トップページ](README.md) · [日本語README原版](README_JP.md)
 
 **予備的な研究記録。独立した専門家による検証と優先権評価は未完。** 本公開版は、2026年11月26日に固定されたH2PATHの証明と、専門家向け提出版v3に基づく。査読済みの正しさ、cat定理の無条件Lean形式化、世界初の優先権を主張するものではない。

@@ -1,5 +1,9 @@
 # H2PATH：cat写像駆動調和鎖の動的大数の法則
 
+**Zenodo固定版（プレプリント）：** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [公開記録](https://zenodo.org/records/24657701)。2026年11月30日公開、版 `public-v1`、著者表記 `xxxxx119`（所属表記なし）。DOIは[固定コミット `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6) の334ファイルを識別するもので、後続のmainブランチの変更を含まない。独立した専門家による検証・優先権評価は未完である。
+
+**引用形式：** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701
+
 外部の数学者による検証・新規性評価は未完です。本公開版は2026年11月26日に固定した研究原稿およびv3提出版を基準とする予備的研究記録です。
 
 指定cat写像、正弦観測量、元の初期法・共通時計の下で、任意の固定 α > 4 および全ての列 0 < ε_N ≤ N^(−α) について、経験エネルギー測度が固定有限拡散時間区間上で周期熱流へ一様に確率収束するという定理候補を示します。
