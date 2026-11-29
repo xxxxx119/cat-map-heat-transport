@@ -1,5 +1,7 @@
 # A dynamic law of large numbers for heat transport under cat-map forcing
 
+**Language / 言語:** English (this page) · [日本語で読む](PUBLICATION_JP.md) · [研究概要の全文日本語訳](summary/Japanese_Summary.md)
+
 **H2PATH — preliminary research record.** Mathematical manuscript fixed on 26 November 2026 (submission v3). Independent expert review and priority assessment are pending. This is not a claim of peer-reviewed correctness, an unconditional Lean proof of the final cat theorem, or world-first priority.
 
 This initial GitHub publication records the proposed theorem, assumptions, proof architecture and exact formal verification boundary. The public v1 edition includes the mathematical manuscripts, Lean source tree and selected verification records; see [publication guide](PUBLICATION.md).

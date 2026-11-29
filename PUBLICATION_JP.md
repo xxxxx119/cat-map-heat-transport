@@ -1,0 +1,26 @@
+# H2PATH — 公開研究資料 v1（日本語）
+
+[英語原文](PUBLICATION.md) · [英文トップページ](README.md) · [日本語README原版](README_JP.md)
+
+**予備的な研究記録。独立した専門家による検証と優先権評価は未完。** 本公開版は、2026年11月26日に固定されたH2PATHの証明と、専門家向け提出版v3に基づく。査読済みの正しさ、cat定理の無条件Lean形式化、世界初の優先権を主張するものではない。
+
+## 日本語で研究を読む
+
+- [研究概要の全文日本語訳](summary/Japanese_Summary.md) · [英文概要PDF（3頁）](summary/English_Summary_revised.pdf) · [英文Markdown](summary/English_Summary_revised.md)
+- [統合数学原稿（日本語原版）](research/PROOF.md) · [定義と初期データ](research/DEFINITIONS.md)
+- [cat固有の強近似A](research/manuscripts/H2PATH_PC_AUDIT_1_proof.md) · [引用条件](research/A_CITATION_AUDIT.md) · [Zaitsev定理との照合（日本語訳）](references/Zaitsev_Theorem_1_crosswalk_JP.md)
+- [参照模型の大数の法則](research/manuscripts/H2PATH_REF_DISS_1_proof_repaired.md) · [平均応答](research/manuscripts/MeanResponse.md) · [非均一初期法](research/manuscripts/NonuniformInitial.md)
+- [先行研究と比較の範囲](research/CLO_COMPARISON.md)
+- [形式検証の範囲（日本語訳）](certification/FORMAL_SCOPE_JP.md) · [証明の到達状況（日本語訳）](PROOF_STATUS_JP.md) · [再現手順と依存関係（日本語訳）](REPRODUCE_JP.md)
+- [Leanソース](research/formal/src) · [厳密な目標](research/formal/src/H2Analysis/Model.lean) · [Aの定義](research/formal/src/H2Analysis/SkeletonCoupling.lean) · [最終宣言](research/formal/src/MeanResponse.lean) · [監査モジュール](research/formal/FinalAudit.lean)
+- [AI利用（日本語訳）](AI_DISCLOSURE_JP.md) · [第三者資料の権利（日本語訳）](RIGHTS_JP.md) · [固定版の来歴と照合情報](PUBLICATION_MANIFEST.json) · [SHA-256一覧](SHA256SUMS.txt) · [日本語訳の来歴](TRANSLATION_JP.md)
+
+## アーカイブの範囲
+
+公開版にはv3-FIRST-SENDの全234 Leanファイルがバイト単位で保存されている。これには統合プロジェクトの218モジュール（うち26件は固定BrownianMotion依存）が含まれる。また、ソース来歴表が要求する旧版ソースのコピーと固定メタデータ、元のrunnerスクリプト、最終検証証拠の一部も含む。ソース来歴表の260行すべてが収録ファイルと照合されている。元の数学的主張、仮定、結合、証明項を変更していない。公開用のリンク編集と検証ログにある個人の絶対パスの除去はmanifestに記録されている。
+
+公開版には私的なやり取り・専門家への依頼文、内部AI・AVS監査記録、旧内部ZIP、第三者論文PDF、外部依存ZIP、生成済みProofWidgets資産、大容量のraw proof exportを含めない。依存の固定情報と選択した保存済み出力を収録するが、公開版だけで元の全実行を再現できるという意味ではない。新たなLeanビルドやchecker実行を主張するものではない。
+
+元のv3-FIRST-SEND ZIPのSHA-256：`15ef34292f1b01c6553cdfb0d555680e78ac3ccaf20b2147a98c3e38481f5603`。この値は固定した入力を特定するものであり、新しい公開アーカイブの値ではない。元の公開manifestは固定版のpayloadを特定する。
+
+日本語翻訳はこの固定版に対する文書追加であり、証明や検証結果の変更ではない。
