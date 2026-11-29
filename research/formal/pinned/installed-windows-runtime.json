@@ -1,0 +1,38 @@
+{
+ "libc++.dll": {
+  "bytes": 1659392,
+  "sha256": "8a9deaac6d2f4d2de468a544d1f35cd0dd4bcde03cda3cfb76fb9674749828d4"
+ },
+ "libclang-cpp.dll": {
+  "bytes": 73930752,
+  "sha256": "b991ed9af92868e4f9fe3aa13350ecef526086ee2e133396baa6f8df195c8c95"
+ },
+ "libInit_shared.dll": {
+  "bytes": 28657152,
+  "sha256": "e3e3cefed6796c084af8780005d5aeb61d2fbb3c9f30522a72f05a4408b30518"
+ },
+ "libLake_shared.dll": {
+  "bytes": 12651520,
+  "sha256": "8ccb7a741c3a45a64cacce0427e8a025f9074a688c91529702f881b923b6d04b"
+ },
+ "libleanshared.dll": {
+  "bytes": 65711616,
+  "sha256": "c4635ea6a8e9038c50f36135127da4ee3af587bc1d3d714f4e22ecdbb3746e30"
+ },
+ "libleanshared_1.dll": {
+  "bytes": 53149696,
+  "sha256": "b22bb00d52ba114b7f3abe5116e6be9bbce631f61a85a3b96a97addccf33f243"
+ },
+ "libleanshared_2.dll": {
+  "bytes": 67689984,
+  "sha256": "84ff9396080412e2d973e53b5f8e9602fe2fc76027358d892908860ca7fa5785"
+ },
+ "libLLVM-23.dll": {
+  "bytes": 91747328,
+  "sha256": "9f2a5cf9abb17ff828a8abc05e9d70fa58753f709e95be98ecb24ae7c14c1962"
+ },
+ "zlib1.dll": {
+  "bytes": 131072,
+  "sha256": "94dd0a72d4da79e25294a91d1edf902d76eade7512d9218609a5fe43e3a7397a"
+ }
+}

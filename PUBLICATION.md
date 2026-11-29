@@ -1,0 +1,22 @@
+# H2PATH — public research archive v1
+
+**Preliminary research record, independent expert review and priority assessment pending.** This edition is based on the frozen 26 November 2026 H2PATH proof and the v3 expert-review submission. It does not assert peer-reviewed correctness, unconditional Lean formalization of the cat theorem, or world-first priority.
+
+## Read the research
+
+- [Three-page English summary (PDF)](summary/English_Summary_revised.pdf) · [Markdown](summary/English_Summary_revised.md)
+- [Integrated mathematical manuscript (Japanese)](research/PROOF.md) · [Definitions and initial data](research/DEFINITIONS.md)
+- [Cat-specific strong approximation A](research/manuscripts/H2PATH_PC_AUDIT_1_proof.md) · [Citation conditions](research/A_CITATION_AUDIT.md) · [Zaitsev crosswalk](references/Zaitsev_Theorem_1_crosswalk.md)
+- [Reference LLN argument](research/manuscripts/H2PATH_REF_DISS_1_proof_repaired.md) · [Mean response](research/manuscripts/MeanResponse.md) · [Nonuniform initial law](research/manuscripts/NonuniformInitial.md)
+- [Prior art and scope of comparison](research/CLO_COMPARISON.md)
+- [Formal verification scope](certification/FORMAL_SCOPE_EN.md) · [Verification status](PROOF_STATUS.md) · [Reproduction and dependencies](REPRODUCE.md)
+- [Lean source](research/formal/src) · [Exact target](research/formal/src/H2Analysis/Model.lean) · [A](research/formal/src/H2Analysis/SkeletonCoupling.lean) · [Final declarations](research/formal/src/MeanResponse.lean) · [Audit module](research/formal/FinalAudit.lean)
+- [AI disclosure](AI_DISCLOSURE.md) · [Third-party rights](RIGHTS.md) · [Provenance and checksums](PUBLICATION_MANIFEST.json) · [SHA256SUMS](SHA256SUMS.txt)
+
+## Archive boundary
+
+The public edition contains all 234 Lean files of v3-FIRST-SEND byte-for-byte, including its 218 integrated project modules (26 of those are pinned BrownianMotion dependencies). It also contains the historical source copies and pinned metadata required by the archived source-provenance table, the original runner scripts and selected final verification evidence. All 260 provenance rows are checked against the included files. The original mathematical claims, hypotheses, coupling, and proof terms are not altered. Publication-only link edits and the removal of an absolute private path from a verification log are recorded in the manifest.
+
+The public edition omits private correspondence/review requests, internal AI and AVS audit records, old internal ZIPs, third-party paper PDFs, external dependency ZIPs and generated ProofWidgets assets, and the large raw proof export. The dependency pins and selected recorded outputs are included; the public edition by itself is **not** a standalone reproduction of every original run. No new Lean build or checker run is claimed.
+
+Original v3-FIRST-SEND ZIP SHA-256: `15ef34292f1b01c6553cdfb0d555680e78ac3ccaf20b2147a98c3e38481f5603`. This identifies the frozen input, not the new public archive. The public manifest identifies every public payload file.

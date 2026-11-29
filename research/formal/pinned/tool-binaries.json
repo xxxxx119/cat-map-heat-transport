@@ -1,0 +1,37 @@
+[
+  {
+    "name": "lean.exe",
+    "bytes": 83456,
+    "sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532"
+  },
+  {
+    "name": "lake.exe",
+    "bytes": 87040,
+    "sha256": "fd15d19aedd70272e2b405bd4f26ce936a9198b9748996dd0bcddcdde0423218"
+  },
+  {
+    "name": "leanexport.exe",
+    "bytes": 305152,
+    "sha256": "9e5cbe27d714a7c16dc3e35881a6a66c871ec4339c1bb15f640f8998aa0ddcc5"
+  },
+  {
+    "name": "leanchecker.exe",
+    "bytes": 120320,
+    "sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853"
+  },
+  {
+    "name": "leanchecker-paranoid.exe",
+    "bytes": 9332224,
+    "sha256": "982581199b1b464b227d78eabcd3ff840aa365a15b264afc9a87448eb2b46c37"
+  },
+  {
+    "name": "lean4lean.exe",
+    "bytes": 33063936,
+    "sha256": "fd62cbb629b07e0b6a41d1fca2b3fcdfeb69ee6f69055ec891bb0842396011df"
+  },
+  {
+    "name": "nanoda_bin.exe",
+    "bytes": 1088512,
+    "sha256": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b"
+  }
+]

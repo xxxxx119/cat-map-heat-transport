@@ -1,0 +1,1822 @@
+[
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis.lean",
+  "module": null,
+  "sha256": "ffff6275b86ef06a833f03db6094c8fb62486dd3e52e73efa4ede9c5efdbb8d9"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/CatBridge.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/CatBridge.lean",
+  "module": null,
+  "sha256": "5aa8e7b5f0509d277bd3d0f3f0909c6cd01723ad26169b60a04b360d7bb05add"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Cell.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Cell.lean",
+  "module": null,
+  "sha256": "9ad0bc87a0947823364561f28453f4001f4d2ce93ff67413903b03cb6e3dfc68"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Cost.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Cost.lean",
+  "module": null,
+  "sha256": "a1ce09192f45a73a0737e17877c4195f3d48ebeda40fc3306cb23980853370e7"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Derivative.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Derivative.lean",
+  "module": null,
+  "sha256": "b7bd6eb95301761d547fe45f677eeabbb9ea0b35f24fb7f409fbdc05b2bf3517"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Energy.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Energy.lean",
+  "module": null,
+  "sha256": "7671547f014825378bdd0f63f817c64bc8521254abcf852452d066a8a79b3804"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Matrix.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Matrix.lean",
+  "module": null,
+  "sha256": "c183279fb1cde2a1c61d17fe6e7f880edfc549c5587800c5594dc8289837c82a"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Model.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Model.lean",
+  "module": null,
+  "sha256": "8143b1157fb2349886a5f34ba5d470696d083e4ab64426a0ac1fa4fe14b68540"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/MomentCost.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/MomentCost.lean",
+  "module": null,
+  "sha256": "748c727450a647d781f2aaf3541acf205a78ead685f6912049d002ade15bbdaa"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Response.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Response.lean",
+  "module": null,
+  "sha256": "c92995bd3e477bcee96894d2a3a2d1588b7dc9410d84292d59157ff597689436"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Specialize.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Specialize.lean",
+  "module": null,
+  "sha256": "45a4a88487b81a9f177a3937b895220eb4de3d4652e27b28a3f1325d66f6e934"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Strong.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Strong.lean",
+  "module": null,
+  "sha256": "fcd887fbdbe054dee0a8aa8e368258590a50e0e81f3a997579f91cb0a793c851"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Target.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Target.lean",
+  "module": null,
+  "sha256": "181886c2ca268d8925c4f4f5c38d397b61a6a5635560e8cecd905693d33cd3a3"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/Transfer.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/Transfer.lean",
+  "module": null,
+  "sha256": "38dcbc01fd0c2127d72d80ec26ae94188ed2019cad42bf9fe8e58d0ffd89dc12"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/H2Analysis/WeakMetric.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/H2Analysis/WeakMetric.lean",
+  "module": null,
+  "sha256": "7593d2ba6af9d0437ea9c264b439f39d47d91138e5dc507fdfe84a2ca085d47b"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean-analysis/Inspect.lean",
+  "path": "historical/LEAN-AUDIT-1/lean-analysis/Inspect.lean",
+  "module": null,
+  "sha256": "796f0d0b7883fee804e7bbb3e9419b857b6a502393cfa05820eb73114a25dace"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean/H2Path.lean",
+  "path": "historical/LEAN-AUDIT-1/lean/H2Path.lean",
+  "module": null,
+  "sha256": "89d1075c9207bfae1bedac310b06d5fae389e8d962e80c3143160ea5bb0bf49d"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean/H2Path/Local.lean",
+  "path": "historical/LEAN-AUDIT-1/lean/H2Path/Local.lean",
+  "module": null,
+  "sha256": "50ad5ceafa5d14fdf2413f89c52b76fb6180cfaf4af5b63e2a317725b219452d"
+ },
+ {
+  "archive": "H2PATH-LEAN-AUDIT-1.zip",
+  "member": "H2PATH-LEAN-AUDIT-1/lean/Inspect.lean",
+  "path": "historical/LEAN-AUDIT-1/lean/Inspect.lean",
+  "module": null,
+  "sha256": "6986220ce98a2dd3983fa8d4db38ea895f8e389d5bf23291ced498cdebe149e1"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/checks/Unapplied.lean",
+  "path": "historical/CLOCK-SUPPLY-2/checks/Unapplied.lean",
+  "module": null,
+  "sha256": "70eae59f8823e355deb574f2512a88ff3838669a9e8a4ead57ef0e4700c7433d"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/checks/WithInputs.lean",
+  "path": "historical/CLOCK-SUPPLY-2/checks/WithInputs.lean",
+  "module": null,
+  "sha256": "cf03a57fe8f4dd7f5091d75469e2045d1eac2b0fafb60f7892366370bb2f75b9"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/Algebra.lean",
+  "path": "src/BrownianMotion/Auxiliary/Algebra.lean",
+  "module": "BrownianMotion.Auxiliary.Algebra",
+  "sha256": "58e72fbc500c6a25e89d5a9de87fb59b82e05fe4fde4509b20ad000b90b60e9b"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/ContinuousBilinForm.lean",
+  "path": "src/BrownianMotion/Auxiliary/ContinuousBilinForm.lean",
+  "module": "BrownianMotion.Auxiliary.ContinuousBilinForm",
+  "sha256": "6a2092c753f4236b1199eb1ac422c195ba053b18958e38ecd9677f49d4e5fd91"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/DenseCountable.lean",
+  "path": "src/BrownianMotion/Auxiliary/DenseCountable.lean",
+  "module": "BrownianMotion.Auxiliary.DenseCountable",
+  "sha256": "ba21b86af0e3baeb9411bcaf0d41cb29c4b813102dbe1291b6ee9ec9a213867f"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/ENNReal.lean",
+  "path": "src/BrownianMotion/Auxiliary/ENNReal.lean",
+  "module": "BrownianMotion.Auxiliary.ENNReal",
+  "sha256": "61f65640860c3ea00b86e1f3d7039e2913f2a00a4160bf9bca5830e8fb2c08a6"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/FiniteInf.lean",
+  "path": "src/BrownianMotion/Auxiliary/FiniteInf.lean",
+  "module": "BrownianMotion.Auxiliary.FiniteInf",
+  "sha256": "5731080f16cb712effaffa72739ff36d4a4835f9385e5bbb8e06d88c6617425d"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/HasLaw.lean",
+  "path": "src/BrownianMotion/Auxiliary/HasLaw.lean",
+  "module": "BrownianMotion.Auxiliary.HasLaw",
+  "sha256": "853b54d03106037c8a60de0565e001606cc17fd52f4ebe15957ad8a074488b2f"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/LinearAlgebra.lean",
+  "path": "src/BrownianMotion/Auxiliary/LinearAlgebra.lean",
+  "module": "BrownianMotion.Auxiliary.LinearAlgebra",
+  "sha256": "fb1d02e17adf82c2e4ca89c0cf750f5cb1ce2fe681473a1dbc37b8729adcf236"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/MeanInequalities.lean",
+  "path": "src/BrownianMotion/Auxiliary/MeanInequalities.lean",
+  "module": "BrownianMotion.Auxiliary.MeanInequalities",
+  "sha256": "396701f3112dea060898d6e5c3e979786f0f541618e22f290118251b00b2106e"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/MeasureTheory.lean",
+  "path": "src/BrownianMotion/Auxiliary/MeasureTheory.lean",
+  "module": "BrownianMotion.Auxiliary.MeasureTheory",
+  "sha256": "2dca8bd3ac5a8535d175b3cbbb3377c3e5317141c59093a33af448c907e48b8c"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/Metric.lean",
+  "path": "src/BrownianMotion/Auxiliary/Metric.lean",
+  "module": "BrownianMotion.Auxiliary.Metric",
+  "sha256": "6ad07c0f2b2a960e92db42bbf76c55527cd11d29b90db6ea2b762abac46aba1a"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/NNReal.lean",
+  "path": "src/BrownianMotion/Auxiliary/NNReal.lean",
+  "module": "BrownianMotion.Auxiliary.NNReal",
+  "sha256": "3b4f9ecd03b6df539cae24cc5209591fe64ba2a0c1feb6587825a96f9d6e30bc"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Auxiliary/Topology.lean",
+  "path": "src/BrownianMotion/Auxiliary/Topology.lean",
+  "module": "BrownianMotion.Auxiliary.Topology",
+  "sha256": "ece9530521e4b9960e2d918ee0681acf3d4a9d0a8369ecdba33711cb991c0c6a"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Continuity/Chaining.lean",
+  "path": "src/BrownianMotion/Continuity/Chaining.lean",
+  "module": "BrownianMotion.Continuity.Chaining",
+  "sha256": "ed7e4a4a8895fb1b69c8c56ac0046363f87687356ce728089d63858e896e998f"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Continuity/CoveringNumber.lean",
+  "path": "src/BrownianMotion/Continuity/CoveringNumber.lean",
+  "module": "BrownianMotion.Continuity.CoveringNumber",
+  "sha256": "828223badfe0c48bd83238f8480685264adcf1795911bb61a1b5b388c017e4db"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Continuity/HasBoundedInternalCoveringNumber.lean",
+  "path": "src/BrownianMotion/Continuity/HasBoundedInternalCoveringNumber.lean",
+  "module": "BrownianMotion.Continuity.HasBoundedInternalCoveringNumber",
+  "sha256": "a2276f2ed2bf9ce0598e51e79042cb64ae96c7821ddea5994636518668380bee"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Continuity/IsKolmogorovProcess.lean",
+  "path": "src/BrownianMotion/Continuity/IsKolmogorovProcess.lean",
+  "module": "BrownianMotion.Continuity.IsKolmogorovProcess",
+  "sha256": "4d381b95148cf5e4397835ca1a363d06438d53990ce46328c190516a58a7a03f"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Continuity/KolmogorovChentsov.lean",
+  "path": "src/BrownianMotion/Continuity/KolmogorovChentsov.lean",
+  "module": "BrownianMotion.Continuity.KolmogorovChentsov",
+  "sha256": "0ac387d9351ea8f8deff28fe957f066fee7527ce92290d6d27e0422663236ba8"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Continuity/KolmogorovChentsovInequality.lean",
+  "path": "src/BrownianMotion/Continuity/KolmogorovChentsovInequality.lean",
+  "module": "BrownianMotion.Continuity.KolmogorovChentsovInequality",
+  "sha256": "dfc650d86cb4626eb3390229471dde20773c724a05ce33c2de80a427cc857327"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Continuity/LimitModification.lean",
+  "path": "src/BrownianMotion/Continuity/LimitModification.lean",
+  "module": "BrownianMotion.Continuity.LimitModification",
+  "sha256": "7e337455585fab672e7c2b1635a1038b157e97458b9cdeb3a473a8a63b24e60e"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Gaussian/BrownianMotion.lean",
+  "path": "src/BrownianMotion/Gaussian/BrownianMotion.lean",
+  "module": "BrownianMotion.Gaussian.BrownianMotion",
+  "sha256": "50159dee9dfffadee413e35fca2dafa52af45f8e746ec61af151392c75eddebf"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Gaussian/CovMatrix.lean",
+  "path": "src/BrownianMotion/Gaussian/CovMatrix.lean",
+  "module": "BrownianMotion.Gaussian.CovMatrix",
+  "sha256": "89ec93a4bbf3671bc6eb34803c1000777ec00a600732b878d4623cd0457d7ea8"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Gaussian/Gaussian.lean",
+  "path": "src/BrownianMotion/Gaussian/Gaussian.lean",
+  "module": "BrownianMotion.Gaussian.Gaussian",
+  "sha256": "7970de8c7bceb385a286a4dc9b5ddbf377102fdd9943c68baf852a12b66f7a64"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Gaussian/GaussianProcess.lean",
+  "path": "src/BrownianMotion/Gaussian/GaussianProcess.lean",
+  "module": "BrownianMotion.Gaussian.GaussianProcess",
+  "sha256": "0a51f1274533938eb90b61d2f038ce6edf1fe5000f883cfbae45542eda123dfe"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Gaussian/Moment.lean",
+  "path": "src/BrownianMotion/Gaussian/Moment.lean",
+  "module": "BrownianMotion.Gaussian.Moment",
+  "sha256": "b20901da63f40435de0b10fca2437fa094aecada324d8cf87c4dbbb6d8166d85"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Gaussian/ProjectiveLimit.lean",
+  "path": "src/BrownianMotion/Gaussian/ProjectiveLimit.lean",
+  "module": "BrownianMotion.Gaussian.ProjectiveLimit",
+  "sha256": "5ffb144b414f027bf468587214d4ba858b7d1fb188158eed440ec3dc6699208f"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/BrownianMotion/Gaussian/StochasticProcesses.lean",
+  "path": "src/BrownianMotion/Gaussian/StochasticProcesses.lean",
+  "module": "BrownianMotion.Gaussian.StochasticProcesses",
+  "sha256": "c5fc98b72eb3044fe49add5b47ce10ec8a9aeb1e47aa11aa32a91a2e0c393f81"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis.lean",
+  "path": "src/H2Analysis.lean",
+  "module": "H2Analysis",
+  "sha256": "a48e2d0d6107f262d2dc869ea72ff8198c73ee7aa7692f0f44a6f80488eaeae0"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ActualSolution.lean",
+  "path": "src/H2Analysis/ActualSolution.lean",
+  "module": "H2Analysis.ActualSolution",
+  "sha256": "cbfcddf765c53b3eebcb2913d36b4beb24f71be2396655db808b8e5bea3b3261"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/CatBridge.lean",
+  "path": "src/H2Analysis/CatBridge.lean",
+  "module": "H2Analysis.CatBridge",
+  "sha256": "5aa8e7b5f0509d277bd3d0f3f0909c6cd01723ad26169b60a04b360d7bb05add"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/CatReferenceIdentity.lean",
+  "path": "src/H2Analysis/CatReferenceIdentity.lean",
+  "module": "H2Analysis.CatReferenceIdentity",
+  "sha256": "808c633e2e3e69a5d4064dc3317e9b635fec11e54ed5d25120d7d12c69ebafc7"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Cell.lean",
+  "path": "src/H2Analysis/Cell.lean",
+  "module": "H2Analysis.Cell",
+  "sha256": "9ad0bc87a0947823364561f28453f4001f4d2ce93ff67413903b03cb6e3dfc68"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ClockAngle.lean",
+  "path": "src/H2Analysis/ClockAngle.lean",
+  "module": "H2Analysis.ClockAngle",
+  "sha256": "417285189cf70a0300c7410fc0b6be83e4928544234e70e77ebf5e2310aa2d86"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ClockComparison.lean",
+  "path": "src/H2Analysis/ClockComparison.lean",
+  "module": "H2Analysis.ClockComparison",
+  "sha256": "1f009bcdd1e45bcc3b7ec88d864421ec7a22be2a91c79f0476e02436ee1b4455"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ClockDerivative.lean",
+  "path": "src/H2Analysis/ClockDerivative.lean",
+  "module": "H2Analysis.ClockDerivative",
+  "sha256": "e708f6f0fbde496d866dcf61cfbe8ab75bf104e6f7254037185b4ecc7d588b70"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Cost.lean",
+  "path": "src/H2Analysis/Cost.lean",
+  "module": "H2Analysis.Cost",
+  "sha256": "a1ce09192f45a73a0737e17877c4195f3d48ebeda40fc3306cb23980853370e7"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/CoupledAngleCost.lean",
+  "path": "src/H2Analysis/CoupledAngleCost.lean",
+  "module": "H2Analysis.CoupledAngleCost",
+  "sha256": "093c5538833b158d8b5b7e337c01fbe3ad018c4b2e72297114cb80269be4e611"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Derivative.lean",
+  "path": "src/H2Analysis/Derivative.lean",
+  "module": "H2Analysis.Derivative",
+  "sha256": "b7bd6eb95301761d547fe45f677eeabbb9ea0b35f24fb7f409fbdc05b2bf3517"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/DriverMesh.lean",
+  "path": "src/H2Analysis/DriverMesh.lean",
+  "module": "H2Analysis.DriverMesh",
+  "sha256": "9fc8c142b78db059af775aab146328cedcbfd4d33b16e2bad2a19eb2136cba35"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Energy.lean",
+  "path": "src/H2Analysis/Energy.lean",
+  "module": "H2Analysis.Energy",
+  "sha256": "7671547f014825378bdd0f63f817c64bc8521254abcf852452d066a8a79b3804"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/FinalSupply.lean",
+  "path": "src/H2Analysis/FinalSupply.lean",
+  "module": "H2Analysis.FinalSupply",
+  "sha256": "74f5318d6b3bd8a1e6decef01921c81128ef2b87db10cadbd641187ffcbf4b47"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/GaugePath.lean",
+  "path": "src/H2Analysis/GaugePath.lean",
+  "module": "H2Analysis.GaugePath",
+  "sha256": "25933350430b164ea707e187cd8405a69b97fd3c4855cae8b8fd8f7343d68495"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Glued.lean",
+  "path": "src/H2Analysis/Glued.lean",
+  "module": "H2Analysis.Glued",
+  "sha256": "96ee95c22112b4827a9c66ba409fcd7487444b6a79bda6d54147467c8acf2e0c"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/IndependentCost.lean",
+  "path": "src/H2Analysis/IndependentCost.lean",
+  "module": "H2Analysis.IndependentCost",
+  "sha256": "bf4905c846097428d5d125ec352bb962f1ce1217fa0f2282660b1f660af746ab"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/InitialModes.lean",
+  "path": "src/H2Analysis/InitialModes.lean",
+  "module": "H2Analysis.InitialModes",
+  "sha256": "9a93cf6b975527fc9d9b67447a6530e9144059bcd9ee25ba363492f1cf32499d"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/InitialSupply.lean",
+  "path": "src/H2Analysis/InitialSupply.lean",
+  "module": "H2Analysis.InitialSupply",
+  "sha256": "e69e9c293fd35d53cc7e2767ada9deafd969d293a4e127964ce5a7fada79e462"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/KernelMarginal.lean",
+  "path": "src/H2Analysis/KernelMarginal.lean",
+  "module": "H2Analysis.KernelMarginal",
+  "sha256": "7701763bfe8a4b73392e58d98d802ac109c1607a8077dfd081f7d2ef267dd911"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/KernelSupply.lean",
+  "path": "src/H2Analysis/KernelSupply.lean",
+  "module": "H2Analysis.KernelSupply",
+  "sha256": "8f046e5101d4c4982885a35ab81bfd140612b242d1d8630540cd442925eabbef"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Marginal.lean",
+  "path": "src/H2Analysis/Marginal.lean",
+  "module": "H2Analysis.Marginal",
+  "sha256": "3fc23a577aa25c3cbca51febf77e5c5d904bcb52e02f917e5ac145fe191ec1e4"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/MassMode.lean",
+  "path": "src/H2Analysis/MassMode.lean",
+  "module": "H2Analysis.MassMode",
+  "sha256": "c339d8085728649622e61a0404aef6df4fbda345a1b7392c1c2d66b9f0736207"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Matrix.lean",
+  "path": "src/H2Analysis/Matrix.lean",
+  "module": "H2Analysis.Matrix",
+  "sha256": "c183279fb1cde2a1c61d17fe6e7f880edfc549c5587800c5594dc8289837c82a"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/MeasurableCat.lean",
+  "path": "src/H2Analysis/MeasurableCat.lean",
+  "module": "H2Analysis.MeasurableCat",
+  "sha256": "29dbe4de7f29d30a5e675c3bfa27453be778fd7793053be2500d64b710c8f9f6"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ModeProbability.lean",
+  "path": "src/H2Analysis/ModeProbability.lean",
+  "module": "H2Analysis.ModeProbability",
+  "sha256": "5367aac61ec72fa6c39b83682ca84b3c265e798bd4a8d9c139f5888ab1c46025"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Model.lean",
+  "path": "src/H2Analysis/Model.lean",
+  "module": "H2Analysis.Model",
+  "sha256": "8143b1157fb2349886a5f34ba5d470696d083e4ab64426a0ac1fa4fe14b68540"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/MomentCost.lean",
+  "path": "src/H2Analysis/MomentCost.lean",
+  "module": "H2Analysis.MomentCost",
+  "sha256": "748c727450a647d781f2aaf3541acf205a78ead685f6912049d002ade15bbdaa"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ObservationStability.lean",
+  "path": "src/H2Analysis/ObservationStability.lean",
+  "module": "H2Analysis.ObservationStability",
+  "sha256": "89cc0e4c4cefccb53b90eb8f81bb8def92daebb0ce9aaefc812b5c0eb16b5a22"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/OrbitCovariance.lean",
+  "path": "src/H2Analysis/OrbitCovariance.lean",
+  "module": "H2Analysis.OrbitCovariance",
+  "sha256": "db66253ff916d46d9c2a8fa3597abb3cf2aaf622e01a50d3701f863a4cf25d0b"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/OriginalAssembly.lean",
+  "path": "src/H2Analysis/OriginalAssembly.lean",
+  "module": "H2Analysis.OriginalAssembly",
+  "sha256": "ab0f83764025d9a81389d20ba70a2eb7f91122b66099b5621bc0fa35e7b3c0f1"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/PCProbability.lean",
+  "path": "src/H2Analysis/PCProbability.lean",
+  "module": "H2Analysis.PCProbability",
+  "sha256": "31363594eeafcd491aa6b4e8c7d82d7101350ce81f83fa1328c646885aef641a"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/PhysicalPCMajorant.lean",
+  "path": "src/H2Analysis/PhysicalPCMajorant.lean",
+  "module": "H2Analysis.PhysicalPCMajorant",
+  "sha256": "9508325b756050375e2e1aff88d73f9e740cfa18357f1695ba497de5093d9a9b"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/PhysicalReferenceBorel.lean",
+  "path": "src/H2Analysis/PhysicalReferenceBorel.lean",
+  "module": "H2Analysis.PhysicalReferenceBorel",
+  "sha256": "b50c1571431a8316fa4a75fd5565829cf301781909dc972c2aafcfbca5a4719d"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/PhysicalSupply.lean",
+  "path": "src/H2Analysis/PhysicalSupply.lean",
+  "module": "H2Analysis.PhysicalSupply",
+  "sha256": "2b62f4a7689da8879f54612190900988263a58921b67fe27337bcc004f10906c"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/PositiveSupply.lean",
+  "path": "src/H2Analysis/PositiveSupply.lean",
+  "module": "H2Analysis.PositiveSupply",
+  "sha256": "6ec1d70b4ae8e72395f24f786a48de1bf99c443b782a425155340127791d4055"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/RawWienerCurve.lean",
+  "path": "src/H2Analysis/RawWienerCurve.lean",
+  "module": "H2Analysis.RawWienerCurve",
+  "sha256": "1b00e53e7f97378ca0b629e88b97dd51927d8c0c5bbf92aeb9cab08668ea3f6d"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ReferenceEnergy.lean",
+  "path": "src/H2Analysis/ReferenceEnergy.lean",
+  "module": "H2Analysis.ReferenceEnergy",
+  "sha256": "c9942504fc926e3d028eebd86f08a7961dd0b6a552d67af8d61432069a62ff28"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ReferenceFixed.lean",
+  "path": "src/H2Analysis/ReferenceFixed.lean",
+  "module": "H2Analysis.ReferenceFixed",
+  "sha256": "da776fbfcdda3a11c01fbac7577c6150cbf418a90138690816bc6a89e51f59bb"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ReferenceFlow.lean",
+  "path": "src/H2Analysis/ReferenceFlow.lean",
+  "module": "H2Analysis.ReferenceFlow",
+  "sha256": "1dbc25617935d5f881f7e27e8ab763cb3cf3e972aa72aa132d16fb359ad2ceea"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ReferenceGrid.lean",
+  "path": "src/H2Analysis/ReferenceGrid.lean",
+  "module": "H2Analysis.ReferenceGrid",
+  "sha256": "16444184f61e48a43430c84e3864e7224569b7bce8127a1979dff7d8c3d54b31"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ReferenceHydro.lean",
+  "path": "src/H2Analysis/ReferenceHydro.lean",
+  "module": "H2Analysis.ReferenceHydro",
+  "sha256": "e6d6b49b2f5d168db0e034d21d0f0130c4664675d9890d1498bcd65b833fd8a9"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ReferenceMeasurable.lean",
+  "path": "src/H2Analysis/ReferenceMeasurable.lean",
+  "module": "H2Analysis.ReferenceMeasurable",
+  "sha256": "d4e49c8aa2e9f15db1e82423c1f838f667286460ecbd46eae4631166247c9e34"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ReferenceStability.lean",
+  "path": "src/H2Analysis/ReferenceStability.lean",
+  "module": "H2Analysis.ReferenceStability",
+  "sha256": "50234f50ff9c01432aa96a92388c7ceaf31e68a677a3decc5de9910ed6a24f5e"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Response.lean",
+  "path": "src/H2Analysis/Response.lean",
+  "module": "H2Analysis.Response",
+  "sha256": "c92995bd3e477bcee96894d2a3a2d1588b7dc9410d84292d59157ff597689436"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ResponseAverage.lean",
+  "path": "src/H2Analysis/ResponseAverage.lean",
+  "module": "H2Analysis.ResponseAverage",
+  "sha256": "e7892d3141b952ad223f7f917f8a7c336fa9ebcc47581b31c673a52b3af4eecd"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ResponseIntegrand.lean",
+  "path": "src/H2Analysis/ResponseIntegrand.lean",
+  "module": "H2Analysis.ResponseIntegrand",
+  "sha256": "42631deec30a8f853947819c93393b26a265e50f6d0b276e85a9f192df928387"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/ResponseMoment.lean",
+  "path": "src/H2Analysis/ResponseMoment.lean",
+  "module": "H2Analysis.ResponseMoment",
+  "sha256": "8b06dc40a43629e1759b0be07003c3359b206140f54779f6e73c13524767250b"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/SiteCoupling.lean",
+  "path": "src/H2Analysis/SiteCoupling.lean",
+  "module": "H2Analysis.SiteCoupling",
+  "sha256": "2900ce3160447d7dce7586f8d5da8d01d912e2cebdb26ce7139f4ac21e283fd8"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/SiteHistories.lean",
+  "path": "src/H2Analysis/SiteHistories.lean",
+  "module": "H2Analysis.SiteHistories",
+  "sha256": "6b6d3a6149b8e3c504695a93ee39ee55f0622cd84f93263c9038acf5e61ce953"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/SkeletonCoupling.lean",
+  "path": "src/H2Analysis/SkeletonCoupling.lean",
+  "module": "H2Analysis.SkeletonCoupling",
+  "sha256": "396cabdba787442473503f4fe6bf3176ecf5adc162cc31dd4b05a5f3d160baea"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Specialize.lean",
+  "path": "src/H2Analysis/Specialize.lean",
+  "module": "H2Analysis.Specialize",
+  "sha256": "45a4a88487b81a9f177a3937b895220eb4de3d4652e27b28a3f1325d66f6e934"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Strong.lean",
+  "path": "src/H2Analysis/Strong.lean",
+  "module": "H2Analysis.Strong",
+  "sha256": "fcd887fbdbe054dee0a8aa8e368258590a50e0e81f3a997579f91cb0a793c851"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/StrongDriver.lean",
+  "path": "src/H2Analysis/StrongDriver.lean",
+  "module": "H2Analysis.StrongDriver",
+  "sha256": "9a99c369b166cca9e66bf13584bda1cc6df0949563f8f94b920b29fa901041a6"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Target.lean",
+  "path": "src/H2Analysis/Target.lean",
+  "module": "H2Analysis.Target",
+  "sha256": "181886c2ca268d8925c4f4f5c38d397b61a6a5635560e8cecd905693d33cd3a3"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Transfer.lean",
+  "path": "src/H2Analysis/Transfer.lean",
+  "module": "H2Analysis.Transfer",
+  "sha256": "38dcbc01fd0c2127d72d80ec26ae94188ed2019cad42bf9fe8e58d0ffd89dc12"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/Unique.lean",
+  "path": "src/H2Analysis/Unique.lean",
+  "module": "H2Analysis.Unique",
+  "sha256": "82b4f99845fc31a1f004d77d3a23318111159649bc94358c5303f4b328b2ae1b"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/WeakMetric.lean",
+  "path": "src/H2Analysis/WeakMetric.lean",
+  "module": "H2Analysis.WeakMetric",
+  "sha256": "7593d2ba6af9d0437ea9c264b439f39d47d91138e5dc507fdfe84a2ca085d47b"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/WeightedForcing.lean",
+  "path": "src/H2Analysis/WeightedForcing.lean",
+  "module": "H2Analysis.WeightedForcing",
+  "sha256": "6da77f937006665e835336fb1d5279b9e7d206e676bab22490e13d3341a60a68"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/WienerBudget.lean",
+  "path": "src/H2Analysis/WienerBudget.lean",
+  "module": "H2Analysis.WienerBudget",
+  "sha256": "c8d1b22986d6fa57fbbec657de4d0f782b452bbf2f3a2ccb3e46f2c5b8e2b551"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/WienerDriver.lean",
+  "path": "src/H2Analysis/WienerDriver.lean",
+  "module": "H2Analysis.WienerDriver",
+  "sha256": "59f3cb8b9c963786181f7d85c7788c573eaa1c690b49e4ec72690e185ff876e7"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/H2Analysis/WienerOscillation.lean",
+  "path": "src/H2Analysis/WienerOscillation.lean",
+  "module": "H2Analysis.WienerOscillation",
+  "sha256": "af16bb1cfd4f9eef444c011c8594adbaa38b02404ab0c1af3e676fcbc49fcbcc"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean-analysis/Inspect.lean",
+  "path": "historical/CLOCK-SUPPLY-2/lean-analysis/Inspect.lean",
+  "module": null,
+  "sha256": "e19622e61af6ff27df2b2e1453177d585417144baef962931be1808c9ed9b30b"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean/H2Path.lean",
+  "path": "src/H2Path.lean",
+  "module": "H2Path",
+  "sha256": "89d1075c9207bfae1bedac310b06d5fae389e8d962e80c3143160ea5bb0bf49d"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean/H2Path/Local.lean",
+  "path": "src/H2Path/Local.lean",
+  "module": "H2Path.Local",
+  "sha256": "50ad5ceafa5d14fdf2413f89c52b76fb6180cfaf4af5b63e2a317725b219452d"
+ },
+ {
+  "archive": "H2PATH-CLOCK-SUPPLY-2.zip",
+  "member": "H2PATH-CLOCK-SUPPLY-2/lean/Inspect.lean",
+  "path": "historical/CLOCK-SUPPLY-2/lean/Inspect.lean",
+  "module": null,
+  "sha256": "6986220ce98a2dd3983fa8d4db38ea895f8e389d5bf23291ced498cdebe149e1"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/PhaseOneProbe.lean",
+  "path": "historical/FINAL-TWO-INPUTS-P0-P1/PhaseOneProbe.lean",
+  "module": null,
+  "sha256": "8538a04985a8cd4f43ca96e28e56138649c18bb2f90af018b60abc05d2adbfdd"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/exact/BridgeQuestionA.lean",
+  "path": "src/BridgeQuestionA.lean",
+  "module": "BridgeQuestionA",
+  "sha256": "10938ac962be397c761c2e9ab69139403de6ca051f7113427d367a6105c67c76"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/exact/BridgeQuestionB.lean",
+  "path": "src/BridgeQuestionB.lean",
+  "module": "BridgeQuestionB",
+  "sha256": "bced4944d1d52eb71e12411cc75828b12c18f746cfe21b3d95c3b37ac7f407ac"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/exact/FinalSupply.lean",
+  "path": "historical/FINAL-TWO-INPUTS-P0-P1/exact/FinalSupply.lean",
+  "module": null,
+  "sha256": "74f5318d6b3bd8a1e6decef01921c81128ef2b87db10cadbd641187ffcbf4b47"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/exact/Model.lean",
+  "path": "historical/FINAL-TWO-INPUTS-P0-P1/exact/Model.lean",
+  "module": null,
+  "sha256": "8143b1157fb2349886a5f34ba5d470696d083e4ab64426a0ac1fa4fe14b68540"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/exact/PhysicalSupply.lean",
+  "path": "historical/FINAL-TWO-INPUTS-P0-P1/exact/PhysicalSupply.lean",
+  "module": null,
+  "sha256": "2b62f4a7689da8879f54612190900988263a58921b67fe27337bcc004f10906c"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/exact/ReferenceFixed.lean",
+  "path": "historical/FINAL-TWO-INPUTS-P0-P1/exact/ReferenceFixed.lean",
+  "module": null,
+  "sha256": "da776fbfcdda3a11c01fbac7577c6150cbf418a90138690816bc6a89e51f59bb"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/exact/ReferenceHydro.lean",
+  "path": "historical/FINAL-TWO-INPUTS-P0-P1/exact/ReferenceHydro.lean",
+  "module": null,
+  "sha256": "e6d6b49b2f5d168db0e034d21d0f0130c4664675d9890d1498bcd65b833fd8a9"
+ },
+ {
+  "archive": "H2PATH-FINAL-TWO-INPUTS-P0-P1.zip",
+  "member": "H2PATH-FINAL-TWO-INPUTS-P0-P1/exact/SkeletonCoupling.lean",
+  "path": "historical/FINAL-TWO-INPUTS-P0-P1/exact/SkeletonCoupling.lean",
+  "module": null,
+  "sha256": "396cabdba787442473503f4fe6bf3176ecf5adc162cc31dd4b05a5f3d160baea"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/BridgeQuestionB.lean",
+  "path": "src/BridgeQuestionB.lean",
+  "module": "BridgeQuestionB",
+  "sha256": "bced4944d1d52eb71e12411cc75828b12c18f746cfe21b3d95c3b37ac7f407ac"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinCalibration.lean",
+  "path": "src/DynkinCalibration.lean",
+  "module": "DynkinCalibration",
+  "sha256": "81b7b3c2a916c29250dfb982307b5c4dc95cdaaa037e93df1e13cc14b091f132"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinCellExtension.lean",
+  "path": "src/DynkinCellExtension.lean",
+  "module": "DynkinCellExtension",
+  "sha256": "ae35e2c9de83f578894aab18d567a9dfab6fa260120310b96bdab833ef246506"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinDirectionalTaylor.lean",
+  "path": "src/DynkinDirectionalTaylor.lean",
+  "module": "DynkinDirectionalTaylor",
+  "sha256": "f00b3bd1f9fa5140efbcc6f23ff4fbb29e9899dcb727808b284439ddb2777cee"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinElasticBudget.lean",
+  "path": "src/DynkinElasticBudget.lean",
+  "module": "DynkinElasticBudget",
+  "sha256": "a3946dab8f44a6ebbcd63e6c4fc69132001b38c90514a868fa6b0535288b6c38"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinEndpoints.lean",
+  "path": "src/DynkinEndpoints.lean",
+  "module": "DynkinEndpoints",
+  "sha256": "74c29f35fa8550d52afe3d87a3299e09e44cd18525320b71a8be3980a55cf670"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinFourthMoment.lean",
+  "path": "src/DynkinFourthMoment.lean",
+  "module": "DynkinFourthMoment",
+  "sha256": "fdc043ff88f22f62f94ec927ce377e5bd8a833cb5539855744e2e13e34ad1aeb"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinGaussian.lean",
+  "path": "src/DynkinGaussian.lean",
+  "module": "DynkinGaussian",
+  "sha256": "e0efd9cec35316c8828818bd9acb4ad962973672b96e62dc63927ed8b444b65b"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinHomogeneousBudget.lean",
+  "path": "src/DynkinHomogeneousBudget.lean",
+  "module": "DynkinHomogeneousBudget",
+  "sha256": "f9b36355f14894968577f4432f32429bafe718287b055d9a2c347244b44ebaee"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinIncrementHistory.lean",
+  "path": "src/DynkinIncrementHistory.lean",
+  "module": "DynkinIncrementHistory",
+  "sha256": "ec86fc97df9861ee226ac2394f9defe9e2358c495c801df0262e1dceff305f55"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinIncrements.lean",
+  "path": "src/DynkinIncrements.lean",
+  "module": "DynkinIncrements",
+  "sha256": "460cc737fd560b0ba8e1294c26eab176a656b8448d00eb7cadaec163842f1eaa"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinIntegrable.lean",
+  "path": "src/DynkinIntegrable.lean",
+  "module": "DynkinIntegrable",
+  "sha256": "e917bcb845531053ecb6ff419d2254ff59425649ce23c7fb50c116db31cf5070"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinLimit.lean",
+  "path": "src/DynkinLimit.lean",
+  "module": "DynkinLimit",
+  "sha256": "66e37e53f5256c666370eb9ffdc8eb0e2a5b32f18049b0545d9d673a324ba454"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinMeshState.lean",
+  "path": "src/DynkinMeshState.lean",
+  "module": "DynkinMeshState",
+  "sha256": "654929be859cba3bf14f0bc1c58595a8df5725b10b1bfb8d8d14996057cd2c14"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinRiemann.lean",
+  "path": "src/DynkinRiemann.lean",
+  "module": "DynkinRiemann",
+  "sha256": "1e54f16cca353bf39e045064119b273eef167e338786ca49831e36194a6e1188"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinSpinMoments.lean",
+  "path": "src/DynkinSpinMoments.lean",
+  "module": "DynkinSpinMoments",
+  "sha256": "ba5fe99e965a9e22da4b3f8c9bfdb7e0b2187336659a5ce399a8ce3381fba6df"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinSplit.lean",
+  "path": "src/DynkinSplit.lean",
+  "module": "DynkinSplit",
+  "sha256": "11bfac552457818f67f888c84116b64b69e74c2af996a50ad3fbfe43808b9f34"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinSplitConvergence.lean",
+  "path": "src/DynkinSplitConvergence.lean",
+  "module": "DynkinSplitConvergence",
+  "sha256": "946a02fe46e4d35bbf10fbd22821441a4cdf3f0eba52d2199dd8f3be73786357"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinTaylorStep.lean",
+  "path": "src/DynkinTaylorStep.lean",
+  "module": "DynkinTaylorStep",
+  "sha256": "04674aafc2291866a24bf1fab09f834228ea7984c68c4d8ccb947d858316a9da"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinTelescope.lean",
+  "path": "src/DynkinTelescope.lean",
+  "module": "DynkinTelescope",
+  "sha256": "398207f85f2dc051e42b14d87c1cdddaa280c4d1a45b90129366cf31ee5e440f"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/DynkinWeakStep.lean",
+  "path": "src/DynkinWeakStep.lean",
+  "module": "DynkinWeakStep",
+  "sha256": "9ffb712cabedc486ab4c1f409eb31a12340ac13400db1884a7f52ca6e97b9e01"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/lean/FixedInitialQuadraticDynkin.lean",
+  "path": "src/FixedInitialQuadraticDynkin.lean",
+  "module": "FixedInitialQuadraticDynkin",
+  "sha256": "2b3e497eb5265a5501ab06cb9de4d78314e8f8dc87c91b8ff31435cfb5de5cf9"
+ },
+ {
+  "archive": "H2PATH-DYNKIN-1.zip",
+  "member": "H2PATH-DYNKIN-1/logs/InspectDynkin.lean",
+  "path": "historical/DYNKIN-1/logs/InspectDynkin.lean",
+  "module": null,
+  "sha256": "67f3c5ed5b8a34340f52447dbbbc8da7485c331055c11b6f46f9c6b2b31cf658"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalAdapted.lean",
+  "path": "src/ConditionalAdapted.lean",
+  "module": "ConditionalAdapted",
+  "sha256": "a92b957af5e2165dfe4b8d029c4b8f0d877069b9892663086223c4b9f26385a4"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalCalibration.lean",
+  "path": "src/ConditionalCalibration.lean",
+  "module": "ConditionalCalibration",
+  "sha256": "1f6b0727186efa36469d74075f75176ffb08522cd49fe1d2a66f1488fd0cf5ec"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalCompensator.lean",
+  "path": "src/ConditionalCompensator.lean",
+  "module": "ConditionalCompensator",
+  "sha256": "7ce76aaefedeeefe7907776d3a328fb92a22da56df3899a3ccd16a159880421c"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalFiltration.lean",
+  "path": "src/ConditionalFiltration.lean",
+  "module": "ConditionalFiltration",
+  "sha256": "af59c90a7498fa93a50d05197f653b77f3a5d14c53f289ed04188018da6c071c"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalMean.lean",
+  "path": "src/ConditionalMean.lean",
+  "module": "ConditionalMean",
+  "sha256": "ede5a7befab6eabe9a1617c068ed989acdb71ae2aa692d76aed77344b0fe565b"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalNatural.lean",
+  "path": "src/ConditionalNatural.lean",
+  "module": "ConditionalNatural",
+  "sha256": "94fef028050b6c55473e543b70f31fa0cad5de63819ad51d5cf369e93381fa83"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalPathIncrement.lean",
+  "path": "src/ConditionalPathIncrement.lean",
+  "module": "ConditionalPathIncrement",
+  "sha256": "527f2e63c72b2f289b670336420cbd3ad2920d2f167aa5b8b29aa07f38209cae"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalProduct.lean",
+  "path": "src/ConditionalProduct.lean",
+  "module": "ConditionalProduct",
+  "sha256": "4ebe5bc02dfa4af5b2439a7fc353cb3b3e25409af599ab9e58e42680b1b32ee5"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalQuadraticDynkin.lean",
+  "path": "src/ConditionalQuadraticDynkin.lean",
+  "module": "ConditionalQuadraticDynkin",
+  "sha256": "aa9651efeb07c71adb31dde1081a216b0bf8098ac66e031f0884c973f562d346"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalRestart.lean",
+  "path": "src/ConditionalRestart.lean",
+  "module": "ConditionalRestart",
+  "sha256": "d0507948ab8da2faafc8ad802b4a456bf43a2b807ea1c381a1380b03adea4133"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalSlowLaw.lean",
+  "path": "src/ConditionalSlowLaw.lean",
+  "module": "ConditionalSlowLaw",
+  "sha256": "6f0bde268e74d128f098e3c9079d6df33232fd784bb551b1d834ccbf82c54dc4"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ConditionalSlowQuadraticDynkin.lean",
+  "path": "src/ConditionalSlowQuadraticDynkin.lean",
+  "module": "ConditionalSlowQuadraticDynkin",
+  "sha256": "f437c0183f6f23f56929bc5456ba2df26d7a3ab509907cf12054689a50749014"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/lean/ExpectedConditional.lean",
+  "path": "src/ExpectedConditional.lean",
+  "module": "ExpectedConditional",
+  "sha256": "e87f7b9a82df2ce723b1b4db4876d285b225f498ebd6b816554bb12232666244"
+ },
+ {
+  "archive": "H2PATH-CONDITIONAL-DYNKIN-2.zip",
+  "member": "H2PATH-CONDITIONAL-DYNKIN-2/logs/InspectConditional.lean",
+  "path": "historical/CONDITIONAL-DYNKIN-2/logs/InspectConditional.lean",
+  "module": null,
+  "sha256": "d452dcde8fba3b3d2df5ca380106604aa59a2a8752b87fc4d41f5f819fd802eb"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ExpectedProductSquare.lean",
+  "path": "src/ExpectedProductSquare.lean",
+  "module": "ExpectedProductSquare",
+  "sha256": "92775912a1fe3afcec33352f87cf47a41ec7cea29d0b82bc282ff29c59782db4"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductCalibration.lean",
+  "path": "src/ProductCalibration.lean",
+  "module": "ProductCalibration",
+  "sha256": "7cb8e8569e9a0d7a81dc94493e6938c7c6f0f95c856cc8837217ecd031203e5f"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductConditionalFormula.lean",
+  "path": "src/ProductConditionalFormula.lean",
+  "module": "ProductConditionalFormula",
+  "sha256": "7c390ddf68a82674c8104760bb09e939bb8983fc11e29f98b779042fabb316eb"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductConditionalSquare.lean",
+  "path": "src/ProductConditionalSquare.lean",
+  "module": "ProductConditionalSquare",
+  "sha256": "2a866bbb0f6a66433779d61d6fe7086bd4d205d536be732526310f18372101e5"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductConditionalSquareKernel.lean",
+  "path": "src/ProductConditionalSquareKernel.lean",
+  "module": "ProductConditionalSquareKernel",
+  "sha256": "7fdd6b6ecfa05436b28054f190ad6de6cb25baa8dc88bd8ffa600182d11864b8"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductConditionalTransfer.lean",
+  "path": "src/ProductConditionalTransfer.lean",
+  "module": "ProductConditionalTransfer",
+  "sha256": "f08cc74c5d9067d17284943360ebb6945b312002c1c3ebfbffd46430502c2618"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductConditionalWindow.lean",
+  "path": "src/ProductConditionalWindow.lean",
+  "module": "ProductConditionalWindow",
+  "sha256": "f12f19aced530f909c28ebae8d1e8a9738eab5a9a2616cd8ac4c09cdd5593394"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductElastic.lean",
+  "path": "src/ProductElastic.lean",
+  "module": "ProductElastic",
+  "sha256": "8ebc6094b08dfa770b7aa797769a1f390ecafb4c66dd08a25563abe3e34cb3c6"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductFixed.lean",
+  "path": "src/ProductFixed.lean",
+  "module": "ProductFixed",
+  "sha256": "2582750713e77084284f2c69d413ca0127e0400801696db12338fdcfa8845114"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductLimit.lean",
+  "path": "src/ProductLimit.lean",
+  "module": "ProductLimit",
+  "sha256": "389f14900068e5c9fad74a1ccc62cc5179ba28fc17025078c5e1b94a62cfd9bc"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductObservable.lean",
+  "path": "src/ProductObservable.lean",
+  "module": "ProductObservable",
+  "sha256": "7c9671eec5eba9a57e1e2bcfa5b0a5e1cd127185219e6a4c3ca8ce97ff8190c5"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductOriginalMean.lean",
+  "path": "src/ProductOriginalMean.lean",
+  "module": "ProductOriginalMean",
+  "sha256": "c0b3304fe77ec11b3a1f4dba696b2494a57b70b4c1d9e712e90d9d81b6e90763"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductSquareCross.lean",
+  "path": "src/ProductSquareCross.lean",
+  "module": "ProductSquareCross",
+  "sha256": "cda1b52d443c8793b46632cb0f5100c93f5f580551f84c5d9923fda8c9602131"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductSquareMean.lean",
+  "path": "src/ProductSquareMean.lean",
+  "module": "ProductSquareMean",
+  "sha256": "00acd40434965376ae02165bbcfd626a0293aa89d1bc49d11925fc4918ed340c"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/ProductSquarePrimitive.lean",
+  "path": "src/ProductSquarePrimitive.lean",
+  "module": "ProductSquarePrimitive",
+  "sha256": "89b684389491d3009f9900080c3f7b43772d0e54ced99927d686fb51943a416d"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/QuarticRotation.lean",
+  "path": "src/QuarticRotation.lean",
+  "module": "QuarticRotation",
+  "sha256": "f85779dcbf0cecc8f7b37d693c72b125641dc770be25c24e00f85891237006c0"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/lean/QuarticRotationTaylor.lean",
+  "path": "src/QuarticRotationTaylor.lean",
+  "module": "QuarticRotationTaylor",
+  "sha256": "f0ad11fbb36d4ed0f09d8908986aa4fac75ce32cbafb5639a9cad064b1616fab"
+ },
+ {
+  "archive": "H2PATH-PRODUCT-DYNKIN-3.zip",
+  "member": "H2PATH-PRODUCT-DYNKIN-3/logs/InspectProductSquare.lean",
+  "path": "historical/PRODUCT-DYNKIN-3/logs/InspectProductSquare.lean",
+  "module": null,
+  "sha256": "93b4d2fad78a0628a677e2fcb30c6725ccdb3b8877a2156e2a5e76c4d65ee1e0"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/ExpectedHeatCost.lean",
+  "path": "src/ExpectedHeatCost.lean",
+  "module": "ExpectedHeatCost",
+  "sha256": "7bec651296cf1c484baf6af814386252a425591a1e5a83afcf08025ba611bb42"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatBackwardExpansion.lean",
+  "path": "src/HeatBackwardExpansion.lean",
+  "module": "HeatBackwardExpansion",
+  "sha256": "f19a65a56a44fb15db80827286516acce4885ce68ea976e8d91ee5ec328b14fd"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatBracket.lean",
+  "path": "src/HeatBracket.lean",
+  "module": "HeatBracket",
+  "sha256": "56182cf2b942d12eb9cb6b8238024bb0a65bbfba9a53af165d7ab08496fe6bcd"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatCoordinateMoment.lean",
+  "path": "src/HeatCoordinateMoment.lean",
+  "module": "HeatCoordinateMoment",
+  "sha256": "cb4660cc0181aebe6d7d8c2a1bbfd110b25f8a275781071b2feeea3d096bc33e"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatCoordinates.lean",
+  "path": "src/HeatCoordinates.lean",
+  "module": "HeatCoordinates",
+  "sha256": "b015970b9af096592c5357c654b36a2f40417695254f7266c6b9f19b9aacefc0"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatDiffusiveClock.lean",
+  "path": "src/HeatDiffusiveClock.lean",
+  "module": "HeatDiffusiveClock",
+  "sha256": "26184fe3bcfc81f612887bcc714c3bdd8e64f4b5ff179e454be252adb42ee742"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatDissipation.lean",
+  "path": "src/HeatDissipation.lean",
+  "module": "HeatDissipation",
+  "sha256": "633cbe38b6354bb185b94b1b64260a5ebf3b86bffc8be1cb88d3d9ec5e2e0faa"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatExpansion.lean",
+  "path": "src/HeatExpansion.lean",
+  "module": "HeatExpansion",
+  "sha256": "f57ac0a4f030d46bc6c87eb51eb0acd2378229572afc87b05bb7b27b873efd07"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatExpansionAlgebra.lean",
+  "path": "src/HeatExpansionAlgebra.lean",
+  "module": "HeatExpansionAlgebra",
+  "sha256": "79f423afb824f37b21c67124c75c1b3648bc4ebce78856ee7435e58416466f42"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatFourthMoment.lean",
+  "path": "src/HeatFourthMoment.lean",
+  "module": "HeatFourthMoment",
+  "sha256": "43eb1cbd097ddacec3550e10e8700f5b90397f8f143d8bda40e2d0b82aaad003"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatGeneratorBridge.lean",
+  "path": "src/HeatGeneratorBridge.lean",
+  "module": "HeatGeneratorBridge",
+  "sha256": "87dc13ab638c6637fa5ea2f7136d955c58a0900e0dc4d2608b3db79f92d5d290"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatIntegratedBracket.lean",
+  "path": "src/HeatIntegratedBracket.lean",
+  "module": "HeatIntegratedBracket",
+  "sha256": "eb0c176b105090b62563c34e7892851e06520c698ff165a537fac9a9fea770f9"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatMeanContinuity.lean",
+  "path": "src/HeatMeanContinuity.lean",
+  "module": "HeatMeanContinuity",
+  "sha256": "30bc33bb54d776e36a57a0ed7aec11900038a16fffd8b0ddb05f0f390780b766"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatModeCenter.lean",
+  "path": "src/HeatModeCenter.lean",
+  "module": "HeatModeCenter",
+  "sha256": "b4a042e503c1e79113618d3f504d26046e137752e0ba82a0187388e4415bb8ed"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatModeCost.lean",
+  "path": "src/HeatModeCost.lean",
+  "module": "HeatModeCost",
+  "sha256": "647bad5a355eede7814982df721aeafd95fdaf5bc95143bd88dc5cb4e32836b6"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatModeProcess.lean",
+  "path": "src/HeatModeProcess.lean",
+  "module": "HeatModeProcess",
+  "sha256": "8a2bf817efcca53fbc7c3db13d890bd2859173b4f283025049818c83afe86609"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatRankFour.lean",
+  "path": "src/HeatRankFour.lean",
+  "module": "HeatRankFour",
+  "sha256": "40e0fddeddfa7b84575b4270982d3da372109d02da7ac937a040dfeb970df135"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatReferenceClock.lean",
+  "path": "src/HeatReferenceClock.lean",
+  "module": "HeatReferenceClock",
+  "sha256": "5ddd6422ebe33e52a342bfa9c83ebdf36310cc22074921f5691b941165d7153b"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatReverse.lean",
+  "path": "src/HeatReverse.lean",
+  "module": "HeatReverse",
+  "sha256": "90bf954d0cf63b74019e525a97a491c71d25c3e2230e512da7d39bd825fe75e1"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatTest.lean",
+  "path": "src/HeatTest.lean",
+  "module": "HeatTest",
+  "sha256": "f16b6f2d8b6760e9184aef894ce319298a03160133fa0b7bcbe0087510fe26e0"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatVariance.lean",
+  "path": "src/HeatVariance.lean",
+  "module": "HeatVariance",
+  "sha256": "4d1b85aca6d3437e661e046289fd9d608b7a0e88f909c93a6a024b02fe6f0031"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatVarianceConversion.lean",
+  "path": "src/HeatVarianceConversion.lean",
+  "module": "HeatVarianceConversion",
+  "sha256": "522aa1fc8510b47413eff03a4d37a33cbd35444758ad639e0f9e2437ea53cc44"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatWeightedCost.lean",
+  "path": "src/HeatWeightedCost.lean",
+  "module": "HeatWeightedCost",
+  "sha256": "128dca94221fd1c4ea84e4b830d6ffa05d4359de007a4494571f47a416a0479e"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatWeightedMartingale.lean",
+  "path": "src/HeatWeightedMartingale.lean",
+  "module": "HeatWeightedMartingale",
+  "sha256": "6550f6c16c3ccab2c92ea9bfd4dc5eebaa617e2affb94c545e142b1b1b59dcd1"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatWeightedMean.lean",
+  "path": "src/HeatWeightedMean.lean",
+  "module": "HeatWeightedMean",
+  "sha256": "1a9d49891dc8030bc231fe4c31050a7364d8fdfcba7e7b36cdd58039cc92b054"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/lean/HeatWeightedSlowCost.lean",
+  "path": "src/HeatWeightedSlowCost.lean",
+  "module": "HeatWeightedSlowCost",
+  "sha256": "ae3924aa6d26c37e8255de7521e0de3f8005b352bd95795fb749e2afc2c52113"
+ },
+ {
+  "archive": "H2PATH-HEAT-BACKWARD-4.zip",
+  "member": "H2PATH-HEAT-BACKWARD-4/logs/InspectHeatCost.lean",
+  "path": "historical/HEAT-BACKWARD-4/logs/InspectHeatCost.lean",
+  "module": null,
+  "sha256": "aca81a9512deb28a34471b7bc10ab7d1337d1ff175e6d0a065364238dee4d564"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/ExpectedOscillation.lean",
+  "path": "src/ExpectedOscillation.lean",
+  "module": "ExpectedOscillation",
+  "sha256": "7e30d61dfc63f9f8037a0a8f29d40c2639667e433d36ea5ff7bad95dd84d04a5"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscBoundary.lean",
+  "path": "src/OscBoundary.lean",
+  "module": "OscBoundary",
+  "sha256": "c563d79228f861a1c44b5187f3fc2705b7b4704c9b989834ff8c7de567fc6cd4"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscBracketCost.lean",
+  "path": "src/OscBracketCost.lean",
+  "module": "OscBracketCost",
+  "sha256": "88c53b92a051fb6f211a993ce21ad40b2293ce1d0c7782d1f1a3b25f6a31189d"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscBracketLocal.lean",
+  "path": "src/OscBracketLocal.lean",
+  "module": "OscBracketLocal",
+  "sha256": "5f1af2b0111e6fa6bb0238fb69f5e95e14ffae89388028c04ef18913b0d1f7a5"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscBracketMoment.lean",
+  "path": "src/OscBracketMoment.lean",
+  "module": "OscBracketMoment",
+  "sha256": "0900b9d7825fb2583ddbade6414ca0b844acdcddb91708519a829aa4b6106f06"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscCalibration.lean",
+  "path": "src/OscCalibration.lean",
+  "module": "OscCalibration",
+  "sha256": "3e2e6510a4998303466030b0401ad8be427bdbe486c5e50a0adba951939cd708"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscCurrent.lean",
+  "path": "src/OscCurrent.lean",
+  "module": "OscCurrent",
+  "sha256": "afefc7139efb8890e6368b07dd1de15410c65326089847f4d126eed46332fbc0"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscCurrentPath.lean",
+  "path": "src/OscCurrentPath.lean",
+  "module": "OscCurrentPath",
+  "sha256": "f7fc47431a4c9e5745d6cb51f77f2804a3cd3441ee9acdffbfa56c3eaed48cd7"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscEnergyBounds.lean",
+  "path": "src/OscEnergyBounds.lean",
+  "module": "OscEnergyBounds",
+  "sha256": "e55a9eea61148256f27b8f8611e1fd9754e7a9d6dab3af2621219d5b1bf15d15"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscForward.lean",
+  "path": "src/OscForward.lean",
+  "module": "OscForward",
+  "sha256": "8c15257f1766e7cb5ae71b457c926a587516b0cc14cac2afc3308c5fd4a6a046"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscMax.lean",
+  "path": "src/OscMax.lean",
+  "module": "OscMax",
+  "sha256": "351dc1a99947ad83eef512f20a3a6bc5b0d8d40e6e5f877a53015ed18408cb33"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscMaxGrid.lean",
+  "path": "src/OscMaxGrid.lean",
+  "module": "OscMaxGrid",
+  "sha256": "d5773c7d0d6937965fb58b1a104943e7126507783acdbc7928a58666c13b053b"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscModes.lean",
+  "path": "src/OscModes.lean",
+  "module": "OscModes",
+  "sha256": "7b919c4d73d8e655b8dd94337d7ed35852da41198261faa6b4048e2cae197d2c"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscModulus.lean",
+  "path": "src/OscModulus.lean",
+  "module": "OscModulus",
+  "sha256": "1e65b8e3005d10903203440054a8462060a9dffe6013c0af6e55f710557b3675"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscPathDecomposition.lean",
+  "path": "src/OscPathDecomposition.lean",
+  "module": "OscPathDecomposition",
+  "sha256": "d44a6fb6ea58dcd58c00ef08756f89119bdbe8e73f400d4112140cfd3344f5fc"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/OscProbability.lean",
+  "path": "src/OscProbability.lean",
+  "module": "OscProbability",
+  "sha256": "cc519ec6ee8d55fa2714ad28997a1a99d321e8d6729aa80550e6b154a22a225c"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/lean/Oscillation.lean",
+  "path": "src/Oscillation.lean",
+  "module": "Oscillation",
+  "sha256": "e922eae61e8a0dfcf5b5ddf2dd8833a430932ae045649197d6769d97abf8bae2"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/logs/InspectOscillation.lean",
+  "path": "historical/OSCILLATION-5/logs/InspectOscillation.lean",
+  "module": null,
+  "sha256": "52ca5d7663641ce2d2cd3e217b7f601dc62f43b52677757a35b44d5ff303818b"
+ },
+ {
+  "archive": "H2PATH-OSCILLATION-5.zip",
+  "member": "H2PATH-OSCILLATION-5/logs/StartingTypes.lean",
+  "path": "historical/OSCILLATION-5/logs/StartingTypes.lean",
+  "module": null,
+  "sha256": "e45f62870a7929dfcd65ea13a45d5a84564f7ca412fbf3b848877068fbe41a95"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/ExpectedMeanResponse.lean",
+  "path": "src/ExpectedMeanResponse.lean",
+  "module": "ExpectedMeanResponse",
+  "sha256": "9819dde42866bc5c4a26a71c2f69273be920ced1fa4da65e01ce2eb933f92af8"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanCorrelations.lean",
+  "path": "src/MeanCorrelations.lean",
+  "module": "MeanCorrelations",
+  "sha256": "91cb28b74f4ecda45ace5cb09f5051f9f333ebfa7b2e6accc1a3e58f52b002ea"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanGreen.lean",
+  "path": "src/MeanGreen.lean",
+  "module": "MeanGreen",
+  "sha256": "7f9c317413ac5ee4e920b65d225b3f0203523824fe0b9dd5831b91164ebc5080"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanGreenLocal.lean",
+  "path": "src/MeanGreenLocal.lean",
+  "module": "MeanGreenLocal",
+  "sha256": "1720ccc517360c1ebd71da3c1daf86f8b32f7625c66df2ece8b07390f1331e40"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanGreenOccupation.lean",
+  "path": "src/MeanGreenOccupation.lean",
+  "module": "MeanGreenOccupation",
+  "sha256": "8ba5efcee4e5984de46f501d77a962dc1728f7e2282357b75e0c7dbfac634d2e"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanGreenReplacement.lean",
+  "path": "src/MeanGreenReplacement.lean",
+  "module": "MeanGreenReplacement",
+  "sha256": "02d69b6a8f74253c06879b4b6b5cf39c3aa9ccb46201677118ed0637bbe7c0b1"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanLocalGenerator.lean",
+  "path": "src/MeanLocalGenerator.lean",
+  "module": "MeanLocalGenerator",
+  "sha256": "ba3ce007f2e6bafad2270fa0e35d106c7b33abf42aeb09be32ffd3b6e3b35ba7"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanOccupation.lean",
+  "path": "src/MeanOccupation.lean",
+  "module": "MeanOccupation",
+  "sha256": "2e9fe56876e61522ba20bb2ef56142c93881de690e763971cee0f42db0b511af"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanPairBounds.lean",
+  "path": "src/MeanPairBounds.lean",
+  "module": "MeanPairBounds",
+  "sha256": "20680ef93f0a96f2847f8b0c99444139d38a0204dcbe54d5b2ac82fa2ca210f7"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanPoisson.lean",
+  "path": "src/MeanPoisson.lean",
+  "module": "MeanPoisson",
+  "sha256": "88bb092c020a0d979b00493f411cb8ea99bfadfb64ac3effd8a46fed07ebff4c"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanPoissonBounds.lean",
+  "path": "src/MeanPoissonBounds.lean",
+  "module": "MeanPoissonBounds",
+  "sha256": "755d07b221e5f65e8d168e87562063d39a8ab81ef4ece57ccfeb1e772c093de6"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanPoissonLimit.lean",
+  "path": "src/MeanPoissonLimit.lean",
+  "module": "MeanPoissonLimit",
+  "sha256": "9efdded5a4ee371acd320b8fdd3343ff8e77f9adce8f6fe3465bd46472f342d2"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanRecurrence.lean",
+  "path": "src/MeanRecurrence.lean",
+  "module": "MeanRecurrence",
+  "sha256": "eef853cf19a8c667b5c11ec40b14fa38450bebc49ce8a8ce2b3d1ea201890b3c"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanResponse.lean",
+  "path": "src/MeanResponse.lean",
+  "module": "MeanResponse",
+  "sha256": "fa9ae8a386487204a6a744e56e941f0d75e6c46b8090c070856aca5383288854"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanShift.lean",
+  "path": "src/MeanShift.lean",
+  "module": "MeanShift",
+  "sha256": "2a1ef6a88458d52a8b63b8ae40031ae5cd6cde849f1197e712892d1d26a7cb5e"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanVolterra.lean",
+  "path": "src/MeanVolterra.lean",
+  "module": "MeanVolterra",
+  "sha256": "7f0b625db772886ae68f5abae5f8b672314040a7e22bbfb41958b574032b699a"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanVolterraFDR.lean",
+  "path": "src/MeanVolterraFDR.lean",
+  "module": "MeanVolterraFDR",
+  "sha256": "27d3449bb1f918b103389386a3bc1b590057502fa95276a80c75097bab40fe66"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanVolterraFourier.lean",
+  "path": "src/MeanVolterraFourier.lean",
+  "module": "MeanVolterraFourier",
+  "sha256": "d8a612c2cf7b09157795fb9c9cf5d0388f63bb0760b3028dd8d7e3b812b8c7c4"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanVolterraStability.lean",
+  "path": "src/MeanVolterraStability.lean",
+  "module": "MeanVolterraStability",
+  "sha256": "ef5d2d8b65767cc38741e8f04970ddda1936add57c6495f422e27d21f5b7460e"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/lean/MeanWindow.lean",
+  "path": "src/MeanWindow.lean",
+  "module": "MeanWindow",
+  "sha256": "f65891d32fa8ab09d26675373140ab697f8237c6c53ae4c955352a7899d1c407"
+ },
+ {
+  "archive": "H2PATH-MEAN-RESPONSE-6.zip",
+  "member": "H2PATH-MEAN-RESPONSE-6/logs/InspectMeanResponse.lean",
+  "path": "historical/MEAN-RESPONSE-6/logs/InspectMeanResponse.lean",
+  "module": null,
+  "sha256": "9f598f0212110c8e1ead7837e6c8de29c426045862ae591d94345159087309b0"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/ExpectedNonuniformInitial.lean",
+  "path": "src/ExpectedNonuniformInitial.lean",
+  "module": "ExpectedNonuniformInitial",
+  "sha256": "9e7273d4489867e271374ec7d4c7ab3b6caea47f88f6c00dea7022c8915aa4e8"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/InitialKinetic.lean",
+  "path": "src/InitialKinetic.lean",
+  "module": "InitialKinetic",
+  "sha256": "9ea2de4e81e42794f7f1f111f555871def94cdfd3e4e087fa3123be4d0ec4180"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/InitialLocalTemperature.lean",
+  "path": "src/InitialLocalTemperature.lean",
+  "module": "InitialLocalTemperature",
+  "sha256": "ff2792e660e4ba605a47e9f10d427932c48eda493b87223302010daa3701d9cd"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/InitialProduct.lean",
+  "path": "src/InitialProduct.lean",
+  "module": "InitialProduct",
+  "sha256": "72c4074921cd1d8d4946680fca052fe29f7abfee56f65b4169fd748b960d944b"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/InitialProfile.lean",
+  "path": "src/InitialProfile.lean",
+  "module": "InitialProfile",
+  "sha256": "dfd5d2feaea2f949a8a619b6136e0458b8cb4d1062bbeb4a909cd03a6ff02eaa"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/InitialProfileMeasure.lean",
+  "path": "src/InitialProfileMeasure.lean",
+  "module": "InitialProfileMeasure",
+  "sha256": "07094d1831681bb2b67ca4a1616a1decf84566360fcb25cb0b872d8ce86b7c9f"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/InitialProfileMode.lean",
+  "path": "src/InitialProfileMode.lean",
+  "module": "InitialProfileMode",
+  "sha256": "8c1193b2da6dc532ddb17961ad34d71fa3f9eb82eff2410970628626ee3734c5"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/InitialShellLaw.lean",
+  "path": "src/InitialShellLaw.lean",
+  "module": "InitialShellLaw",
+  "sha256": "d7c041de4a82aeb5287953a0b14a968c3e7fdf42c9d5afc753a568578fc1b18b"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/InitialSigns.lean",
+  "path": "src/InitialSigns.lean",
+  "module": "InitialSigns",
+  "sha256": "f22e641885c19e657909fcdafbac73d6365092e38daad3b89d00d29e4f922b35"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/lean/NonuniformInitial.lean",
+  "path": "src/NonuniformInitial.lean",
+  "module": "NonuniformInitial",
+  "sha256": "e1f61cb8b790329809302dd393c67411b291d2cde6e70dd43989d1355388ed8c"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/logs/InspectNonuniformInitial.lean",
+  "path": "historical/NONUNIFORM-INITIAL-1/logs/InspectNonuniformInitial.lean",
+  "module": null,
+  "sha256": "c7fe194900830ffa478635ec30d03b444433fdd84bf4868cf92f1cf4c1531a7d"
+ },
+ {
+  "archive": "H2PATH-NONUNIFORM-INITIAL-1.zip",
+  "member": "H2PATH-NONUNIFORM-INITIAL-1/logs/first-attempt/InspectNonuniformInitial.lean",
+  "path": "historical/NONUNIFORM-INITIAL-1/logs/first-attempt/InspectNonuniformInitial.lean",
+  "module": null,
+  "sha256": "57efacf2a4814eab0116153dfca631f00021886441a04fc9829044962af1b114"
+ },
+ {
+  "archive": "H2PATH-A-CITATION-GUIDE.zip",
+  "member": "H2PATH-A-CITATION-GUIDE/lean/BridgeQuestionA.lean",
+  "path": "src/BridgeQuestionA.lean",
+  "module": "BridgeQuestionA",
+  "sha256": "10938ac962be397c761c2e9ab69139403de6ca051f7113427d367a6105c67c76"
+ },
+ {
+  "archive": "H2PATH-A-CITATION-GUIDE.zip",
+  "member": "H2PATH-A-CITATION-GUIDE/lean/CitationScope.lean",
+  "path": "src/CitationScope.lean",
+  "module": "CitationScope",
+  "sha256": "50ff53dcbdfc181cf81a8a02e49261b48602d1eafe18592c84086d78a6fd0c2b"
+ },
+ {
+  "archive": "H2PATH-A-CITATION-GUIDE.zip",
+  "member": "H2PATH-A-CITATION-GUIDE/lean/ZaitsevMomentExample.lean",
+  "path": "src/ZaitsevMomentExample.lean",
+  "module": "ZaitsevMomentExample",
+  "sha256": "cd36515196d089c9161236c9c96abdfe3c240ecb0af31808c2d8f87694d9270f"
+ },
+ {
+  "archive": "H2PATH-A-CITATION-GUIDE.zip",
+  "member": "H2PATH-A-CITATION-GUIDE/logs/first-attempt/CitationScope.lean",
+  "path": "historical/A-CITATION-GUIDE/logs/first-attempt/CitationScope.lean",
+  "module": null,
+  "sha256": "b742945b5684a4ae7d62dbea055d06cfaf86e642b329026ce9967cc83042e337"
+ }
+]

@@ -1,0 +1,24 @@
+import HeatVariance
+import HeatDiffusiveClock
+import ConditionalSlowQuadraticDynkin
+import ProductConditionalSquare
+import H2Analysis.ReferenceHydro
+import HeatFourthMoment
+
+open H2Path.Model H2Path.Model.ResearchQuestion
+#print ReferenceHydroInputs
+#print modeModulusEvent
+#check mode_modulus_of_decomposition
+#print referenceTestValue
+#print legalInitial
+#print fourthMoment
+#print size
+#print trigTest
+#check slowLaw_reference_martingale
+#check slowLaw_conditional_square_increment
+#check physicalReference_linear_fourth
+#check legalInitial_dualFourthBound
+#check martingale_heatClock
+#check referenceHydro_variance_proved
+#print axioms slowLaw_conditional_square_increment
+#print axioms referenceHydro_variance_proved

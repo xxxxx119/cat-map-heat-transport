@@ -1,0 +1,10 @@
+{
+ "targets": [
+  "H2Path.Model.ResearchQuestion.referenceHydroTheorem_proved",
+  "H2Path.Model.ResearchQuestion.originalSupply_of_skeleton",
+  "H2Path.Model.ResearchQuestion.cat_lln_of_skeleton",
+  "H2Path.Model.ResearchQuestion.nonuniform_legalInitial_exists"
+ ],
+ "bytes": 523399452,
+ "sha256": "7bf79f83871e86068243fc9c0720afbefa7ae7e77c044ca25a7cb0fc81882289"
+}

@@ -1,0 +1,5 @@
+name = "h2path_audit"
+version = "0.1.0"
+defaultTargets = ["H2Path"]
+[[lean_lib]]
+name = "H2Path"

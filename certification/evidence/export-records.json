@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "exporter": {
+   "name": "lean4export",
+   "version": "3.1.0"
+  },
+  "format": {
+   "version": "3.1.0"
+  },
+  "lean": {
+   "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+   "version": "4.36.0"
+  }
+ },
+ "sha256": "7bf79f83871e86068243fc9c0720afbefa7ae7e77c044ca25a7cb0fc81882289",
+ "target_records": {
+  "H2Path.Model.ResearchQuestion.referenceHydroTheorem_proved": {
+   "line": 9352080,
+   "all": [
+    401541
+   ],
+   "levelParams": [],
+   "name": 401541,
+   "type": 8884570,
+   "value": 8884597
+  },
+  "H2Path.Model.ResearchQuestion.originalSupply_of_skeleton": {
+   "line": 9711913,
+   "all": [
+    409692
+   ],
+   "levelParams": [],
+   "name": 409692,
+   "type": 9234830,
+   "value": 9234835
+  },
+  "H2Path.Model.ResearchQuestion.cat_lln_of_skeleton": {
+   "line": 9716156,
+   "all": [
+    409749
+   ],
+   "levelParams": [],
+   "name": 409749,
+   "type": 9239001,
+   "value": 9239006
+  },
+  "H2Path.Model.ResearchQuestion.nonuniform_legalInitial_exists": {
+   "line": 9748212,
+   "all": [
+    410803
+   ],
+   "levelParams": [],
+   "name": 410803,
+   "type": 9269787,
+   "value": 9269827
+  }
+ },
+ "axiom_records": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

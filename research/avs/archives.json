@@ -1,0 +1,46 @@
+[
+  {
+    "id": "H2PATH-A-CITATION-GUIDE",
+    "sha256": "7c2ccf38ca18d9b1389bdc6cf7a0e490b04fc68dd5c508ba2b77343cb6da9664"
+  },
+  {
+    "id": "H2PATH-CLOCK-SUPPLY-2",
+    "sha256": "6a36e2a80969217432f48f6e8c4bb68d74dfcd6c2e4fab7bcab5930e96f54e1a"
+  },
+  {
+    "id": "H2PATH-CONDITIONAL-DYNKIN-2",
+    "sha256": "2d7fcb53daff4b733df64353e4f63be23e43136ad14f35589786d428e5cdedee"
+  },
+  {
+    "id": "H2PATH-DYNKIN-1",
+    "sha256": "a1e172be3ab4ecc5f774a10fac80abc0304de4a2a3459c4f8bc8b5f2a3b640bd"
+  },
+  {
+    "id": "H2PATH-FINAL-TWO-INPUTS-P0-P1",
+    "sha256": "61674cc4864e993287059eccb4d446a6943fc759c45317ca5ed365d12544f67f"
+  },
+  {
+    "id": "H2PATH-HEAT-BACKWARD-4",
+    "sha256": "6290eb4460ed8254e1802ea045a704c051e3291becc89070dfac5769d0faca9d"
+  },
+  {
+    "id": "H2PATH-LEAN-AUDIT-1",
+    "sha256": "2371631f9bbbe5f3c659a6c9956a443607c2b5aca0076e24c51ba3c7e70c87b6"
+  },
+  {
+    "id": "H2PATH-MEAN-RESPONSE-6",
+    "sha256": "5b1cb31ae5b27feebecf3d4afeaeda9de868f34c948b0d031edbbdc0747a2104"
+  },
+  {
+    "id": "H2PATH-NONUNIFORM-INITIAL-1",
+    "sha256": "b4299ec6d531dc4fd677616eeb5a83e5607d2c6706286e72e4e63daaf70bc613"
+  },
+  {
+    "id": "H2PATH-OSCILLATION-5",
+    "sha256": "c6f9d975d3d452091d41e160b44a3f2ca986f73fee46ad254b73bc448450c0a0"
+  },
+  {
+    "id": "H2PATH-PRODUCT-DYNKIN-3",
+    "sha256": "d2fb65c7554f4464b768e0c5526b4e6309e636acac925c6bd442139ce870b1a0"
+  }
+]

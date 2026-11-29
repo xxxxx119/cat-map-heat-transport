@@ -1,0 +1,138 @@
+FinalAudit.lean:7:5: warning: Ambiguous namespace `ResearchQuestion`: it is interpreted as `_root_.H2Path.Model.ResearchQuestion` because this `open` occurs inside `namespace H2Path.Model`, while `_root_.H2Path.ResearchQuestion` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.H2Path.Model.ResearchQuestion`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+referenceHydroTheorem_proved : ReferenceHydroTheorem
+originalSupply_of_skeleton : oneSiteSkeletonApprox → OriginalSupply
+cat_lln_of_skeleton : oneSiteSkeletonApprox → catDynamicLLNTarget
+nonuniform_legalInitial_exists : ∃ laws ρ,
+  (∀ (ω : ℝ), 0 < ω → legalInitial ω laws ρ) ∧
+    ↑ρ (Set.Ico 0 (1 / 2)) = 3 / 4 ∧
+      ↑ρ ≠ MeasureTheory.volume.restrict unitInterval ∧ ∫ (x : ℝ), trigTest 3 x ∂↑ρ = 1 / Real.pi
+def H2Path.Model.ReferenceHydroTheorem : Prop :=
+∀ (ω : ℝ),
+  0 < ω →
+    ∀ (laws : Laws) (ρ : MeasureTheory.ProbabilityMeasure ℝ),
+      legalInitial ω laws ρ →
+        ∀ (α : ℝ),
+          4 < α →
+            ∀ (T : ℝ) (hp : 0 < T) (ε : ℕ → ℝ),
+              (∀ (n : ℕ), 0 < ε n ∧ ε n ≤ size n ^ (-α)) → ReferenceHydroInputs ω laws T ⋯ ε
+structure H2Path.Model.ReferenceHydroInputs (ω : ℝ) (laws : Laws) (T : ℝ) (hT : 0 ≤ T) (ε : ℕ → ℝ) : Prop
+number of parameters: 5
+fields:
+  H2Path.Model.ReferenceHydroInputs.meanResponse : ∀ (j : ℕ),
+      2 ≤ j →
+        ∀ t ∈ Set.Ioc 0 T,
+          ∀ (δ : ℝ),
+            0 < δ →
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀ (z : State n),
+                  totalEnergy ω z = size n →
+                    |conditionalReferenceMean (referenceTestValue ω ε T hT j t n) z -
+                          heatMultiplier ω t j * observe ω z (trigTest j)| ≤
+                      δ
+  H2Path.Model.ReferenceHydroInputs.variance : ∀ (j : ℕ),
+      2 ≤ j →
+        ∀ t ∈ Set.Ioc 0 T,
+          Filter.Tendsto
+            (fun n =>
+              ∫⁻ (z : State n), conditionalReferenceVariance (referenceTestValue ω ε T hT j t n) z ∂slowLaw laws n)
+            Filter.atTop (nhds 0)
+  H2Path.Model.ReferenceHydroInputs.oscillation : ∀ (j : ℕ),
+      2 ≤ j →
+        ∀ (r : ℝ),
+          0 < r →
+            ∀ (η : ENNReal),
+              0 < η →
+                ∃ h,
+                  0 < h ∧
+                    ∀ᶠ (n : ℕ) in Filter.atTop,
+                      ((slowLaw laws n).prod (siteWienerLaw n))
+                          (modeModulusEvent T h r fun p t => referenceTestValue ω ε T hT j t n p) ≤
+                        η
+constructor:
+  H2Path.Model.ReferenceHydroInputs.mk {ω : ℝ} {laws : Laws} {T : ℝ} {hT : 0 ≤ T} {ε : ℕ → ℝ}
+    (meanResponse :
+      ∀ (j : ℕ),
+        2 ≤ j →
+          ∀ t ∈ Set.Ioc 0 T,
+            ∀ (δ : ℝ),
+              0 < δ →
+                ∀ᶠ (n : ℕ) in Filter.atTop,
+                  ∀ (z : State n),
+                    totalEnergy ω z = size n →
+                      |conditionalReferenceMean (referenceTestValue ω ε T hT j t n) z -
+                            heatMultiplier ω t j * observe ω z (trigTest j)| ≤
+                        δ)
+    (variance :
+      ∀ (j : ℕ),
+        2 ≤ j →
+          ∀ t ∈ Set.Ioc 0 T,
+            Filter.Tendsto
+              (fun n =>
+                ∫⁻ (z : State n), conditionalReferenceVariance (referenceTestValue ω ε T hT j t n) z ∂slowLaw laws n)
+              Filter.atTop (nhds 0))
+    (oscillation :
+      ∀ (j : ℕ),
+        2 ≤ j →
+          ∀ (r : ℝ),
+            0 < r →
+              ∀ (η : ENNReal),
+                0 < η →
+                  ∃ h,
+                    0 < h ∧
+                      ∀ᶠ (n : ℕ) in Filter.atTop,
+                        ((slowLaw laws n).prod (siteWienerLaw n))
+                            (modeModulusEvent T h r fun p t => referenceTestValue ω ε T hT j t n p) ≤
+                          η) :
+    ReferenceHydroInputs ω laws T hT ε
+def H2Path.Model.OriginalSupply : Prop :=
+∀ (ω : ℝ),
+  0 < ω →
+    ∀ (laws : Laws) (ρ : MeasureTheory.ProbabilityMeasure ℝ),
+      legalInitial ω laws ρ →
+        ∀ (α : ℝ),
+          4 < α →
+            ∀ (T : ℝ),
+              0 ≤ T →
+                ∀ (ε : ℕ → ℝ),
+                  (∀ (n : ℕ), 0 < ε n ∧ ε n ≤ size n ^ (-α)) → ∃ Ω m, Nonempty (ModeCoupling ω laws ρ T ε Ω)
+def H2Path.Model.oneSiteSkeletonApprox : Prop :=
+∃ C,
+  0 ≤ C ∧
+    ∀ (L : ℕ),
+      ∃ μ,
+        ((↑μ).fst = MeasureTheory.Measure.pi fun x => coordinateHaar) ∧
+          (↑μ).snd = wienerGridLaw L ∧
+            ∫⁻ (x : Plane × WienerGrid L), skeletonSquared L x ∂↑μ ≤ ENNReal.ofReal (C * (1 + Real.log (2 + ↑L)) ^ 4)
+def H2Path.Model.catDynamicLLNTarget : Prop :=
+∀ (ω : ℝ),
+  0 < ω →
+    ∀ (laws : Laws) (ρ : MeasureTheory.ProbabilityMeasure ℝ),
+      legalInitial ω laws ρ →
+        ∀ (α : ℝ),
+          4 < α →
+            ∀ (T : ℝ),
+              0 ≤ T →
+                ∀ (ε : ℕ → ℝ),
+                  (∀ (n : ℕ), 0 < ε n ∧ ε n ≤ size n ^ (-α)) →
+                    ∀ (δ : ℝ),
+                      0 < δ → Filter.Tendsto (fun n => ↑(laws n) (badEvent ω (ε n) T δ ρ)) Filter.atTop (nhds 0)
+def H2Path.Model.legalInitial : ℝ → Laws → MeasureTheory.ProbabilityMeasure ℝ → Prop :=
+fun ω laws ρ =>
+  ↑ρ unitInterval = 1 ∧
+    (∀ (n : ℕ),
+        (∀ᵐ (w : Sample n) ∂↑(laws n), totalEnergy ω w.1 = size n ∧ w.2.2 ∈ unitInterval) ∧
+          fastInFundamentalDomain ↑(laws n) ∧ independentHaarRectangles ↑(laws n)) ∧
+      (∀ (φ : ℝ → ℝ),
+          Continuous φ →
+            unitPeriodic φ →
+              Filter.Tendsto (fun n => initialMean ω (↑(laws n)) φ) Filter.atTop (nhds (∫ (u : ℝ), φ u ∂↑ρ))) ∧
+        (∃ m, ∀ (δ : ℝ), 0 < δ → ∃ n₀, ∀ n ≥ n₀, ∀ (φ : ℝ → ℝ), smoothUnitBall m φ → initialVar ω (↑(laws n)) φ < δ) ∧
+          fourthMoment ω laws
+'H2Path.Model.ResearchQuestion.referenceHydroTheorem_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H2Path.Model.ResearchQuestion.originalSupply_of_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H2Path.Model.ResearchQuestion.cat_lln_of_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H2Path.Model.ResearchQuestion.nonuniform_legalInitial_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

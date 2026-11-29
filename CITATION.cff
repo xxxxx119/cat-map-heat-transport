@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you refer to this preliminary research record, cite the exact GitHub commit or a versioned archival release. Independent expert review and priority assessment are pending."
+title: "A dynamic law of large numbers for heat transport under cat-map forcing"
+authors:
+  - name: "xxxxx119 (H2PATH research archive)"
+version: "public-v1"
+repository-code: "https://github.com/xxxxx119/cat-map-heat-transport"
+url: "https://github.com/xxxxx119/cat-map-heat-transport"
+type: software

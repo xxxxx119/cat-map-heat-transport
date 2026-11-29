@@ -2,7 +2,7 @@
 
 **H2PATH — preliminary research record.** Mathematical manuscript fixed on 26 November 2026 (submission v3). Independent expert review and priority assessment are pending. This is not a claim of peer-reviewed correctness, an unconditional Lean proof of the final cat theorem, or world-first priority.
 
-This initial GitHub publication records the proposed theorem, assumptions, proof architecture and exact formal verification boundary. The full manuscripts, Lean source tree and verification package are not yet attached.
+This initial GitHub publication records the proposed theorem, assumptions, proof architecture and exact formal verification boundary. The public v1 edition includes the mathematical manuscripts, Lean source tree and selected verification records; see [publication guide](PUBLICATION.md).
 
 ## Microscopic model
 
@@ -92,4 +92,16 @@ GPT and Claude assisted in constructing and reviewing mathematical arguments; Co
 Frozen expert-review submission v3 (FIRST-SEND archive), SHA-256:
 `15ef34292f1b01c6553cdfb0d555680e78ac3ccaf20b2147a98c3e38481f5603`.
 
-This hash identifies the prior frozen archive; it does not mean that archive is already hosted here. Private correspondence, internal AI audit logs and third-party PDFs are not part of this initial publication.
+This hash identifies the prior frozen expert-review archive, not the derived public edition. Private correspondence, internal AI audit logs and third-party PDFs are not part of this initial publication.
+
+
+## Public research files
+
+- [Publication guide](PUBLICATION.md)
+- [Three-page English summary (PDF)](summary/English_Summary_revised.pdf)
+- [Integrated mathematical manuscript](research/PROOF.md) · [Definitions](research/DEFINITIONS.md)
+- [Lean source](research/formal/src) · [Final declarations](research/formal/src/MeanResponse.lean)
+- [Proof status](PROOF_STATUS.md) · [Formal scope](certification/FORMAL_SCOPE_EN.md) · [Reproduction guide](REPRODUCE.md)
+- [Public manifest](PUBLICATION_MANIFEST.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Citation metadata](CITATION.cff) · [Rights](RIGHTS.md) · [Japanese overview](README_JP.md)
+
+All 324 files from the public v1 archive are included individually in this repository. The original public ZIP has SHA-256 `64836567253920a53acc6d4bf9268441b43796fd24fe2cf4136b66891dd7dcd2`. The GitHub-generated source ZIP is a different container. The public edition omits third-party paper PDFs, private correspondence, internal audit records, external dependency ZIPs, generated ProofWidgets assets and the large raw proof export. Independent expert review and priority assessment remain pending. No new Lean rebuild is claimed.

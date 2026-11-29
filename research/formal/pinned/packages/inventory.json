@@ -1,0 +1,69 @@
+{
+ "mathlib": {
+  "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "url": "https://github.com/leanprover-community/mathlib4.git",
+  "zip_sha256": "d08c3ee45e17c979b7d6e3f62bd15b2a3d78419321188e552966acc678fcb48a",
+  "entries": 10867,
+  "checked_build_sources": 3080
+ },
+ "plausible": {
+  "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+  "url": "https://github.com/leanprover-community/plausible",
+  "zip_sha256": "2eaa863ee9cccff5352a878d43c068e37a856a1358cd62d76a7b1deb80f93ec9",
+  "entries": 41,
+  "checked_build_sources": 13
+ },
+ "LeanSearchClient": {
+  "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+  "url": "https://github.com/leanprover-community/LeanSearchClient",
+  "zip_sha256": "ee19a821ae4d1a3bd24fd971c91beee1a2e4480139099d61e3f954233affc3f9",
+  "entries": 19,
+  "checked_build_sources": 4
+ },
+ "importGraph": {
+  "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+  "url": "https://github.com/leanprover-community/import-graph",
+  "zip_sha256": "d0003c07fdf8dbf74a32fa6332c4f8ded89f542ca44936265692165c5e50e4d5",
+  "entries": 153,
+  "checked_build_sources": 38
+ },
+ "proofwidgets": {
+  "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+  "url": "https://github.com/leanprover-community/ProofWidgets4",
+  "zip_sha256": "6abcd8a47921373de49835718e7bfa4126b54d11389b51b6ed92f822845c924e",
+  "entries": 132,
+  "checked_build_sources": 13
+ },
+ "aesop": {
+  "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+  "url": "https://github.com/leanprover-community/aesop",
+  "zip_sha256": "0f2594efe5ea93459d182ce55f27d3a69b2d8d3ebe1a213709b8e80d5ab4bd4b",
+  "entries": 285,
+  "checked_build_sources": 132
+ },
+ "Qq": {
+  "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+  "url": "https://github.com/leanprover-community/quote4",
+  "zip_sha256": "3af3d577dcbafa63db8cd961e2a8c2d37d6876a476040cf632344e824db0ed16",
+  "entries": 40,
+  "checked_build_sources": 14
+ },
+ "batteries": {
+  "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+  "url": "https://github.com/leanprover-community/batteries",
+  "zip_sha256": "a5844aa020fa531fecf79cc380bb337a25a82d6db205f34c5a8c6c0073db50eb",
+  "entries": 341,
+  "checked_build_sources": 76
+ },
+ "Cli": {
+  "revision": "50810f72af7618bee62fe9800dc26e806c188703",
+  "url": "https://github.com/leanprover/lean4-cli",
+  "zip_sha256": "31ee3dee511c340591728d34ce3733784644abb3741ac74b3578a9dd6e0f4a3e",
+  "entries": 16,
+  "checked_build_sources": 0
+ },
+ "proofwidgets-generated-assets": {
+  "sha256": "9a2490faede267b7a1c3c8991be7281bf0cf44aa1d2696f9bff878fc62a5344d",
+  "source": "working copy widget/js used by include_str"
+ }
+}
