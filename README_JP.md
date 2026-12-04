@@ -8,9 +8,13 @@
 
 Leanのコードを先に読む必要はありません。元の模型・初期法・共通時計・すべての固定 α > 4 と全 ε 域を保持した、独立検討用の新しい解説版です。強近似Aは引用付き紙上証明で、Lean証明項は未完です。最終形式境界は `oneSiteSkeletonApprox → catDynamicLLNTarget` のままです。今回新たなLean再ビルドや専門家査読を実施したという意味ではありません。以下の旧固定版とそのDOIは保存しています。
 
-**Zenodo固定版（プレプリント）：** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [公開記録](https://zenodo.org/records/24657701)。2026年11月30日公開、版 `public-v1`、著者表記 `xxxxx119`（所属表記なし）。DOIは[固定コミット `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6) の334ファイルを識別するもので、後続のmainブランチの変更を含まない。独立した専門家による検証・優先権評価は未完である。
+**Zenodo読者版：** [DOI 10.5281/zenodo.24849389](https://doi.org/10.5281/zenodo.24849389) · [公開記録](https://zenodo.org/records/24849389)。2026年12月5日公開、版 `public-v2`、著者表記 `xxxxx119`（所属表記なし）。この版は読者版と[固定コミット `8ad10e2`](https://github.com/xxxxx119/cat-map-heat-transport/commit/8ad10e201594e642a07028941e1bf3b321814c0d) のリポジトリを収録する。後続の引用・案内文書の変更は、この固定スナップショットには含まれない。
 
-**引用形式：** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701
+**読者版の引用形式：** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v2) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24849389
+
+**Zenodo旧固定版（public-v1）：** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [公開記録](https://zenodo.org/records/24657701)。2026年11月30日公開、版 `public-v1`、著者表記 `xxxxx119`（所属表記なし）。DOIは[固定コミット `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6) の334ファイルを識別するもので、後続のmainブランチの変更を含まない。独立した専門家による検証・優先権評価は未完である。
+
+**旧固定版の引用形式：** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701
 
 外部の数学者による検証・新規性評価は未完です。本公開版は2026年11月26日に固定した研究原稿およびv3提出版を基準とする予備的研究記録です。
 

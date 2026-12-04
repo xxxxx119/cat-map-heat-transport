@@ -1,4 +1,4 @@
-# H2PATH — public research archive v1
+# H2PATH — public research archive and reader edition
 
 ## Start with the mathematical paper — reader edition, 5 December 2026
 
@@ -8,11 +8,15 @@
 
 The reader edition can be read without Lean. It reorganizes the frozen research record for independent review; it does not change the original model, initial law, common clock, or the full scale range for every fixed α > 4. The one-site strong approximation A retains its cited paper proof and remains unformalized. The final Lean boundary is still `oneSiteSkeletonApprox → catDynamicLLNTarget`. No new Lean rebuild or external expert endorsement is claimed. The original archive and its version DOI below are preserved.
 
-**Versioned preprint on Zenodo:** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [Record](https://zenodo.org/records/24657701). Published 30 November 2026, version `public-v1`, creator `xxxxx119` (no affiliation listed). The DOI identifies the fixed 334-file snapshot at [commit `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6), not subsequent changes to the live branch. Independent expert review and priority assessment remain pending.
+**Reader edition on Zenodo:** [DOI 10.5281/zenodo.24849389](https://doi.org/10.5281/zenodo.24849389) · [Record](https://zenodo.org/records/24849389). Published 5 December 2026, version `public-v2`, creator `xxxxx119` (no affiliation listed). This version archives the reader edition and the repository snapshot at [commit `8ad10e2`](https://github.com/xxxxx119/cat-map-heat-transport/commit/8ad10e201594e642a07028941e1bf3b321814c0d). Subsequent citation and navigation updates to the live branch are outside that snapshot.
 
-**Citation:** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701
+**Citation for the reader edition:** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v2) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24849389
 
-The DOI archives the original snapshot; later citation and navigation changes are not part of it. The frozen manifest applies to that snapshot.
+**Original version on Zenodo (public-v1):** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [Record](https://zenodo.org/records/24657701). Published 30 November 2026, version `public-v1`, creator `xxxxx119` (no affiliation listed). The DOI identifies the fixed 334-file snapshot at [commit `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6), not subsequent changes to the live branch. Independent expert review and priority assessment remain pending.
+
+**Citation for the original version:** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701
+
+The public-v1 DOI archives the original snapshot. The root `PUBLICATION_MANIFEST.json` and `SHA256SUMS.txt` describe that original publication; the reader edition has its own [manifest](reader-edition/2026-12-05/MANIFEST.json).
 
 **Preliminary research record, independent expert review and priority assessment pending.** This edition is based on the frozen 26 November 2026 H2PATH proof and the v3 expert-review submission. It does not assert peer-reviewed correctness, unconditional Lean formalization of the cat theorem, or world-first priority.
 
@@ -33,4 +37,4 @@ The public edition contains all 234 Lean files of v3-FIRST-SEND byte-for-byte, i
 
 The public edition omits private correspondence/review requests, internal AI and AVS audit records, old internal ZIPs, third-party paper PDFs, external dependency ZIPs and generated ProofWidgets assets, and the large raw proof export. The dependency pins and selected recorded outputs are included; the public edition by itself is **not** a standalone reproduction of every original run. No new Lean build or checker run is claimed.
 
-Original v3-FIRST-SEND ZIP SHA-256: `15ef34292f1b01c6553cdfb0d555680e78ac3ccaf20b2147a98c3e38481f5603`. This identifies the frozen input, not the new public archive. The public manifest identifies every public payload file.
+Original v3-FIRST-SEND ZIP SHA-256: `15ef34292f1b01c6553cdfb0d555680e78ac3ccaf20b2147a98c3e38481f5603`. This identifies the frozen input, not the new public archive. The original public manifest identifies the original publication payload; the reader edition has its own manifest.
