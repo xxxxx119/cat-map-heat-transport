@@ -1,5 +1,13 @@
 # H2PATH：cat写像駆動調和鎖の動的大数の法則
 
+## 最初に読む資料 — 2026年12月5日・読者版
+
+- **[英文数学論文（PDF・30頁）](reader-edition/2026-12-05/H2PATH_Reader_Edition.pdf)**：模型・仮定・強近似・経路比較・参照極限・最終定理を一本の通常の数学論文にまとめました。
+- **[日本語読解・検証ガイド（PDF・6頁）](reader-edition/2026-12-05/H2PATH_Reading_Guide_JA.pdf)**：物理的な問い、証明の流れ、検査すべき接続を説明します。
+- [編集可能なLaTeX・再現手順](reader-edition/2026-12-05/) · [読者用セット（ZIP）](reader-edition/downloads/H2PATH_Human_Review_Package_2026-12-05.zip)
+
+Leanのコードを先に読む必要はありません。元の模型・初期法・共通時計・すべての固定 α > 4 と全 ε 域を保持した、独立検討用の新しい解説版です。強近似Aは引用付き紙上証明で、Lean証明項は未完です。最終形式境界は `oneSiteSkeletonApprox → catDynamicLLNTarget` のままです。今回新たなLean再ビルドや専門家査読を実施したという意味ではありません。以下の旧固定版とそのDOIは保存しています。
+
 **Zenodo固定版（プレプリント）：** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [公開記録](https://zenodo.org/records/24657701)。2026年11月30日公開、版 `public-v1`、著者表記 `xxxxx119`（所属表記なし）。DOIは[固定コミット `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6) の334ファイルを識別するもので、後続のmainブランチの変更を含まない。独立した専門家による検証・優先権評価は未完である。
 
 **引用形式：** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701

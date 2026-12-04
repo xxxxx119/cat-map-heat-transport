@@ -1,0 +1,415 @@
+\section{The Wiener reference process: fluctuations and time regularity}
+\label{rf:section}
+
+This section proves the two probabilistic estimates needed for the reference
+limit.  The first controls the fluctuation at a prescribed time.  The second
+controls oscillations on an entire time interval.  They use different
+martingales; keeping this distinction explicit prevents an unjustified passage
+from a fixed-time estimate to a time maximum.
+
+\subsection{The process and its quadratic calculus}
+\label{rf:calculus}
+
+Let $B_i$, $i\in\Z/N\Z$, be independent standard Brownian motions, independent
+of the initial slow state.  In microscopic time the reference equation is
+\begin{equation}
+ \dd q_i=p_i\,\dd s,\qquad
+ \dd p_i=-(Kq)_i\,\dd s+\frac1{\sqrt2}Jp_i\circ\dd B_i(s).
+ \label{rf:sde}
+\end{equation}
+All stochastic statements below use the completed reference filtration
+$\mathcal F_s=\sigma\{z_0,B_i(r):r\le s,\ i\in\Z/N\Z\}$.
+In particular, auxiliary information from a coupling with the cat process
+is not part of this filtration.  If the reference angle is implemented as
+$\sqrt{\varepsilon/2}\,W_i(s/\varepsilon)$, then
+$B_i(s)=\sqrt\varepsilon\,W_i(s/\varepsilon)$ is standard Brownian motion for
+every $\varepsilon>0$; the corresponding filtration uses raw Wiener time
+$s/\varepsilon$.
+
+Equation~\eqref{rf:sde} describes the same process as the continuous-angle
+gauge construction.  Indeed, put
+$D(s)=\operatorname{diag}_i e^{B_i(s)J/\sqrt2}$ and
+$R(s)=\operatorname{diag}(I,D(s))$.  The ordinary differential equation
+\begin{equation}
+ \dot u(s)=R(s)^{-1}AR(s)u(s),\qquad u(0)=z_0,
+ \qquad z(s)=R(s)u(s)
+ \label{rf:gauge-identification}
+\end{equation}
+has continuous coefficients.  The Stratonovich product rule gives
+\eqref{rf:sde}; conversely, multiplication by $R^{-1}$ removes its stochastic
+term.  Uniqueness for this ordinary differential equation fixes the process
+on each finite interval. Each matrix $R(s)$ is an isometry for the energy
+inner product, and $R(s)^{-1}AR(s)$ is skew-adjoint for that inner product.
+Its ODE flow therefore preserves energy. Consequently
+$E(z(s))=E(z_0)$ for every time on a single probability-one set.
+
+Writing $X_i=Jp_i\cdot\partial_{p_i}$, the generator is
+\begin{equation}
+ \mathcal G=A+\frac14\sum_i X_i^2.
+ \label{rf:generator}
+\end{equation}
+Here $A$ on the right also denotes differentiation along the elastic vector
+field.  In It\^o form the momentum drift is $-(Kq)_i-p_i/4$.
+The coefficient $1/4$ is half the angular variance rate $1/2$.
+
+For clarity, the quadratic identities used subsequently can be obtained
+without a general approximation theorem for rough paths.  On a partition
+of mesh $h$, first apply the elastic flow and then the physical rotation
+with the actual Brownian angle increment.  In gauge coordinates this is a
+product with the continuous coefficient frozen at the left endpoint.
+Uniform continuity of that coefficient and the ordinary differential
+equation comparison imply convergence to \eqref{rf:gauge-identification}
+at fixed $N$ and fixed horizon.  For a quadratic observable, Taylor
+expansion of a Gaussian rotation has vanishing odd terms, quadratic term
+$h\sum_iX_i^2/4$, and an expected remainder bounded by
+$C_{N,\omega,F}E(z)h^2$.  Combining with the elastic step and summing over
+$t/h$ steps gives an error $O_{N,\omega,F}(E(z)th)$.
+Energy preservation justifies the limit under the expectation.
+For a product of two quadratic observables, the degree-four calculation
+has a one-step expected remainder bounded by
+$C_{N,\omega,F_1,F_2}E(z)^2h^2$ and a cumulative remainder tending to
+zero at fixed $N$, energy and horizon. Future Brownian increments are independent of the
+past, and restarting \eqref{rf:gauge-identification} uses its uniqueness.
+Thus the expectation identities also hold conditionally on $\mathcal F_s$.
+This is the finite-dimensional quadratic calculus realized in the archived
+formal development; in ordinary stochastic notation it is It\^o's formula.
+
+It is useful to express it in energy coordinates $w=H^{1/2}z$.  Put
+\[
+ \mathbb A=\begin{pmatrix}0&K^{1/2}\\-K^{1/2}&0\end{pmatrix},
+ \qquad \mathbb J_i=H^{1/2}J_iH^{-1/2},
+ \qquad F_C(w)=\tfrac12w^{\mathsf T}Cw,
+\]
+where $J_i$ rotates only the momentum at site $i$.  Both $\mathbb A$ and
+$\mathbb J_i$ are skew-symmetric, and $\operatorname{rank}\mathbb J_i=2$.
+For real symmetric $C$, use $[C,L]=CL-LC$.  Direct differentiation gives
+\begin{equation}
+ X_iF_C=F_{[C,\mathbb J_i]},\qquad
+ \mathcal GF_C=F_{\mathscr L_2C},\qquad
+ \mathscr L_2C=[C,\mathbb A]
+       +\frac14\sum_i[[C,\mathbb J_i],\mathbb J_i].
+ \label{rf:quadratic-generator}
+\end{equation}
+These commutators are again symmetric.  For two quadratic observables the
+product rule is
+\begin{equation}
+ \mathcal G(F_CF_D)
+ =F_C\mathcal GF_D+F_D\mathcal GF_C+\Gamma(C,D),\qquad
+ \Gamma(C,D)(w)=\frac12\sum_i
+ F_{[C,\mathbb J_i]}(w)F_{[D,\mathbb J_i]}(w).
+ \label{rf:bracket}
+\end{equation}
+Equivalently, define the physical pullbacks
+$C_{\mathrm{phys}}(z,z')=(H^{1/2}z)^TC(H^{1/2}z')$ and similarly for $D$.
+The last expression is
+$\frac12\sum_i C_{\mathrm{phys}}(z,J_i z)D_{\mathrm{phys}}(z,J_i z)$.
+All these quantities are integrable on a finite time interval: at fixed
+$N$, pinning makes an energy shell compact and the paths remain on it.
+The $N$-uniform estimates below will use only the stated directional fourth
+moment, rather than a uniform higher-moment assumption.
+
+\subsection{Dissipation and the fixed-time variance}
+\label{rf:variance-subsection}
+
+For $C_a=e^{a\mathscr L_2}C$, finite-dimensional backward evolution gives
+\begin{equation}
+ \E[F_C(w(a))\mid w(0)]=F_{C_a}(w(0)).
+ \label{rf:quadratic-semigroup}
+\end{equation}
+This identity can be checked by applying the preceding calculus to
+$F_{C_{\tau-s}}(w(s))$; its time derivative cancels its generator.
+
+\begin{lemma}[Dissipation with its terminal term]
+\label{rf:dissipation}
+For every symmetric $C$ and $a\ge0$,
+\begin{equation}
+ \|C_a\|_{\mathrm{HS}}^2
+ +\frac12\int_0^a\sum_i
+       \|[C_r,\mathbb J_i]\|_{\mathrm{HS}}^2\,\dd r
+ =\|C\|_{\mathrm{HS}}^2.
+ \label{rf:dissipation-equation}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For a skew-symmetric $L$, cyclicity of the trace gives
+\[
+ \langle D,[C,L]\rangle_{\mathrm{HS}}
+   =-\langle[D,L],C\rangle_{\mathrm{HS}}.
+\]
+In particular, the elastic part has zero quadratic form and
+$\langle C,[[C,\mathbb J_i],\mathbb J_i]\rangle
+=-\|[C,\mathbb J_i]\|_{\mathrm{HS}}^2$.
+Differentiate $\|C_a\|_{\mathrm{HS}}^2$ using
+\eqref{rf:quadratic-generator}, then integrate.
+When $C=I$, both commutators and the dissipation vanish.  The identity is
+therefore an integrated budget, not a claim of strict contraction on all
+quadratic observables.
+\end{proof}
+
+\begin{lemma}[Propagation of the fourth-moment bound]
+\label{rf:fourth}
+If $\sup_{|v|=1}\E|v^{\mathsf T}w_0|^4\le K_4$, then, for every $s\ge0$,
+\begin{equation}
+ \sup_{|v|=1}\E|v^{\mathsf T}w(s)|^4\le K_4.
+ \label{rf:fourth-envelope}
+\end{equation}
+For a deterministic symmetric matrix $D$ of rank at most $r$,
+\begin{equation}
+ \E|F_D(w(s))|^2
+ \le\frac{K_4}{4}\|D\|_*^2
+ \le\frac{rK_4}{4}\|D\|_{\mathrm{HS}}^2,
+ \label{rf:rank-estimate}
+\end{equation}
+where $\|D\|_*$ denotes the nuclear norm.
+\end{lemma}
+
+\begin{proof}
+The linear reference flow in energy coordinates is $w(s)=O_s w_0$ with
+$O_s$ orthogonal.  It depends only on the Brownian field and is independent
+of $w_0$.  Conditional on that field, $O_s^{\mathsf T}v$ is a unit vector;
+the initial assumption proves \eqref{rf:fourth-envelope}.
+Diagonalize $D=\sum_\ell\lambda_\ell v_\ell v_\ell^{\mathsf T}$.
+Cauchy--Schwarz bounds the expectation of
+$(v_\ell^{\mathsf T}w)^2(v_m^{\mathsf T}w)^2$ by $K_4$.
+Summation gives $K_4(\sum_\ell|\lambda_\ell|)^2/4$, and
+$(\sum_\ell|\lambda_\ell|)^2\le r\sum_\ell\lambda_\ell^2$.
+\end{proof}
+
+\begin{proposition}[Brownian-generated variance]
+\label{rf:variance}
+For every bounded real lattice test $\varphi$ and every microscopic
+time $\tau\ge0$,
+\begin{equation}
+ \E\left|Y^{\mathrm{ref}}_{N,\tau/N^2}(\varphi)
+       -\E[Y^{\mathrm{ref}}_{N,\tau/N^2}(\varphi)\mid z_0]\right|^2
+ \le\frac{6K_4}{N}\|\varphi\|_\infty^2.
+ \label{rf:variance-bound}
+\end{equation}
+The expectation averages over both the original slow law and the independent
+Wiener field.  The bound is uniform in $\tau$ and positive $\varepsilon$.
+\end{proposition}
+
+\begin{proof}
+First fix a symmetric terminal matrix $C$ and a time $\tau$.  The process
+\[
+ M_s^{(\tau)}=F_{C_{\tau-s}}(w(s)),\qquad 0\le s\le\tau,
+\]
+is a square-integrable martingale in $s$, with
+\[
+ \dd M_s^{(\tau)}=\frac1{\sqrt2}\sum_i
+ F_{[C_{\tau-s},\mathbb J_i]}(w(s))\,\dd B_i(s).
+\]
+Its initial value is the conditional expectation of its terminal value
+given $w_0$.  Since $\operatorname{rank}[C_a,\mathbb J_i]\le4$,
+Lemma~\ref{rf:fourth}, the martingale isometry and
+Lemma~\ref{rf:dissipation} imply
+\begin{align}
+ &\E|F_C(w(\tau))-\E[F_C(w(\tau))\mid w_0]|^2\notag\\
+ &\quad=\frac12\int_0^\tau\sum_i
+       \E|F_{[C_{\tau-s},\mathbb J_i]}(w(s))|^2\,\dd s\notag\\
+ &\quad\le K_4\bigl(\|C\|_{\mathrm{HS}}^2
+                         -\|C_\tau\|_{\mathrm{HS}}^2\bigr).
+ \label{rf:variance-dissipation}
+\end{align}
+Write $e_i(z)=F_{P_i}(H^{1/2}z)$.  These matrices satisfy
+$P_i\succeq0$, $\sum_iP_i=I$ and $\operatorname{rank}P_i\le6$.
+The terminal empirical matrix is
+$C_{\varphi,N}=N^{-1}\sum_i\varphi_iP_i$.
+Its operator norm is at most $\|\varphi\|_\infty/N$, so, in dimension $4N$,
+\[
+ \|C_{\varphi,N}\|_{\mathrm{HS}}^2
+ \le \frac{4\|\varphi\|_\infty^2}{N}.
+\]
+Thus this energy-coordinate argument actually gives $4K_4/N$ in
+\eqref{rf:variance-bound}.  We retain the weaker constant $6$, which is
+the bound recorded in the formal development using six local energy
+coordinates.  Either constant gives the same limit.
+For $\varphi\equiv1$, $C_{\varphi,N}=I/N$, and the variance is exactly zero.
+\end{proof}
+
+The proposition does not bound a time maximum.  In particular,
+$M^{(\tau)}$ is a different martingale for each terminal time $\tau$.
+The next argument supplies the missing path estimate with one fixed
+forward corrector.
+
+\subsection{A current identity and one forward martingale}
+\label{rf:oscillation-subsection}
+
+Put, with periodic indices,
+\begin{align}
+ r_i&=q_{i+1}-q_i,& j_i&=-p_i\cdot r_i,\notag\\
+ u_i&=|p_i|^2-\omega^2|q_i|^2+r_i\cdot r_{i-1},&
+ F_i&=2r_i\cdot(p_{i+1}+p_i)+\tfrac14|r_i|^2.
+ \label{rf:current-definitions}
+\end{align}
+
+\begin{lemma}[Current decomposition]
+\label{rf:fdr}
+For the generator \eqref{rf:generator},
+\begin{equation}
+ j_i=-2(u_{i+1}-u_i)+\mathcal GF_i,
+ \qquad \frac{\dd}{\dd s}e_i(z(s))=j_{i-1}(z(s))-j_i(z(s)).
+ \label{rf:current-identity}
+\end{equation}
+The energy identity holds in integrated form for all time pairs along the
+reference path.
+\end{lemma}
+
+\begin{proof}
+The elastic derivative of $r_i$ is $p_{i+1}-p_i$, and that of $p_i$ is
+$r_i-r_{i-1}-\omega^2q_i$.  Expanding \eqref{rf:current-definitions} gives
+\[
+ AF_i=2(u_{i+1}-u_i)+\tfrac12r_i\cdot(p_{i+1}-p_i),
+ \qquad \tfrac14\sum_\ell X_\ell^2F_i
+       =-\tfrac12r_i\cdot(p_{i+1}+p_i).
+\]
+Their sum proves the first identity, including its plus sign before
+$\mathcal GF_i$.  Direct differentiation of
+$e_i=(|p_i|^2+|r_{i-1}|^2+\omega^2|q_i|^2)/2$ gives the second.
+Momentum rotation annihilates every $e_i$, so its stochastic differential
+contains no direct Brownian term.  The integrated identity also follows
+pathwise from the gauge equation and continuity.
+\end{proof}
+
+Let $\varphi(u)$ be either $\cos(ku)$ or $\sin(ku)$, where
+$k\in2\pi\Z$.  Write $\varphi_i=\varphi(i/N)$ and define
+\begin{equation}
+ a_i=N(\varphi_{i+1}-\varphi_i),\qquad
+ \mathcal B_\varphi=\sum_i a_iF_i,\qquad
+ \mathcal U_\varphi=\sum_i a_i(u_{i+1}-u_i).
+ \label{rf:aggregates}
+\end{equation}
+The elementary derivative bounds give
+$|a_i|\le|k|$ and $|a_i-a_{i-1}|\le k^2/N$.
+The energy inequalities
+\begin{equation}
+ |F_i|\le6(e_i+e_{i+1}),\qquad
+ |u_i|\le6(e_i+e_{i+1})
+ \label{rf:local-energy}
+\end{equation}
+follow by applying $2|ab|\le a^2+b^2$ componentwise.  For example,
+$|2r\cdot(p+p')+|r|^2/4|$ is bounded by
+$3(|p|^2+|p'|^2+|r|^2)$, and each displayed square belongs to the two
+adjacent local energies.  The same argument treats $r_i\cdot r_{i-1}$
+and $\omega^2|q_i|^2$ in $u_i$.
+On $E=N$, summation and summation by parts therefore yield
+\begin{equation}
+ |\mathcal B_\varphi|\le12N|k|,\qquad
+ |\mathcal U_\varphi|
+  =\left|\sum_i(a_{i-1}-a_i)u_i\right|\le12k^2.
+ \label{rf:aggregate-bounds}
+\end{equation}
+
+Define one process on the entire diffusive interval by
+\begin{equation}
+ \mathcal M_{N,\varphi}(t)=\frac1{N^2}
+ \left\{\mathcal B_\varphi(z(N^2t))-\mathcal B_\varphi(z_0)
+       -\int_0^{N^2t}\mathcal G\mathcal B_\varphi(z(s))\,\dd s\right\}.
+ \label{rf:forward-martingale}
+\end{equation}
+Conditional Dynkin makes this a continuous square-integrable martingale
+for $\mathcal F_{N^2t}$.  The conservation law and
+Lemma~\ref{rf:fdr} give the exact identity
+\begin{align}
+ Y^{\mathrm{ref}}_{N,t}(\varphi)-Y^{\mathrm{ref}}_{N,s}(\varphi)
+ ={}&-2\int_s^t\mathcal U_\varphi(z(N^2r))\,\dd r\notag\\
+ &+\frac{\mathcal B_\varphi(z(N^2t))
+             -\mathcal B_\varphi(z(N^2s))}{N^2}
+   -\bigl(\mathcal M_{N,\varphi}(t)-\mathcal M_{N,\varphi}(s)\bigr).
+ \label{rf:path-identity}
+\end{align}
+In particular,
+\begin{equation}
+ |Y^{\mathrm{ref}}_{N,t}(\varphi)-Y^{\mathrm{ref}}_{N,s}(\varphi)|
+ \le24k^2|t-s|+\frac{24|k|}{N}
+       +|\mathcal M_{N,\varphi}(t)|+|\mathcal M_{N,\varphi}(s)|.
+ \label{rf:path-increment}
+\end{equation}
+
+\begin{proposition}[A maximal estimate for the forward corrector]
+\label{rf:forward-cost}
+For all $t\ge0$ and $\lambda>0$,
+\begin{align}
+ \E|\mathcal M_{N,\varphi}(t)|^2
+       &\le\frac{1152k^2tK_4}{N},\label{rf:forward-cost-equation}\\
+ \Pp\!\left(\sup_{0\le t\le T}|\mathcal M_{N,\varphi}(t)|>\lambda\right)
+       &\le\frac{1152k^2TK_4}{N\lambda^2}.
+ \label{rf:forward-max}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+Only the two bonds incident to site $i$ contribute to the rotation
+derivative:
+\[
+ X_i\mathcal B_\varphi
+ =2(a_ir_i+a_{i-1}r_{i-1})\cdot Jp_i.
+\]
+More generally, if $|a_i|\le W$, the componentwise energy bounds give
+\begin{equation}
+ |X_i\mathcal B_\varphi|^2
+ \le64W^2(e_{i+1}^2+3e_i^2),\qquad
+ \frac12\sum_i|X_i\mathcal B_\varphi|^2
+ \le128W^2\sum_i e_i^2.
+ \label{rf:local-bracket}
+\end{equation}
+For completeness, for each of the two components, the product of a bond
+component and a rotated momentum component is bounded by
+$e_{i+1}+e_i$ for $r_i$, and by $2e_i$ for $r_{i-1}$.
+Thus $|X_i\mathcal B_\varphi|\le4W(e_{i+1}+3e_i)$.
+The inequality $(x+3y)^2\le4(x^2+3y^2)$ proves the first bound, and
+periodicity proves the second.
+
+At each site, $2e_i$ is the sum of the squares of six linear energy
+coordinates: the two components of $p_i$, $r_{i-1}$ and $\omega q_i$.
+Each coordinate has energy-dual norm at most one.  Consequently
+Lemma~\ref{rf:fourth} and $(\sum_{\ell=1}^6b_\ell)^2
+\le6\sum_{\ell=1}^6b_\ell^2$ imply
+\begin{equation}
+ \E e_i(z(s))^2\le9K_4
+ \quad\hbox{for all }s\ge0.
+ \label{rf:local-second}
+\end{equation}
+Use \eqref{rf:bracket}, \eqref{rf:local-bracket} with $W=|k|$, and
+the martingale isometry in \eqref{rf:forward-martingale}.  Its factors are
+$N^{-4}$ from squaring, $N^2t$ from the physical time interval, and $N$
+from the site sum.  This gives
+\[
+ \E|\mathcal M_{N,\varphi}(t)|^2
+ \le N^{-4}(N^2t)(128k^2)(9NK_4)
+ =\frac{1152k^2tK_4}{N}.
+\]
+This use of fourth moments is averaged over the slow law; it is not a
+claim uniform in a deterministic initial vector with the same $K_4$.
+
+Finally, apply the discrete weak maximal inequality to the nonnegative
+submartingale $|\mathcal M_{N,\varphi}|^2$ on the grid
+$\{jT2^{-m}:0\le j\le2^m\}$.  Each grid includes $T$, so the upper bound
+is $\E|\mathcal M_{N,\varphi}(T)|^2/\lambda^2$, independently of the grid
+size.  These grids increase and their union is dense.  Continuity of the
+same martingale path identifies the event that its supremum exceeds
+$\lambda$ with the union of the grid events.  Continuity from below of
+probability proves \eqref{rf:forward-max} without a grid-cardinality loss.
+\end{proof}
+
+Define the modulus
+$\omega_{N,\varphi}(h;T)=
+\sup\{|Y^{\mathrm{ref}}_{N,t}(\varphi)-Y^{\mathrm{ref}}_{N,s}(\varphi)|:
+s,t\in[0,T],\ |t-s|\le h\}$.
+Combining \eqref{rf:path-increment} with \eqref{rf:forward-max} proves,
+for every $r>0$, that the choice
+\begin{equation}
+ h=\frac{r}{4(24k^2+1)},\qquad
+ \frac{24|k|}{N}\le\frac r4
+ \quad\Longrightarrow\quad
+ \Pp\{\omega_{N,\varphi}(h;T)>r\}
+   \le\frac{18432k^2TK_4}{Nr^2}.
+ \label{rf:modulus}
+\end{equation}
+This $h$ is independent of $N$ and $\varepsilon$.  For the zero mode the
+observable is constant or identically zero, and all corrector terms vanish.
+For $T=0$ the modulus event is empty.  Thus the variance estimate and
+\eqref{rf:modulus} supply the fluctuation and oscillation parts of the
+reference theorem, with the original initial assumptions and for every
+positive sequence $\varepsilon_N$.

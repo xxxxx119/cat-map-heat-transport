@@ -1,5 +1,13 @@
 # A dynamic law of large numbers for heat transport under cat-map forcing
 
+## Start with the mathematical paper — reader edition, 5 December 2026
+
+- **[English mathematical paper (PDF, 30 pages)](reader-edition/2026-12-05/H2PATH_Reader_Edition.pdf)** — a unified exposition of the model, assumptions, cited strong approximation, path comparison, reference limit, and final theorem.
+- **[日本語読解・検証ガイド（PDF、6頁）](reader-edition/2026-12-05/H2PATH_Reading_Guide_JA.pdf)** — the physical question, proof strategy, and points to verify.
+- [Editable LaTeX and reproduction instructions](reader-edition/2026-12-05/) · [Compact reading package (ZIP)](reader-edition/downloads/H2PATH_Human_Review_Package_2026-12-05.zip)
+
+The reader edition can be read without Lean. It reorganizes the frozen research record for independent review; it does not change the original model, initial law, common clock, or the full scale range for every fixed α > 4. The one-site strong approximation A retains its cited paper proof and remains unformalized. The final Lean boundary is still `oneSiteSkeletonApprox → catDynamicLLNTarget`. No new Lean rebuild or external expert endorsement is claimed. The original archive and its version DOI below are preserved.
+
 **Versioned preprint on Zenodo:** [DOI 10.5281/zenodo.24657701](https://doi.org/10.5281/zenodo.24657701) · [Record](https://zenodo.org/records/24657701). Published 30 November 2026, version `public-v1`, creator `xxxxx119` (no affiliation listed). The DOI identifies the fixed 334-file snapshot at [commit `a924ed9`](https://github.com/xxxxx119/cat-map-heat-transport/commit/a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6), not subsequent changes to the live branch. Independent expert review and priority assessment remain pending.
 
 **Citation:** xxxxx119 (2026). *A dynamic law of large numbers for heat transport under cat-map forcing* (public-v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24657701

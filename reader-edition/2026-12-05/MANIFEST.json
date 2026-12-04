@@ -1,0 +1,128 @@
+{
+  "edition": "Reader edition 1",
+  "date": "2026-12-05",
+  "scope": "File identity, not mathematical validity",
+  "source_commit": "7b7940cf05a8152726d69bdd2c58676ccf155ace",
+  "files": [
+    {
+      "path": "H2PATH_Reader_Edition.pdf",
+      "bytes": 521853,
+      "sha256": "f5bfdf6964b18e1f1b0cd6341016af9b85961dc2c47537a7f0ffcf6e542cc8be"
+    },
+    {
+      "path": "H2PATH_Reading_Guide_JA.pdf",
+      "bytes": 236803,
+      "sha256": "592cc8dc01e1755905940b329d2172ea8eede488f7a8b524196bcbf428a48c06"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3957,
+      "sha256": "b9a4d5744e46203564dfbd49ecac7a7e9159a69cd47828b00d60184e2a50475e"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2864,
+      "sha256": "8eb1967763fd4e39425d84ad3aed64821805813ef4cf8b6193e2e46b9b80245c"
+    },
+    {
+      "path": "paper/H2PATH_Reader_Edition.tex",
+      "bytes": 4565,
+      "sha256": "35565ba6b9c3d9aabc8a74af437e500966527c87e7e8c3750cd7349c404fe0e8"
+    },
+    {
+      "path": "paper/H2PATH_Reading_Guide_JA.tex",
+      "bytes": 19836,
+      "sha256": "fc2feaf9a559270b3ef52ff4de67ffa2eba10e376caf2c8edd228231bbe9d84c"
+    },
+    {
+      "path": "paper/references.tex",
+      "bytes": 1947,
+      "sha256": "9cb54ab3188a697e0159d786cba187eaf885f77b19ed461c710a6e1e3ac2a1a5"
+    },
+    {
+      "path": "paper/sections/final_bridge.tex",
+      "bytes": 5228,
+      "sha256": "a313a2527aea901206f496f4d9563d7f687f5c744fafb9f7ed57d43e7aaba0db"
+    },
+    {
+      "path": "paper/sections/mean_response.tex",
+      "bytes": 13002,
+      "sha256": "539355d672ccbdbe6de90a10a5f502c487333d482c0160dcbe15b3684de5bc81"
+    },
+    {
+      "path": "paper/sections/model_strategy.tex",
+      "bytes": 10807,
+      "sha256": "2918ad72d1ab2c6f75306a012ce04607d7b76636926218b599fad94569166de2"
+    },
+    {
+      "path": "paper/sections/path_comparison.tex",
+      "bytes": 8398,
+      "sha256": "247c1da996773d2c69f8b517c2c4c3e27249b7e2e17e7ecd42e4b05dcbfbc0f7"
+    },
+    {
+      "path": "paper/sections/reference_fluctuations.tex",
+      "bytes": 16930,
+      "sha256": "1c19661409617cce150ec4f84211bdb6ec36e78bbcd52cf98c26e02cc6ac6bcd"
+    },
+    {
+      "path": "paper/sections/review_appendix.tex",
+      "bytes": 8818,
+      "sha256": "d23e912941dc8214f9a3f2940ac073a1b76506fcca1e7e9b819168e1da0d97dc"
+    },
+    {
+      "path": "paper/sections/strong_approximation.tex",
+      "bytes": 24586,
+      "sha256": "51055345e688808ec671cc227442db2de3c1345b0e2efce39fde788503be31fd"
+    },
+    {
+      "path": "review/H2PATH_Reader_Edition.log",
+      "bytes": 32162,
+      "sha256": "746705e0f78a4f53d0d0b09d139604459e2b6664593236abb7b26bc94183d50a"
+    },
+    {
+      "path": "review/H2PATH_Reading_Guide_JA.log",
+      "bytes": 26236,
+      "sha256": "5be671451235c9e904b28967dcd3471a25d85af327ebb78f396c681c2df8b4d2"
+    },
+    {
+      "path": "review/READER_EDITION_NOTES.md",
+      "bytes": 3007,
+      "sha256": "da06ae50dbf164da47d6bfcd9220299fb2a4e4620281dd2faf9a30191efa94f7"
+    },
+    {
+      "path": "review/document_checks.json",
+      "bytes": 1085,
+      "sha256": "2bdebce84f4de0f40b0a49b988d672a3794e1fcae7d08e5531a8146cde6d5792"
+    },
+    {
+      "path": "review/mean_response_algebra_check.py",
+      "bytes": 3998,
+      "sha256": "ebde3dc7eeb3b660c9279016fd66ba9bcf85191ee72edc545481a80be2e95ebc"
+    },
+    {
+      "path": "review/mean_response_algebra_results.json",
+      "bytes": 2533,
+      "sha256": "56e3681aca362f2c0b6e80f964bae8c6b546a203a0444d80304f2d2dead48623"
+    },
+    {
+      "path": "review/source_preservation.json",
+      "bytes": 240,
+      "sha256": "675e1e8b9d84297a890703677c9fc5474c86d424d0afced384c58913e4541897"
+    },
+    {
+      "path": "review/visual_check.txt",
+      "bytes": 1342,
+      "sha256": "fc087637197e8b8ad73cb390ad0ff6e5f50fbc880f6c4c74cae7aaa3a820464b"
+    },
+    {
+      "path": "source_receipt.json",
+      "bytes": 388,
+      "sha256": "9cd6f8c58399d710d04dd06e2bbee259bd4d815c97d1e988146d980dfa78b87a"
+    },
+    {
+      "path": "verify_manifest.py",
+      "bytes": 861,
+      "sha256": "ad541e98d8298d2f486775bfc01d8ec7bec99d85adc2736765eef963507d2e8a"
+    }
+  ]
+}

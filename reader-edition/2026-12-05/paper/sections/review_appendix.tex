@@ -1,0 +1,190 @@
+\section{A nonconstant admissible initial profile}
+\label{app:example}
+
+The assumptions do not force an equilibrium or spatially constant profile.
+Let $\rho$ have density $3/2$ on $[0,1/2)$ and $1/2$ on $[1/2,1)$.
+For each $N$ set
+\[
+ e_i^*=N\rho([i/N,(i+1)/N)),\qquad q_i=0,\qquad
+ p_i=\sqrt{e_i^*}\,(\xi_{i,1},\xi_{i,2}),
+\]
+where the signs $\xi_{i,a}$ are independent and fair. Use independent
+product Haar fast points and choose $\sigma=0$.
+Then $1/2\le e_i^*\le3/2$, $e_i(z_0)=e_i^*$, and
+$E_N(z_0)=\sum_i e_i^*=N$ on every sample.
+The initial empirical observations are deterministic, so their variances
+are zero. For continuous $\varphi$,
+\[
+ \left|\frac1N\sum_i e_i^*\varphi(i/N)-\int\varphi\,\dd\rho\right|
+ \le \sup_{|u-v|\le1/N}|\varphi(u)-\varphi(v)|\longrightarrow0.
+\]
+
+Since $q_0=0$, the energy-coordinate initial vector has only its momentum
+components. For a unit vector $a$, write
+$a^Tw_0=\sum_{i,\ell}c_{i,\ell}\xi_{i,\ell}$ with
+$c_{i,\ell}=\sqrt{e_i^*}\,a_{p_i,\ell}$.
+The Rademacher fourth-moment identity gives
+\[
+ \E|a^Tw_0|^4
+ =3\left(\sum c_{i,\ell}^2\right)^2-2\sum c_{i,\ell}^4
+ \le3(3/2)^2=\frac{27}{4}.
+\]
+This same law sequence works for every $\omega>0$.
+Finally,
+\[
+ \int_0^1\sin(2\pi u)\,\rho(\dd u)=\frac1\pi.
+\]
+This is the coefficient of the limiting profile. The finite-$N$ empirical
+coefficient converges to it; it is not asserted to equal it at every size.
+
+\section{Where a reviewer can check the argument}
+\label{app:review}
+
+\subsection{Recommended order and decisive checks}
+
+A reader need not start with the longest part. The following order separates
+the physical mechanism from the coupling technology.
+\begin{enumerate}
+\item Read the model and Theorem~\ref{model:main}. Check the exact initial
+law, common clock, time scaling, and quantifiers.
+\item Read the gauge comparison in Section~\ref{sec:path} and the final
+assembly in Section~\ref{sec:final}. This shows the precise one-site input
+required and the complete cost of using it.
+\item Read the reference calculation:
+the generator \eqref{rf:generator}, the HS dissipation, the current identity
+\eqref{rf:current-identity}, and Theorem~\ref{mr:theorem}.
+These computations identify both the heat coefficient and the fluctuation
+control for the actual Wiener process.
+\item Read Section~\ref{sa:section} with the cited CDKM and Zaitsev
+statements available. The sensitive steps are the return partition,
+the conditional variance telescoping, and the two different independent
+sequences to which Sakhanenko is applied.
+\end{enumerate}
+
+The following are useful attempts to falsify the proof, not substitutes
+for reading its general arguments.
+\begin{itemize}
+\item The constant test has $C=I/N$, zero commutators, zero current, and
+exactly conserved mass.
+\item Coincident angle inputs give zero comparison error. A common phase
+is handled without changing the initial joint law.
+\item In the finite-memory construction, $v_0-\ell$ may be negative.
+Only the actual nonnegative clocks and their telescoping difference are
+used as Brownian times.
+\item A conditional mean-zero fluctuation is never discarded inside
+a product with an anticipative cat variable.
+\item The backward martingale used for one terminal variance is distinct
+from the forward current martingale used for the time maximum.
+\item Mean response is uniform over all shell states; the variance bound
+is averaged over the initial slow law and uses its directional fourth
+moment. These are different quantifiers.
+\end{itemize}
+
+\subsection{Source map and external inputs}
+
+This exposition uses the H2PATH files in the pinned repository revision
+\begin{center}
+\small\texttt{7b7940cf05a8152726d69bdd2c58676ccf155ace}.
+\end{center}
+Its mathematical files agree with the frozen public record
+\cite{H2PATHArchive}; the later repository revision adds publication links
+and navigation. The following map gives convenient entry points, rather
+than requiring the reader to reconstruct the research chronology.
+
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.70\textwidth}}
+\toprule
+Argument here & Corresponding fixed research source\\
+\midrule
+\endhead
+Model and final assertion &
+\sourcefile{research/PROOF.md}{Integrated proof} and
+\sourcefile{research/DEFINITIONS.md}{definitions and statement alignment}.\\[4pt]
+One-site coupling &
+\sourcefile{research/manuscripts/H2PATH_PC_AUDIT_1_proof.md}{PC audit,
+finite-window and finite-memory argument};
+\sourcefile{research/manuscripts/AUDIT_A_STRONG_APPROXIMATION.md}{detailed
+strong-approximation audit};
+\sourcefile{research/A_CITATION_AUDIT.md}{chosen return partition and
+citation conditions}.\\[4pt]
+Two independent-sum applications &
+\sourcefile{references/Zaitsev_Theorem_1_crosswalk.md}{Zaitsev theorem
+crosswalk}, with the cited theorem stated in
+Theorem~\ref{sa:sakhanenko}.\\[4pt]
+Gauge and marginal laws &
+\sourcefile{research/manuscripts/H2PATH_PC_AUDIT_1_proof.md}{PC audit};
+\sourcefile{research/PROOF.md}{integrated final law return}.\\[4pt]
+Reference variance and modulus &
+\sourcefile{research/manuscripts/H2PATH_REF_DISS_1_proof_repaired.md}{reference
+dissipation and current-corrector proof}.\\[4pt]
+Uniform mean response &
+\sourcefile{research/manuscripts/MeanResponse.md}{mean-response construction}
+and its finite-offset Green calculation.\\[4pt]
+Nonconstant initial law &
+\sourcefile{research/manuscripts/NonuniformInitial.md}{nonuniform
+initial-law construction}.\\[4pt]
+Formal scope &
+\sourcefile{certification/FORMAL_SCOPE_EN.md}{formal-scope statement},
+\sourcefile{PROOF_STATUS.md}{proof status}, and the archived build records.\\
+\bottomrule
+\end{longtable}
+
+The external analytic inputs for the one-site result are:
+the CDKM finite-window representation and meeting-time estimates, the
+independent-sum strong approximation stated by Zaitsev, and measurable
+selection/disintegration for the coupling constructions. Each is stated
+or identified at its use. The proof does not replace their hypotheses by
+the name of a general invariance principle. Young's theorem is recorded
+as an alternative source of a return model; the adopted argument verifies
+one concrete return structure.
+
+The reference section uses standard finite-dimensional stochastic calculus,
+conditional restarting under independent Brownian increments, and the
+discrete maximal inequality for a nonnegative submartingale. The actual
+process and generator are identified before those tools are applied.
+No Brownian martingale assertion is made after adding cat future data
+to the filtration.
+
+\subsection{Exact relationship to the formal development}
+
+The archived Lean declarations have the following boundary:
+\begin{center}
+\begin{tabular}{l}
+\texttt{referenceHydroTheorem\_proved : ReferenceHydroTheorem}\\
+\texttt{originalSupply\_of\_skeleton :}\\
+\qquad\texttt{oneSiteSkeletonApprox $\to$ OriginalSupply}\\
+\texttt{cat\_lln\_of\_skeleton :}\\
+\qquad\texttt{oneSiteSkeletonApprox $\to$ catDynamicLLNTarget}
+\end{tabular}
+\end{center}
+The reference theorem supplies the mean-response, averaged conditional
+variance, and time-oscillation conditions for the implemented Wiener gauge
+solution. The remaining analytic input is the finite-horizon one-site
+coupling, including its exact Haar and Gaussian marginals. Its paper
+proof is given in Section~\ref{sa:section}; it has no Lean proof term in
+the frozen development.
+
+The formal target is written with explicit Fourier tests and heat
+multipliers. The identification with weak convergence of measures and
+the periodic heat equation is ordinary mathematics, supplied in
+Section~\ref{model:weak}. The energy-coordinate variance derivation in
+this exposition yields the older paper bound $4K_4/N$; the statements
+retain the weaker archived formal bound $6K_4/N$. The mean-response
+argument proves the qualitative uniform limit required by the final
+theorem and does not claim that a sharper rate has been formalized.
+
+This reader edition is a new exposition. It has not been compiled by Lean,
+and the frozen Lean source or its proof terms have not been changed to
+match editorial changes. The archived machine checks certify the
+declarations and assumptions just described; they do not certify the
+truth of an omitted analytic input.
+
+\subsection{Authorship, review status, and disclosure}
+
+The research and this exposition were developed with AI assistance.
+The current document is intended to make the mathematical ideas,
+calculations, cited dependencies, and remaining formal boundary accessible
+to independent human review. It is not a record of external expert
+endorsement, and no exhaustive novelty claim is made.
+Editorial and finite algebra checks accompanying this edition test
+transcription and presentation. Their success is not presented as a
+replacement for verification of the general proofs above.

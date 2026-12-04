@@ -1,0 +1,506 @@
+\section{A finite-horizon strong approximation for the cat orbit}
+\label{sa:section}
+
+The comparison with the stochastic chain needs a quantitative statement on one
+probability space. Convergence in distribution of rescaled sums would not supply
+that statement. The result used here is the following.
+
+\begin{theorem}[One-site coupling]\label{sa:theorem}
+Let $\mathcal T y=My\pmod{\Z^2}$, where
+$M=\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)$, and let
+$b(y)=\sin(2\pi(y_1+2y_2))$. There is a finite constant $C_A$, depending only on
+this map and observable, such that, for each integer $L\ge0$, there is a
+coupling of a Haar-distributed point $Y\in\T^2$ and a standard real Brownian
+motion $W$ satisfying
+\begin{equation}\label{sa:target}
+ \E\max_{0\le k\le L}
+ \left|\sum_{i=0}^{k-1}b(\mathcal T^iY)-\frac{W(k)}{\sqrt2}\right|^2
+ \le C_A[1+\log(2+L)]^4.
+\end{equation}
+The constant is chosen before $L$. The coupling may depend on $L$; independence
+between $Y$ and $W$ is neither asserted nor needed. Its first component is an
+actual Haar point, so the marginal law of its entire deterministic orbit is
+preserved.
+\end{theorem}
+
+There are two ingredients. A finite-window representation replaces the orbit
+by a bounded function of a short stretch of independent innovations. A separate
+coupling argument then approximates this dependent finite-window process by
+Brownian motion, with a constant uniform in the window width. We give the latter
+argument explicitly because its conditional variance correction is essential.
+The external probability theorem is Sakhanenko's independent-sum theorem, in
+the precise formulation of Zaitsev~\cite[Theorem~1]{Zaitsev2003}.
+
+\subsection{The variance and the finite-window input}
+
+Set $k_i=(M^{\mathsf T})^i(1,2)^{\mathsf T}$. Its coordinates are positive and
+strictly increase with $i$. Hence $k_i\ne\pm k_j$ for $i\ne j$. Orthogonality
+of torus characters gives
+\begin{equation}\label{sa:orthogonality}
+ \int_{\T^2}b(\mathcal T^iy)b(\mathcal T^jy)\,\dd y=\frac12\mathbf1_{\{i=j\}}.
+\end{equation}
+In particular, the long-run variance is exactly $1/2$. This calculation alone
+does not imply a strong approximation.
+
+\begin{lemma}[Finite windows on a common space]\label{sa:window}
+There are a stationary process $(X_i)_{i\in\Z}$ with the law of
+$(b(\mathcal T^iY))_{i\in\Z}$ for Haar $Y$, independent identically distributed standard Borel innovations
+$(\xi_i)_{i\in\Z}$, and measurable functions $G_m$, $m\ge1$, such that
+\begin{align}
+ X_i^{(m)}&=G_m(\xi_{i-m},\ldots,\xi_{i+m}),\nonumber\\
+ \E X_i^{(m)}&=0,\qquad |X_i^{(m)}|\le1,\qquad
+ \E|X_i-X_i^{(m)}|\le C_0e^{-c_0m}.\label{sa:window-bound}
+\end{align}
+Here $C_0,c_0>0$ depend only on the specified map and observable, and the
+processes for all times are realized on the same space.
+\end{lemma}
+
+We use the finite-window results of Cuny, Dedecker, Korepanov and
+Merlev\`ede~\cite[\S\S2--3]{CDKM2024}, abbreviated CDKM in this section. The
+application below identifies the return partition and its measure; it does not
+infer the lemma from the almost sure invariance principle stated later in that
+paper. Readers interested first in the coupling can proceed to
+\S\ref{sa:independent} after noting precisely the four conclusions in
+\eqref{sa:window-bound}.
+
+\subsubsection*{A concrete return model for the specified map}
+
+Put $\beta=(1+\sqrt5)/2$, $q=\beta^{-1}$, $r=-q$, and
+$D=\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)$, so $D^2=M$.
+Consider the stationary two-state Markov chain with transition matrix
+\[
+ P=\begin{pmatrix}q&q^2\\1&0\end{pmatrix},\qquad
+ \pi_0=\frac1{1+q^2},\quad \pi_1=\frac{q^2}{1+q^2}.
+\]
+It is reversible, since $\pi_0q^2=\pi_1$. For a two-sided sample $(d_n)$ define
+\[
+ x_n=\sum_{a\ge0}d_{n+a}q^{a+1},\qquad
+ u_n=\sum_{a\ge1}d_{n-a}r^{a-1},\qquad
+ H(x,z)=\frac1{\sqrt5}(\beta x-rz,\ x-z).
+\]
+The series converge absolutely. Since $H(1,1)=(1,0)$ and
+$H\operatorname{diag}(\beta,r)=DH$, their recurrences show that
+$y_n=H(x_n,-u_n)\pmod{\Z^2}$ satisfies $y_{n+1}=Dy_n$.
+
+Here the invariant measure can be checked directly. Conditional on $d_n=i$,
+the past and future are independent and $x_n,u_n$ are uniform on, respectively,
+\[
+ I_0=[0,q],\ I_1=[q,1],\qquad
+ U_0=[-1,\beta],\ U_1=[-1,q].
+\]
+Indeed, $x_n=q(d_n+x_{n+1})$ gives the partitions
+$I_0=qI_0\cup qI_1$ and $I_1=q(1+I_0)$, whose length ratios are $q,q^2$.
+Reversibility and $u_n=d_{n-1}+ru_{n-1}$ similarly give
+$U_0=rU_0\cup(1+rU_1)$ and $U_1=rU_0$. These uniform laws solve the conditional
+recurrences; contraction by $q$ proves uniqueness of their solutions.
+The two rectangles $I_i\times(-U_i)$ have areas $\beta$ and $q$, total
+$\sqrt5$, and their stationary weights have exactly that ratio.
+The density on their union is therefore $1/\sqrt5$.
+As $|\det H|=1/\sqrt5$, the image measure on the torus is absolutely
+continuous with respect to Haar and is $D$-invariant. Every nonzero integer
+frequency has an infinite orbit under $D^{\mathsf T}$; the Fourier criterion
+therefore gives Haar ergodicity. An invariant absolutely continuous
+probability measure consequently equals Haar. In particular $(b(y_{2i}))$
+has precisely the required cat-orbit law.
+
+This description also gives an almost everywhere one-to-one coding. The two
+images under $H$ have unit density before the lattice quotient. Their
+pushforward density is the integer-valued number of interior preimages and
+equals one almost everywhere. The interval partitions above recover each
+successive or preceding digit uniquely away from their endpoints. Remove the
+boundaries and all their forward and backward images. On the resulting
+invariant Borel set of full measure, the physical point and its full digit
+sequence determine one another.
+
+Fix a sufficiently large integer $B$. At physical time $k$ use the word state
+$w_k=(d_{2k-B},\ldots,d_{2k+B})$. Its evolution drops two digits and appends
+two digits, and is a finite-state Markov chain. It is irreducible; inserting a
+long string of zeros connects any two allowed words. The all-zero word $w_*$
+has a one-step self-loop of positive probability $q^2$. Points in a common
+word state have diameter at most $C_Hq^B$, by the tails of the two coordinate
+series. Choose $B$ so that this diameter is bounded by $\delta$, where
+\[
+ 0<\delta<\tfrac12,\qquad (1+\|M\|_{\op})\delta<1.
+\]
+Let $Y_*=\{w_0=w_*\}$, let $h$ be its first positive return time under $M$,
+and partition it by the complete finite return word, including all intermediate
+word states. Write $F=M^h$ for the induced map. Its invariant probability is
+normalized Haar on $Y_*$. The first-return tower reconstructs Haar: each point
+is located above its last return, and the normalization is
+$\E(h\mid Y_*)=1/\mathrm{Haar}(Y_*)$. There are $a>0$ and an integer $d$
+such that the chance of hitting $w_*$ in the next $d$ steps, from any word
+state, is at least $a$. Repeating this bound gives an exponential tail for $h$.
+
+The metric assumptions of CDKM are particularly transparent for this
+partition. If two points follow the same return word of length $h$, let $v_i$
+be the shortest lift of their torus difference at time $i$, $0\le i\le h$.
+All these differences have norm at most $\delta$.
+The vector $Mv_i-v_{i+1}$ is integral and has norm less than one, hence is zero.
+Thus the lifts satisfy $v_{i+1}=Mv_i$ throughout the entire return.
+With $\lambda=(3+\sqrt5)/2$ and the orthogonal stable and unstable
+projections $P_s,P_u$ of the symmetric matrix $M$,
+\begin{equation}\label{sa:lifts}
+ v_i=M^iP_sv_0+M^{-(h-i)}P_uv_h,
+ \qquad |v_i|\le\lambda^{-i}|v_0|+\lambda^{-(h-i)}|v_h|.
+\end{equation}
+In particular $d(M^iy,M^iz)\le d(y,z)+d(Fy,Fz)$, which is CDKM's condition
+(2.2). If the first $s$ return words agree, apply the same calculation to
+their concatenation. Since each return lasts at least one step, at the $j$th
+return, $0\le j\le s$, it gives
+\[
+ d(F^jy,F^jz)\le\delta\bigl(\lambda^{-j}+\lambda^{-(s-j)}\bigr).
+\]
+For $j>s$ or $s=0$ use the bounded diameter of the torus; for $s=\infty$
+pass to the limit along finite common words. These statements are exactly
+CDKM's condition (2.1), with $\gamma=\lambda^{-1}$ and an enlarged fixed
+constant.
+
+Declare two points in the base equivalent when their future return words
+agree. These are stable leaves by \eqref{sa:lifts}, and every return branch
+is saturated by such leaves. At each return the Markov state is $w_*$, so the
+successive return words are independent with their common first-return law
+$(p_a)$. The stable quotient is the one-sided Bernoulli shift on these words.
+The inverse branch which prefixes $a$ has Jacobian $p_a$ with respect to the
+quotient probability measure; in particular its logarithmic distortion is
+zero. The realized two-sided return codes form a Borel set: concatenate the
+words, compute the point from the convergent coordinate series, and require
+that this point lies in the recurrent base and recodes to the original word
+sequence. Each requirement is Borel and there are only countably many of them.
+This checks the coding measurability as well as the full-branch and measure
+conditions in CDKM \S2.1.1.
+
+The first-return tower is itself a Markov-shift tower in the sense of CDKM
+\S2.1.2. Its physical projection is Lipschitz in the tower separation metric:
+when $s$ successive return words agree in both directions at a common height,
+the current points are separated from both ends of the common segment by at
+least $s-1$ physical steps, and \eqref{sa:lifts} bounds their distance by
+$2\delta\lambda^{1-s}$. Unequal heights or immediate disagreement have
+symbolic distance one and use the torus diameter bound. The self-loop at
+$w_*$ ensures that the roof heights have greatest common divisor one. Thus
+the renewal chain used below is aperiodic. No unverified removal of a tower
+period is needed for this chosen partition. Young's Anosov construction
+\cite[\S6.1, Theorem~4]{Young1998} provides a general alternative source of a
+return model; the explicit choice above fixes the details needed here.
+
+\begin{proof}[Completion of Lemma~\ref{sa:window} from the cited results]
+CDKM Theorem~2.4 supplies a measure-preserving Lipschitz tower representation
+from the preceding return data; the explicit Markov-shift tower just described
+can also be used directly. CDKM \S\S3.2--3.4 realize its stationary orbit
+through a stationary renewal chain with independent innovations. The next
+innovation is independent of the previous states and innovations. Proposition
+3.5(4) turns the exponential roof tail into an exponential meeting-time tail.
+
+To specify the window construction, fix $i,m$, keep the chain and its
+innovations through time $i+m$, and replace all later innovations by an
+independent copy with the same law. Average the observable of this spliced
+trajectory over the new future, obtaining $X_{m,i}$ in CDKM's notation.
+Then set
+\[
+ X_i^{(m)}=\E[X_{m,i}\mid\xi_{i-m},\ldots,\xi_{i+m}].
+\]
+The spliced trajectory has the original stationary law, so this operation
+preserves the zero mean. Conditional expectation preserves the bound one.
+CDKM Proposition~3.8(2), using Proposition~3.7(2), gives the last inequality
+in \eqref{sa:window-bound} with a positive exponential constant. The
+construction is shift-covariant on one two-sided innovation space, which
+supplies the same function $G_m$ at every time. This proves all assertions.
+\end{proof}
+
+\subsection{The independent-sum theorem and its uniform scale}
+\label{sa:independent}
+
+We use the following cited theorem, and no estimate of an unspecified random
+constant in an almost sure approximation.
+
+\begin{theorem}[Sakhanenko, as stated by Zaitsev]\label{sa:sakhanenko}
+Suppose $D_1,\ldots,D_J$ are independent, centered real variables and one
+$a>0$ satisfies
+\begin{equation}\label{sa:moment-condition}
+ \E\bigl(|D_j|^3e^{|D_j|/a}\bigr)\le a\E D_j^2
+ \quad(1\le j\le J).
+\end{equation}
+There is a coupling of their product law with independent centered Gaussians
+$G_j$ of the respective variances such that, for a universal $c_S>0$,
+\begin{equation}\label{sa:sakhanenko-bound}
+ \E e^{c_S\Delta/a}\le1+V/a,
+ \quad V^2=\sum_j\E D_j^2,
+ \quad\Delta=\max_{k\le J}\left|\sum_{j\le k}(D_j-G_j)\right|.
+\end{equation}
+\end{theorem}
+
+The source is \cite[printed p.~108, Theorem~1 and (1.1)]{Zaitsev2003}.
+Independence is imposed within each marginal sequence. No positive lower
+bound on an individual variance is required.
+
+Two elementary consequences keep the constants uniform in $m$. If
+$|D|\le Km$ and $\E D=0$, then
+$\E(|D|^3e^{|D|/(Cm)})\le Km e^{K/C}\E D^2$, so
+\eqref{sa:moment-condition} holds for sufficiently large $C=C(K)$.
+It also holds for a centered Gaussian mixture
+\begin{equation}\label{sa:mixture}
+ A=m(t+vG),\qquad |t|,v\le K,\quad v\ge0,\quad\E t=0,
+\end{equation}
+where, conditional on $(t,v)$, $G$ is standard normal. For $uK\le1$,
+\[
+ \E_G|t+vG|^3e^{u|t+vG|}
+ \le4e\{ |t|^3\E e^{|G|}+v^3\E(|G|^3e^{|G|})\}
+ \le C_K(t^2+v^2).
+\]
+Choose in addition $uC_K\le1$, average over $(t,v)$, and take $a=m/u$.
+This proof includes arbitrarily small variances and rare mixing events.
+
+If every variance is at most $Km^2$ and $a=C(K)m$, set
+$K_J=1+V/a\le1+C_K\sqrt J$ and $x_0=(a/c_S)\log K_J$.
+Markov's inequality in \eqref{sa:sakhanenko-bound} followed by integration
+of the tail gives
+\begin{equation}\label{sa:independent-L2}
+ \E\Delta^2\le x_0^2+2(a/c_S)x_0+2(a/c_S)^2,
+ \qquad \|\Delta\|_{L^2}\le C_Km\log(J+2).
+\end{equation}
+
+\subsection{A finite-memory lemma with no hidden dependence on memory}
+
+\begin{lemma}\label{sa:finite-memory}
+Let $Z_i=f_m(\xi_i,\ldots,\xi_{i+2m})$, with iid standard Borel
+innovations, $\E Z_i=0$ and $|Z_i|\le K$. Write
+\[
+ \gamma(r)=\operatorname{Cov}(Z_0,Z_r),\qquad
+ \sigma_m^2=\gamma(0)+2\sum_{r=1}^{2m}\gamma(r).
+\]
+For every $m,L\ge1$ there is a Brownian coupling, preserving the joint law of
+the $Z_i$, such that
+\begin{equation}\label{sa:finite-memory-bound}
+ \left\|\max_{n\le L}\left|\sum_{i=0}^{n-1}Z_i-\sigma_mW(n)\right|\right\|_{L^2}
+ \le C(K)m\log(2+L).
+\end{equation}
+The constant is independent of $f_m$, the innovation alphabet, $m$, $L$, and
+any lower bound on $\sigma_m$.
+\end{lemma}
+
+\begin{proof}
+Variables more than $2m$ apart are independent. Consequently
+\[
+ \sigma_m^2=\lim_{n\to\infty}n^{-1}
+       \operatorname{Var}\!\left(\sum_{i<n}Z_i\right)
+ \quad\hbox{satisfies}\quad 0\le\sigma_m^2\le(4m+1)K^2.
+\]
+Set $J=\lceil L/(6m)\rceil$, and extend the stationary process to the end of
+its $J$th block when necessary. Use disjoint innovation vectors
+\[
+ \eta_j=(\xi_{6jm},\ldots,\xi_{6jm+2m-1}),\qquad
+ \chi_j=(\xi_{6jm+2m},\ldots,\xi_{6jm+6m-1}).
+\]
+We need $\eta_0,\ldots,\eta_J$ and $\chi_0,\ldots,\chi_{J-1}$; they are
+independent. A sum over $6m$ observations splits exactly as
+\begin{equation}\label{sa:block}
+ B_j=\sum_{i=6jm}^{6jm+6m-1}Z_i
+ =F_1(\eta_j,\chi_j)+F_2(\chi_j)+F_3(\chi_j,\eta_{j+1}).
+\end{equation}
+The three terms consist of the first, middle and last $2m$ observations,
+respectively, and each is bounded by $2mK$. The first term reads only the
+first half of $\chi_j$, the last only its second half, whereas the middle
+term may read both halves. This placement is what makes the following
+variance identity possible.
+
+\paragraph{The conditional variance identity.}
+For fixed separator values $a,b$ put
+\begin{align*}
+ \lambda_1(a)&=\E_\chi F_1(a,\chi),&
+ \lambda_3(b)&=\E_\chi F_3(\chi,b),\\
+ L_a&=F_1(a,\chi)-\lambda_1(a),&
+ R_b&=F_3(\chi,b)-\lambda_3(b),\\
+ C&=F_2(\chi).
+\end{align*}
+The symbols $C$ and $L_a$ in this paragraph denote random block terms, not
+a generic constant or the horizon. All three terms have zero mean, and
+$\operatorname{Cov}_\chi(L_a,R_b)=0$ because the two interior halves are
+independent. Define the nonnegative quantities
+\[
+ \ell(a)=\operatorname{Var}_\chi(C+R_a),\qquad
+ v_0(a)=\operatorname{Var}_\chi(L_a+C+R_a),\qquad
+ v(a,b)=\operatorname{Var}_\chi(L_a+C+R_b).
+\]
+Expanding the variances, with the left--right covariance zero, gives
+\begin{equation}\label{sa:variance-coboundary}
+ v(a,b)=v_0(a)-\ell(a)+\ell(b).
+\end{equation}
+All three nonnegative variances are at most $C_Km^2$. The difference
+$v_0(a)-\ell(a)$ can be negative; we never use it as a Gaussian variance.
+Conditional on all separators, the variables
+$Y_j=L_{\eta_j}(\chi_j)+C(\chi_j)+R_{\eta_{j+1}}(\chi_j)$ are independent,
+centered, and bounded by $10mK$.
+
+\paragraph{The first coupling: repair the variance clock.}
+Add an independent standard normal $g_0$ and let
+$\Gamma_0=\sqrt{\ell(\eta_0)}g_0$. Conditional on the separators, apply
+Theorem~\ref{sa:sakhanenko} to
+$(\Gamma_0,Y_0,\ldots,Y_{J-1})$, using the common scale $a=C_Km$.
+The bounded-variable and Gaussian-mixture estimates above justify that
+scale uniformly in every separator value. Fill the coupled Gaussian
+increments with independent Brownian bridges and an independent continuation
+after the final time. The result is a process
+$W^\eta$ whose conditional law, given $\eta$, is standard Wiener measure.
+Its relevant times are
+\[
+ Q_l=\ell(\eta_0)+\sum_{j<l}v(\eta_j,\eta_{j+1}),\qquad
+ T_l=\sum_{j<l}v_0(\eta_j).
+\]
+Both clocks are nondecreasing by their definitions. Equation
+\eqref{sa:variance-coboundary} telescopes to
+\begin{equation}\label{sa:two-clocks}
+ Q_l=T_l+\ell(\eta_l),
+ \qquad
+ \left\|\max_{l\le J}\left|\Gamma_0+\sum_{j<l}Y_j-W^\eta(Q_l)\right|\right\|_{L^2}
+ \le C_Km\log(J+2).
+\end{equation}
+Conditional on $\eta$, the differences
+$W^\eta(Q_l)-W^\eta(T_l)$ are centered Gaussians with variances at most
+$C_Km^2$. A union bound for their Gaussian tails, followed by tail
+integration, yields
+\begin{equation}\label{sa:clock-cost}
+ \left\|\max_{l\le J}|W^\eta(Q_l)-W^\eta(T_l)|\right\|_{L^2}
+ \le C_Km\sqrt{\log(J+2)}.
+\end{equation}
+These differences need not be independent.
+
+\paragraph{The second coupling: calibrate a genuinely independent sequence.}
+Put $\mu=\lambda_1+\lambda_3$ and
+\[
+ A_j=\mu(\eta_j)+W^\eta(T_{j+1})-W^\eta(T_j).
+\]
+For real $t_j$ its conditional characteristic function is
+\[
+ \E\left[e^{\mathrm{i}\sum_jt_jA_j}\mid\eta\right]
+ =\prod_j\exp\left(\mathrm{i}t_j\mu(\eta_j)
+                   -\tfrac12t_j^2v_0(\eta_j)\right).
+\]
+Each factor reads only $\eta_j$. Integrating over independent identically
+distributed separators proves that the $A_j$ themselves are iid. They are
+centered because $\E\lambda_1=\E\lambda_3=0$. Their conditional laws are
+Gaussian mixtures with shifts at most $4mK$ and standard deviations at most
+$10mK$, so the same scale $a=C_Km$ satisfies
+\eqref{sa:moment-condition}.
+
+The boundary means in the original block sum obey
+\[
+ \sum_{j<l}(\lambda_1(\eta_j)+\lambda_3(\eta_{j+1}))
+ =\sum_{j<l}\mu(\eta_j)+\lambda_3(\eta_l)-\lambda_3(\eta_0).
+\]
+Subtracting the sums of the $A_j$, the error is exactly the error in
+\eqref{sa:two-clocks}, plus the clock difference, minus $\Gamma_0$, plus
+this last boundary difference. Thus
+\begin{equation}\label{sa:first-return}
+ \left\|\max_{l\le J}\left|\sum_{j<l}(B_j-A_j)\right|\right\|_{L^2}
+ \le C_Km\log(J+2).
+\end{equation}
+
+It remains to check which variance the second coupling must have.
+Adjacent $B_j$ share only one separator, so conditioning on it gives
+\[
+ \operatorname{Cov}(B_j,B_{j+1})
+ =\E\lambda_3(\eta)\lambda_1(\eta).
+\]
+Also $\E v(\eta_j,\eta_{j+1})=\E v_0(\eta)$ by
+\eqref{sa:variance-coboundary}. The law of total variance now gives
+\begin{align*}
+ \operatorname{Var}(A_j)
+ &=\E v_0(\eta)+\E(\lambda_1(\eta)+\lambda_3(\eta))^2\\
+ &=\operatorname{Var}(B_j)+2\operatorname{Cov}(B_j,B_{j+1}).
+\end{align*}
+For lag $1\le r\le2m$, there are $6m-r$ pairs inside a block and $r$ pairs
+across an adjacent boundary. Therefore
+\begin{align*}
+ \operatorname{Var}(B_j)&=6m\gamma(0)
+                +2\sum_{r=1}^{2m}(6m-r)\gamma(r),\\
+ \operatorname{Cov}(B_j,B_{j+1})&=\sum_{r=1}^{2m}r\gamma(r),
+\end{align*}
+and consequently
+\begin{equation}\label{sa:variance-calibration}
+ \operatorname{Var}(A_j)=6m\sigma_m^2.
+\end{equation}
+Apply Theorem~\ref{sa:sakhanenko} to the iid sequence $(A_j)$ and fill the
+Gaussian blocks with Brownian bridges on the deterministic grid $6m\Z$.
+The second error has $L^2$ norm at most $C_Km\log(J+2)$, with target
+$\sigma_mW(6ml)$ at the block endpoints.
+
+\paragraph{One probability space, and all times.}
+The two couplings can be put on the original realization rather than
+replacing it. For completeness, at each fixed $m,J$ the conditional input
+product law and Gaussian product law are Borel kernels in $\eta$.
+The set of couplings with these marginals and the exponential cost bound
+\eqref{sa:sakhanenko-bound} is a Borel subset of the product of the
+environment space and the Polish space of probability measures: marginal
+equalities are Borel, and the integral of the nonnegative continuous cost
+is lower semicontinuous in the coupling. Its sections are nonempty by
+Theorem~\ref{sa:sakhanenko}. The measurable-selection theorem
+\cite[Theorem~2.23(ii)]{ET2013} supplies a universally measurable selection,
+which has a Borel version for the fixed completed environment law.
+Disintegrate the selected coupling with respect to its input vector and
+append its Gaussian component to the existing space. Do this first for
+$(\Gamma_0,Y_j)$ and then for $(A_j)$. The original variables and the
+first error retain their joint law, so the two bounds can be added.
+Zero-length Brownian bridge intervals are simply collapsed. Although
+$W^\eta$ has standard conditional Wiener law, it need not be independent
+of the original interiors.
+
+Inside a block, the original sum is bounded by $6mK$. The corresponding
+Brownian interval has variance scale
+$6m\sigma_m^2\le C_Km^2$. Reflection, a union bound over $J$ intervals,
+and integration of the Gaussian tail bound its largest oscillation in
+$L^2$ by $C_Km\sqrt{\log(J+2)}$. This proves
+\eqref{sa:finite-memory-bound}, including the last incomplete block.
+If $L<6m$, use directly $KL\le6Km$ and the Brownian maximal bound
+$2\sigma_m\sqrt L\le C_Km$. If $\sigma_m=0$, equation
+\eqref{sa:variance-calibration} implies $A_j=0$ almost surely, and the
+first coupling alone suffices; an arbitrary standard Brownian motion may
+be adjoined with zero coefficient. These arguments cover all $m,L\ge1$.
+\end{proof}
+
+\subsection{Return to the original orbit}
+
+\begin{proof}[Proof of Theorem~\ref{sa:theorem}]
+Use Lemma~\ref{sa:window} and shift the innovation indices so that its
+window has the forward form in Lemma~\ref{sa:finite-memory}. Boundedness
+and \eqref{sa:window-bound} imply
+$\|X_i-X_i^{(m)}\|_{L^2}\le Ce^{-c_0m/2}$. By Minkowski's inequality,
+\begin{equation}\label{sa:truncation}
+ \left\|\max_{n\le L}\left|\sum_{i<n}(X_i-X_i^{(m)})\right|\right\|_{L^2}
+ \le CL e^{-c_0m/2}.
+\end{equation}
+For every lag, the difference of the two covariances is at most
+$Ce^{-c_0m}$: expand the difference of the two products and use boundedness
+and the $L^1$ window error. Equation~\eqref{sa:orthogonality} and the
+$2m$-dependence of the windows therefore give
+\[
+ |\sigma_m^2-\tfrac12|\le Cm e^{-c_0m},\qquad
+ |\sigma_m-2^{-1/2}|\le Cm e^{-c_0m}.
+\]
+The second inequality divides by $\sigma_m+2^{-1/2}\ge2^{-1/2}$, so it
+does not assume nondegeneracy of the approximating variance. On the same
+Brownian path, the resulting coefficient change costs at most
+$C\sqrt L\,m e^{-c_0m}$ in maximal $L^2$. Combining this with
+\eqref{sa:finite-memory-bound} and \eqref{sa:truncation} yields
+\begin{equation}\label{sa:three-costs}
+ C\left(Le^{-c_0m/2}+m\log(2+L)+\sqrt L\,m e^{-c_0m}\right).
+\end{equation}
+For $L\ge1$ choose $m=\max(1,\lceil a\log(2+L)\rceil)$ with a fixed
+$a>4/c_0$. The first and third terms are bounded uniformly in $L$, and
+the middle term is at most $C[1+\log(2+L)]^2$. Squaring proves the
+claimed error bound for the finite orbit vector.
+
+Finally, if the construction started with a process having the orbit law
+rather than a named Haar point, let $\Phi_L(y)=(b(y),\ldots,b(\mathcal T^{L-1}y))$.
+Disintegrate Haar measure with respect to $\Phi_L$. Given the coupled
+vector, sample $Y$ from this conditional law. On standard Borel spaces
+this kernel is supported on the correct fiber almost everywhere, so
+$\Phi_L(Y)$ equals the existing vector, the Haar marginal is exact, and
+the error is unchanged. The Brownian marginal is also unchanged.
+For $L=0$ take the product of Haar and Wiener measure: both values in the
+maximum are zero. The same previously chosen $C_A$ applies.
+\end{proof}
+
+The proof uses finite-probability exponential bounds before taking moments.
+Its constants depend only on the fixed cat system and observable.
+Neither a common coupling for different horizons nor an adapted coupling
+between the cat orbit and Brownian motion is asserted. All later uses must
+respect this distinction.

@@ -1,0 +1,141 @@
+\section{From the one-site coupling to the physical chain}\label{sec:path}
+
+\subsection{Completing the probability space without changing either law}
+Fix $T>0$, put $S=N^2T$, and choose
+\[
+ L=\lceil S/\varepsilon\rceil+2.
+\]
+Apply Proposition~\ref{strategy:sa} independently at each site. If its construction initially produces only Brownian grid values, condition Wiener measure on that finite grid and sample the intervening paths. Regular conditional laws exist because the finite-dimensional spaces and continuous-path spaces are standard Borel. This yields sitewise independent pairs $(y_i,W_i)$ with the required marginals. Sample $z_0$ independently of these pairs according to the original slow law.
+
+Let $\kappa(\dd\sigma\mid z_0,y)$ be the conditional law of the common clock under the original initial law. Add $\sigma$ using this kernel. The resulting $(z_0,y,\sigma)$ marginal is exactly the original law. Integrating the kernel over $\sigma$ also leaves the $(z_0,W)$ marginal unchanged. In particular, it is the product law needed by the reference theorem, even though the new clock need not be independent of that marginal's coordinates.
+
+This construction is made once for a given $N,\varepsilon,T$ and works simultaneously for all times and tests. It does not re-randomize the cat orbit at block boundaries. Different horizons or different sizes need not share one common coupling.
+
+All reference martingales below use only the usual completion of
+\begin{equation}\label{pc:filtration}
+ \mathcal F_s^{\rm ref}=\sigma\{z_0,B_i(u):0\le u\le s, i\in\Z_N\},
+ \qquad B_i(s)=\sqrt\varepsilon W_i(s/\varepsilon).
+\end{equation}
+The coupled cat data, future coupling variables and clock are not added to this filtration. Brownian scaling makes $(B_i)$ an independent standard Brownian field.
+
+\subsection{Interpolation of the accumulated angles}
+For phase zero define
+\[
+ v_i(s)=\varepsilon^{-1/2}\int_0^s
+ b(\mathcal T^{\lfloor u/\varepsilon\rfloor}y_i)\dd u,
+ \qquad \bar v_i(s)=B_i(s)/\sqrt2.
+\]
+At a grid time $s=\varepsilon k$ their difference is
+$\sqrt\varepsilon(S_k(y_i)-W_i(k)/\sqrt2)$. Between grid points the cat angle changes by at most $\sqrt\varepsilon\|b\|_\infty$. For Brownian motion the reflection principle and a union bound give
+\[
+ \Pp\left\{\max_{0\le k\le L}\sup_{0\le h\le1}
+ |W(k+h)-W(k)|>a\right\}
+ \le\min\{1,4(L+1)e^{-a^2/2}\}.
+\]
+for $a\ge0$. Integrating this bound for the squared maximum gives
+$C\log(2+L)$. Consequently,
+\begin{equation}\label{pc:driver}
+ \frac1N\sum_i\E\sup_{s\le S}|v_i(s)-\bar v_i(s)|^2
+ \le C\varepsilon[1+\log(2+L)]^4.
+\end{equation}
+No maximum over sites is taken in this estimate; the one-site bound is averaged over independent copies.
+
+\subsection{The rotation gauge is an ordinary energy-preserving ODE}
+For any continuous angle vector $v$ with $v(0)=0$, write
+\[
+ D_v(s)=\diag_i e^{v_i(s)J},\qquad R_v(s)=\diag(I_{2N},D_v(s)).
+\]
+For an absolutely continuous angle, $z^v=R_vu^v$ turns the original driven equation into
+\[
+ \frac{\dd}{\dd s}u^v=R_v^{-1}AR_vu^v.
+\]
+In energy coordinates $g^v=H^{1/2}u^v$, the coefficient is
+\begin{equation}\label{pc:gauge}
+ \widetilde A_v(s)=
+ \begin{pmatrix}0&K^{1/2}D_v(s)\\-D_v(s)^TK^{1/2}&0\end{pmatrix},
+ \qquad \widetilde A_v(s)^T=-\widetilde A_v(s).
+\end{equation}
+For every continuous angle, \eqref{pc:gauge} is a continuous-coefficient linear ODE. Let $U_v(s,r)$ denote its propagator; it is orthogonal. This defines the gauge solution even for Brownian input. The Stratonovich chain rule identifies its physical trajectory with \eqref{strategy:sde}. Since the Brownian vector fields act on separate momentum planes, the reconstruction uses just these rotations; no comparison of unspecified iterated stochastic integrals is being assumed.
+
+If $Q=D_v-D_{\bar v}$, then
+\begin{align}
+ \|\widetilde A_v-\widetilde A_{\bar v}\|_{\HS}^2
+ &=2\tr(Q^TKQ)\notag\\
+ &\le4(\omega^2+4)\sum_i|v_i-\bar v_i|^2.\label{pc:hs}
+\end{align}
+Here $\|e^{aJ}-e^{bJ}\|_{\HS}^2\le2|a-b|^2$ in each momentum plane. The corresponding operator estimate is
+\begin{equation}\label{pc:op}
+ \|\widetilde A_v-\widetilde A_{\bar v}\|_{\op}
+ \le\sqrt{\omega^2+4}\max_i|v_i-\bar v_i|.
+\end{equation}
+
+Each $e_i$ is invariant under independent rotations of the momenta. To quantify its normalized sum, write $e_i(z)=z^TH_i z/2$ and
+\[
+ P_i=H^{-1/2}H_iH^{-1/2},\qquad
+ C_{\varphi,N}=\frac1N\sum_i\varphi(i/N)P_i.
+\]
+Then $P_i\succeq0$, $\sum_iP_i=I$, and $\|C_{\varphi,N}\|_{\op}\le\|\varphi\|_\infty/N$. If $|g|^2=|g'|^2=2N$, then
+\begin{equation}\label{pc:observable-lip}
+ \left|\frac12g^TC_{\varphi,N}g-\frac12(g')^TC_{\varphi,N}g'\right|
+ \le\sqrt{\frac2N}\|\varphi\|_\infty|g-g'|.
+\end{equation}
+This is where the empirical normalization enters the comparison.
+
+\subsection{The maximal comparison and its order of averaging}
+Both gauge solutions start at $w_0$. Variation of constants gives
+\[
+ g^v(s)-g^{\bar v}(s)=\int_0^sU_v(s,r)
+ (\widetilde A_v-\widetilde A_{\bar v})(r)U_{\bar v}(r,0)w_0\dd r.
+\]
+Orthogonality and Cauchy--Schwarz give the following inequality \emph{before} expectation is taken:
+\begin{equation}\label{pc:max-state}
+ \sup_{s\le S}|g^v(s)-g^{\bar v}(s)|^2
+ \le S\int_0^S
+ |(\widetilde A_v-\widetilde A_{\bar v})(r)U_{\bar v}(r,0)w_0|^2\dd r.
+\end{equation}
+The entire phase-zero driver pair is independent of $w_0$. Conditional on it, \eqref{model:second} bounds the integrand's expectation by
+$\sqrt{K_4}\|\widetilde A_v-\widetilde A_{\bar v}\|_{\HS}^2$. Combining \eqref{pc:observable-lip}--\eqref{pc:max-state} with \eqref{pc:hs} yields
+\begin{equation}\label{pc:gauge-bound}
+ \E\sup_{s\le S}|\mathcal Y_{\varphi,N}(z^v(s))-\mathcal Y_{\varphi,N}(z^{\bar v}(s))|^2
+ \le C_{\omega,K_4}\|\varphi\|_\infty^2S^2
+ \frac1N\sum_i\E\sup_{s\le S}|v_i(s)-\bar v_i(s)|^2,
+\end{equation}
+where $\mathcal Y_{\varphi,N}(z)=N^{-1}\sum_i\varphi(i/N)e_i(z)$. Conditioning on all drivers here computes an ordinary initial-state expectation. It is not an assertion of Brownian martingale properties in an enlarged filtration.
+
+\subsection{Returning the original common clock}
+Let $f_i(r)=b(\mathcal T^{\lfloor r\rfloor}y_i)$ and let $v_{i,\sigma}$ be the angle with phase $\sigma$. Directly changing the integration endpoints gives
+\[
+ v_{i,\sigma}(s)-v_{i,0}(s)
+ =\sqrt\varepsilon\left(
+ \int_{s/\varepsilon}^{s/\varepsilon+\sigma}f_i(r)\dd r
+ -\int_0^\sigma f_i(r)\dd r\right).
+\]
+Therefore $\sup_{i,s}|v_{i,\sigma}(s)-v_{i,0}(s)|\le2\sqrt\varepsilon\|b\|_\infty$, pathwise. Use \eqref{pc:op} and $|w_0|^2=2N$ in the variation-of-constants formula, without taking a conditional expectation. Together with \eqref{pc:observable-lip}, this gives
+\begin{equation}\label{pc:clock}
+ \sup_{s\le S}|\mathcal Y_{\varphi,N}(z^{\sigma}(s))-\mathcal Y_{\varphi,N}(z^0(s))|^2
+ \le C_{\omega}\|\varphi\|_\infty^2S^2\varepsilon.
+\end{equation}
+Its validity does not require the phase to be independent of the initial state or the cat data. This is the clock estimate used in the frozen proof; no sharper clock estimate is needed for the theorem.
+
+\begin{proposition}[Quantitative path comparison]\label{pc:bound}
+Under the admissible initial laws, the coupling above satisfies \eqref{strategy:pc-eq} for every bounded test, with a constant independent of $N$ and $\varepsilon\in(0,1]$.
+\end{proposition}
+\begin{proof}
+Use \eqref{pc:driver} in \eqref{pc:gauge-bound}, put $S=N^2T$, and add \eqref{pc:clock} using the squared triangle inequality. The ceilings and the additional two cells change only the fixed logarithmic constant. At $T=0$ the two observations agree exactly.
+\end{proof}
+
+\subsection{Uniformity over the full scale range}\label{pc:all-eps}
+For fixed $T>0$, let $a_N=C_TN^2$ with a fixed positive $C_T$, and set
+$\ell(\varepsilon)=1+\log(2+a_N/\varepsilon)$. An explicit derivative is
+\[
+ \frac{\dd}{\dd\varepsilon}\{\varepsilon\ell(\varepsilon)^4\}
+ =\ell(\varepsilon)^3
+ \left(\ell(\varepsilon)-\frac{4a_N/\varepsilon}{2+a_N/\varepsilon}\right).
+\]
+For sufficiently large $N$ the bracket is nonnegative throughout $0<\varepsilon\le N^{-\alpha}$. The maximum is consequently at the upper endpoint, and
+\begin{equation}\label{pc:uniform-vanishing}
+ \sup_{0<\varepsilon\le N^{-\alpha}}N^4\varepsilon
+ [1+\log(2+a_N/\varepsilon)]^4
+ \le C_{\alpha,T}N^{4-\alpha}(1+\log N)^4\longrightarrow0.
+\end{equation}
+This proves the required uniform statement. Checking just a polynomial scale would not have proved it.

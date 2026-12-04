@@ -1,0 +1,29 @@
+H2PATH reader edition: visual inspection record
+5 December 2026
+
+English paper: 30 pages.
+All 30 rendered pages were opened and inspected individually across two
+review passes (pages 1–15 and pages 16–30), in addition to contact sheets.
+The wording on page 14 was corrected from “theorem 3.1” to “Proposition
+3.1”; the final rendered page 14 was then reopened and checked.
+
+Japanese guide: 6 pages.
+All six final rendered pages were opened and inspected individually.
+The added condition i ≠ j in the covariance statement on page 3 and the
+phase-zero independence/common-clock dependence distinction on page 5
+were checked in the rendered output.
+
+No missing symbols, clipped text, equation-number overlap, table overflow,
+or cut-off page endings were found. Long headings may wrap. The English
+source map continues from page 28 to page 29 with a repeated table header;
+its rows are not split. These are layout choices rather than missing text.
+
+Final English PDF SHA-256:
+f5bfdf6964b18e1f1b0cd6341016af9b85961dc2c47537a7f0ffcf6e542cc8be
+
+Final Japanese PDF SHA-256:
+592cc8dc01e1755905940b329d2172ea8eede488f7a8b524196bcbf428a48c06
+
+This is an AI-assisted visual and legibility check. It does not certify
+the general mathematical arguments, reproduce the Lean development,
+establish novelty, or constitute external peer review.

@@ -1,0 +1,327 @@
+\section{The mean response: identifying the heat coefficient}
+\label{mr:section}
+
+The variance estimate controls fluctuations around a conditional mean.  We now
+identify that mean, uniformly even for highly inhomogeneous deterministic initial
+states.  The mechanism is a relation between \emph{time-integrated} second
+moments.  Neither a Gaussian initial law nor an assertion of pointwise local
+equilibrium is needed.
+
+\begin{theorem}[Uniform response of one Fourier mode]\label{mr:theorem}
+Fix $\omega>0$, $0\le T<\infty$, and a real Fourier mode
+$\varphi(u)=\cos(ku)$ or $\sin(ku)$, where $k\in2\pi\Z$.
+Let $Z_s=(q(s),p(s))$ be the reference process at microscopic time $s$, and let
+$\E_z^\varepsilon$ denote its Wiener expectation with deterministic initial
+state $z$.  Put
+\[
+ y_{N,z}^{\varepsilon}(t)
+ =\E_z^\varepsilon\left[\frac1N\sum_i
+       \varphi(i/N)e_i(Z_{N^2t})\right].
+\]
+With
+\begin{equation}\label{mr:D}
+ D=\frac{2}{\omega^2+2+\omega\sqrt{\omega^2+4}},
+\end{equation}
+we have
+\begin{equation}\label{mr:uniform-mean}
+ \lim_{N\to\infty}\ 
+ \sup_{\varepsilon>0}\sup_{z:E_N(z)=N}\sup_{0\le t\le T}
+ \left|y_{N,z}^{\varepsilon}(t)
+       -e^{-2Dk^2t}\frac1N\sum_i\varphi(i/N)e_i(z)\right|=0.
+\end{equation}
+The constant and zero modes satisfy this statement exactly.  No directional
+fourth-moment bound is used in this theorem.
+\end{theorem}
+
+The proof below follows the finite-offset Green-function argument of the
+archived mean-response construction.  It proves the uniform convergence needed
+for the dynamic law of large numbers.  It does not identify a quantitative
+convergence rate with the output of the Lean mean-response theorem.
+
+\subsection{A useful consequence of Dynkin's formula}
+
+In this section write $G=\mathcal G$ for the generator in
+\eqref{rf:generator}, and $\varphi_i=\varphi(i/N)$.
+For a quadratic observable $f$, define its
+macroscopic occupation mean by
+\begin{equation}\label{mr:occupation}
+ \mathcal O_t(f)
+ =\int_0^t\E_z^\varepsilon f(Z_{N^2r})\,\dd r.
+\end{equation}
+Dependence on $N,z,\varepsilon$ is suppressed.  Energy conservation gives
+\begin{equation}\label{mr:shell-bounds}
+ \sum_i|p_i|^2\le2N,\qquad
+ \sum_i|q_i|^2\le\frac{2N}{\omega^2},\qquad
+ \sum_i|q_i-q_{i-1}|^2\le2N
+\end{equation}
+on every path starting on the shell.  Consequently all quadratic quantities
+used below are bounded on that shell, and the relevant integrals are finite.
+The quadratic Dynkin formula on the actual reference process yields
+\begin{equation}\label{mr:dynkin-endpoints}
+ \mathcal O_t(Gf)
+ =\frac{\E_z^\varepsilon f(Z_{N^2t})-f(z)}{N^2}.
+\end{equation}
+In particular, if $|f|\le C$ on the shell, then
+$|\mathcal O_t(Gf)|\le2C/N^2$ uniformly in $z,\varepsilon,t$.
+This elementary endpoint estimate supplies the small error in the following
+Poisson identities.
+
+For a weight $a=(a_i)$ and an integer offset $d$, introduce
+\begin{align}
+ q_d(a;z)&=\frac1N\sum_i a_i q_i\cdot q_{i+d},&
+ p_d(a;z)&=\frac1N\sum_i a_i p_i\cdot p_{i+d},\label{mr:qp}\\
+ \delta a_i&=a_{i+1}-a_i,&
+ b_i&=q_i-q_{i-1}.
+\end{align}
+Offsets are taken modulo $N$.  Cauchy--Schwarz and
+\eqref{mr:shell-bounds} show that
+\begin{equation}\label{mr:qp-bounds}
+ |q_d(a;z)|\le\frac{2\|a\|_\infty}{\omega^2},
+ \qquad |p_d(a;z)|\le2\|a\|_\infty.
+\end{equation}
+The Fourier weights satisfy $\|\varphi\|_\infty\le1$ and
+$\|\delta\varphi\|_\infty\le |k|/N$.
+Set
+\[
+ Q_d=\mathcal O_t(q_d(\varphi;\cdot)),\qquad
+ P_d=\mathcal O_t(p_d(\varphi;\cdot)),\qquad a_\omega=2+\omega^2.
+\]
+Thus $|Q_d|\le2T/\omega^2$ for every offset, and $|P_d|\le2T$.
+Every convergence statement about these quantities below is uniform over
+$E_N(z)=N$, $\varepsilon>0$, and $0\le t\le T$.
+
+\subsection{Two quadratic identities and their complete error terms}
+
+\begin{lemma}[Integrated recurrence and off-diagonal momentum decay]
+\label{mr:recurrences}
+For each fixed integer $d$,
+\begin{equation}\label{mr:recurrence}
+ a_\omega Q_d-Q_{d+1}-Q_{d-1}-P_d\longrightarrow0.
+\end{equation}
+For each fixed nonzero integer $d$,
+\begin{equation}\label{mr:off-diagonal}
+ P_d\longrightarrow0.
+\end{equation}
+Both assertions have the uniformity just specified.
+\end{lemma}
+
+\begin{proof}
+The cancellation of the rotation drift is made explicit by the virial
+observable
+\begin{equation}\label{mr:virial}
+ V_d(a;z)=\frac1N\sum_i a_i
+ \left\{\frac{q_i\cdot p_{i+d}+p_i\cdot q_{i+d}}2
+              +\frac18q_i\cdot q_{i+d}\right\}.
+\end{equation}
+The noise part of $G$ acts on $p_i$ as $-p_i/4$.  Its contribution to the
+first two terms of \eqref{mr:virial} is cancelled by the elastic derivative
+of the last term.  Expanding the remaining elastic forces and shifting the
+summation index gives the exact identity
+\begin{align}
+ GV_d(a;z)
+ &=p_d(a;z)+q_{d+1}(a;z)+q_{d-1}(a;z)
+                    -a_\omega q_d(a;z)+R_d^{V}(a;z),\label{mr:virial-generator}\\
+ R_d^{V}(a;z)
+ &=\frac12\left\{
+       q_{d+1}(\delta a;z)
+       +q_{d-1}((a_{i-1}-a_i)_i;z)\right\}.
+\end{align}
+In particular,
+\begin{equation}\label{mr:virial-error}
+ |R_d^{V}(a;z)|\le\frac{2}{\omega^2}\|\delta a\|_\infty.
+\end{equation}
+The shell bound also gives
+$|V_d(a;z)|\le C_\omega\|a\|_\infty$, with $C_\omega$ independent
+of $N$ and $d$.  Applying \eqref{mr:dynkin-endpoints} to
+\eqref{mr:virial-generator} therefore yields
+\[
+ |a_\omega Q_d-Q_{d+1}-Q_{d-1}-P_d|
+ \le\frac{2C_\omega}{N^2}+\frac{2T|k|}{\omega^2N}.
+\]
+
+For the second assertion use the cross-energy
+\begin{equation}\label{mr:cross-energy}
+ H_d(a;z)=\frac1{2N}\sum_i a_i
+ \{p_i\cdot p_{i+d}+\omega^2q_i\cdot q_{i+d}
+                           +b_i\cdot b_{i+d}\}.
+\end{equation}
+It satisfies $|H_d(a;z)|\le3\|a\|_\infty$.
+For a nonzero offset modulo $N$, the two momenta are driven by different
+Brownian motions.  The noise contribution to their scalar product is
+$-p_i\cdot p_{i+d}/2$; the prefactor $1/2$ in
+\eqref{mr:cross-energy} leaves $-p_d(a;z)/4$.
+The elastic part is a discrete divergence.  With
+$r_i=q_{i+1}-q_i$, the exact weighted identity is
+\begin{align}
+ GH_d(a;z)&=-\tfrac14p_d(a;z)+R_d^H(a;z),\label{mr:cross-generator}\\
+ R_d^H(a;z)&=-\frac1{2N}\sum_i\delta a_i
+       \{p_i\cdot r_{i+d}+r_i\cdot p_{i+d}\}.
+\end{align}
+This follows as well by differentiating the local cross-energy: its elastic
+current at $i$ is $-(p_i\cdot r_{i+d}+r_i\cdot p_{i+d})/2$.
+The same shell bounds imply $|R_d^H(a;z)|\le2\|\delta a\|_\infty$.
+For fixed $d\ne0$, all sufficiently large $N$ have $d\not\equiv0\pmod N$.
+Thus \eqref{mr:dynkin-endpoints} gives the explicit bound
+\[
+ |P_d|\le\frac{24}{N^2}+\frac{8T|k|}{N}
+ \qquad(N>|d|).
+\]
+There is deliberately no such assertion for $P_0$: diagonal kinetic energy
+does not vanish.
+\end{proof}
+
+\subsection{The pinned Green function and the order of limits}
+
+Define
+\begin{equation}\label{mr:green}
+ \chi=\frac{a_\omega-\sqrt{a_\omega^2-4}}2\in(0,1),
+ \qquad
+ g(d)=\frac{\chi^{|d|}}{\sqrt{a_\omega^2-4}}
+      =\frac{\chi^{|d|}}{\omega\sqrt{\omega^2+4}}.
+\end{equation}
+Substitution for $d\ne0$, followed by the calculation at $d=0$, verifies
+\begin{equation}\label{mr:green-equation}
+ a_\omega g(d)-g(d+1)-g(d-1)=\boldsymbol1_{\{d=0\}}.
+\end{equation}
+
+\begin{lemma}[Green replacement at fixed offsets]\label{mr:green-replacement}
+For every fixed $d\in\Z$,
+\begin{equation}\label{mr:green-limit}
+ Q_d-g(d)P_0\longrightarrow0
+\end{equation}
+uniformly over the same initial states, positive scales, and time interval.
+No convergence of $P_0$ is assumed.
+\end{lemma}
+
+\begin{proof}
+Put $Y_d=Q_d-g(d)P_0$.  The bounds on $Q_d$, $P_0$ and $g$ give a constant
+$B_{\omega,T}$ such that $|Y_d|\le B_{\omega,T}$ for all offsets and
+all parameters.  By Lemma~\ref{mr:recurrences} and
+\eqref{mr:green-equation}, the residual
+\[
+ \mathcal R_d=a_\omega Y_d-Y_{d+1}-Y_{d-1}
+ =a_\omega Q_d-Q_{d+1}-Q_{d-1}-P_d
+       +P_d-\boldsymbol1_{\{d=0\}}P_0
+\]
+tends uniformly to zero at each fixed offset.  At $d=0$ the last two terms
+cancel exactly.
+
+Here is why the pointwise-in-offset residual suffices.  Let
+$\vartheta=2/a_\omega<1$.  Iterating
+$|Y_d|\le (|Y_{d+1}|+|Y_{d-1}|+|\mathcal R_d|)/a_\omega$ a fixed
+number $m$ of times gives
+\begin{equation}\label{mr:finite-iteration}
+ |Y_d|\le\vartheta^mB_{\omega,T}
+   +\frac1{a_\omega}\sum_{h=0}^{m-1}\vartheta^h
+       \max_{|e-d|\le m}|\mathcal R_e|.
+\end{equation}
+First choose $m$ to make the first term small.  Only finitely many offsets
+remain in the second term, so their uniform residuals tend jointly to zero
+as $N\to\infty$.  This proves \eqref{mr:green-limit}.
+One must not replace fixed-offset convergence by a supremum over all
+offsets modulo $N$; \eqref{mr:finite-iteration} avoids that step.
+\end{proof}
+
+\subsection{From second moments to the local transport observable}
+
+Recall $u_i=|p_i|^2-\omega^2|q_i|^2+r_i\cdot r_{i-1}$ from the current
+identity \eqref{rf:current-identity}.  Write
+\[
+ \langle e,a\rangle_N=\frac1N\sum_i a_i e_i,\qquad
+ \langle u,a\rangle_N=\frac1N\sum_i a_i u_i.
+\]
+Expanding the bond squares and shifting periodic sums gives the following
+two exact identities, including the weight errors:
+\begin{align}
+ 2\langle e,a\rangle_N
+ &=p_0(a)+a_\omega q_0(a)-2q_1(a)
+                         +q_0(\delta a)-2q_1(\delta a),\label{mr:energy-expand}\\
+ \langle u,a\rangle_N
+ &=p_0(a)-(\omega^2+1)q_0(a)+2q_1(a)-q_2(a)
+                         +q_1(\delta a)-q_2(\delta a).\label{mr:u-expand}
+\end{align}
+The last terms have absolute values at most
+$6\|\delta a\|_\infty/\omega^2$ and
+$4\|\delta a\|_\infty/\omega^2$, respectively.
+For $a=\varphi$ their occupation means therefore vanish uniformly.
+
+Substitute $Q_d=g(d)P_0+o(1)$ for $d=0,1,2$ into the occupation means
+of \eqref{mr:energy-expand}--\eqref{mr:u-expand}.
+The coefficient of $P_0$ in the energy is
+\begin{equation}\label{mr:energy-coefficient}
+ \frac{1+a_\omega g(0)-2g(1)}2=1,
+\end{equation}
+by the Green equation at zero.  Its coefficient in $u$ is
+\begin{align}
+ 1-(\omega^2+1)g(0)+2g(1)-g(2)
+ &=1-\omega^2\{g(0)+g(1)\}\label{mr:transport-coefficient}\\
+ &=\frac{2}{a_\omega+\sqrt{a_\omega^2-4}}=D.
+\end{align}
+The first equality uses the Green equation at one, and the second follows
+from \eqref{mr:green}.  Hence the single replacement estimate needed below is
+\begin{equation}\label{mr:replacement}
+ \mathcal O_t\bigl(\langle u,\varphi\rangle_N
+                      -D\langle e,\varphi\rangle_N\bigr)
+ \longrightarrow0
+\end{equation}
+uniformly over $z,\varepsilon,t$.
+The possibly varying quantity $P_0$ has cancelled.  This is the reason that
+an integrated equipartition relation suffices for the argument; no limiting
+value of the local kinetic energy has been inserted as an assumption.
+
+\subsection{The scalar heat equation, with no time-partition loss}
+
+Set
+\[
+ \mu_N=N^2\bigl(2-2\cos(k/N)\bigr),\qquad
+ a_i=N(\varphi_{i+1}-\varphi_i),\qquad B_\varphi=\sum_i a_iF_i,
+\]
+where $F_i=2r_i\cdot(p_{i+1}+p_i)+|r_i|^2/4$.
+Then $0\le\mu_N\le k^2$ and $\mu_N\to k^2$.
+The continuity equation $Ge_i=j_{i-1}-j_i$, the current identity
+$j_i=-2(u_{i+1}-u_i)+GF_i$, and periodic summation by parts give
+\begin{equation}\label{mr:mode-dynkin}
+ y_{N,z}^\varepsilon(t)-y_{N,z}^\varepsilon(0)
+ =-2\mu_N\mathcal O_t(\langle u,\varphi\rangle_N)
+       +\frac{\E_z^\varepsilon B_\varphi(Z_{N^2t})-B_\varphi(z)}{N^2}.
+\end{equation}
+For example, $|F_i|\le6(e_i+e_{i+1})$ by $2ab\le a^2+b^2$;
+therefore $|B_\varphi|\le12N|k|$ and the last term is at most
+$24|k|/N$.  This endpoint estimate is valid for all initial states on the shell.
+
+Abbreviate $y=y_{N,z}^\varepsilon$ and $\lambda=2Dk^2$.
+Since $|y(t)|\le1$, \eqref{mr:mode-dynkin} yields
+\begin{equation}\label{mr:volterra-residual}
+ y(t)=y(0)-\lambda\int_0^t y(r)\,\dd r+E_{N,z}^\varepsilon(t),
+\end{equation}
+where
+\begin{align}\label{mr:volterra-budget}
+ \sup_{z,\varepsilon,t}|E_{N,z}^\varepsilon(t)|
+ \le{}&\frac{24|k|}{N}+2D|k^2-\mu_N|T\nonumber\\
+ &+2k^2\sup_{z,\varepsilon,t}
+    \left|\mathcal O_t(\langle u-De,\varphi\rangle_N)\right|
+ \longrightarrow0.
+\end{align}
+The suprema use $E_N(z)=N$, $\varepsilon>0$, and $0\le t\le T$.
+
+For completeness, if a continuous function satisfies
+$y(t)=y(0)-\lambda\int_0^t y(r)\,\dd r+E(t)$ with
+$\lambda\ge0$, direct substitution shows
+\begin{equation}\label{mr:volterra-solution}
+ y(t)-e^{-\lambda t}y(0)
+ =E(t)-\lambda\int_0^t e^{-\lambda(t-r)}E(r)\,\dd r.
+\end{equation}
+The nonnegative convolution kernel has mass $1-e^{-\lambda t}\le1$,
+so the absolute value is at most $2\sup_{r\le T}|E(r)|$.
+Combining this with \eqref{mr:volterra-budget} proves
+Theorem~\ref{mr:theorem}.  For $k=0$, conservation of total energy gives
+the result directly, and $T=0$ is immediate.
+
+All estimates were derived from energy conservation and the quadratic
+Dynkin formula, whose generator is the same for every positive
+$\varepsilon$.  Their constants are therefore common to all those scales.
+In particular, the size threshold in \eqref{mr:uniform-mean} is chosen
+before the initial state, the positive scale, or the observation time.
+The proof uses no subdivision into many macroscopic time intervals: the
+Volterra estimate is applied once on the full interval $[0,T]$.
+

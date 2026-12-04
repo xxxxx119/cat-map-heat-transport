@@ -1,0 +1,151 @@
+\section{Introduction: what must be proved}
+
+An individual oscillator exchanges energy with its neighbours, while the additional forcing rotates its momentum and preserves its kinetic energy. The question is whether the energy distribution, on a space scale $N$ and a time scale $N^2$, approaches a deterministic heat flow. The microscopic forcing in this paper is deterministic once its initial torus points are chosen. Probability enters through the initial data.
+
+There are two separate difficulties. A diffusion approximation at one site must remain accurate over the growing physical horizon $N^2T$. In addition, an equation for expected energy alone does not control the random empirical field. The latter requires a fluctuation estimate and a time-modulus estimate for the same reference process. The proof keeps these tasks separate until their quantitative estimates can be combined.
+
+Canestrari, Liverani and Olla \cite{CLO2026} study a related deterministically driven chain and prove a quantitative expectation theorem for expanding circle maps under a scale condition $\alpha>6$. The present statement uses a specified invertible cat map, a specified observable, and different initial-law assumptions. Its conclusion is convergence of the random empirical energy, uniformly in time in probability. These differences are essential to the comparison; the result here does not cover the full driver or initial-law class of that work. We do not claim an exhaustive priority assessment.
+
+The main purpose of this exposition is to expose the proof's actual obligations. In particular, zero correlations of the cat observable determine its variance but do not imply independent increments. An almost-sure approximation with an uncontrolled random constant would not supply the maximal second moment used below. Likewise, the martingale associated with one fixed terminal observable cannot be used as a martingale in its terminal time. Each of these distinctions corresponds to a separate argument in the paper.
+
+\section{The model, initial laws, and main statement}\label{sec:model}
+
+\subsection{Microscopic dynamics and energy}
+Let $\Z_N=\Z/N\Z$, $N\ge3$, and let $q_i,p_i\in\R^2$. Indices are read modulo $N$. Fix $\omega>0$ and set
+\begin{equation}\label{model:operators}
+ K=(-\Delta_{\Z_N}+\omega^2 I_N)\otimes I_2,
+ \qquad H=\diag(K,I_{2N}),\qquad
+ A=\begin{pmatrix}0&I_{2N}\\-K&0\end{pmatrix}.
+\end{equation}
+Thus $(\Delta q)_i=q_{i+1}+q_{i-1}-2q_i$. The smallest eigenvalue of $K$ is $\omega^2$, and $\|K\|_{\op}\le\omega^2+4$. Let
+\[
+ J=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+ M=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad
+ b(y)=\sin\bigl(2\pi(y_1+2y_2)\bigr),\quad y\in\T^2.
+\]
+We write $\mathcal T(y)=My\bmod\Z^2$. For a scale $\varepsilon>0$, torus points $(y_i)$ and one common phase $\sigma\in[0,1)$, the physical-time evolution is
+\begin{equation}\label{model:ode}
+ \dot q_i=p_i,\qquad
+ \dot p_i=-(Kq)_i+\varepsilon^{-1/2}
+ b\bigl(\mathcal T^{\lfloor\sigma+s/\varepsilon\rfloor}y_i\bigr)Jp_i.
+\end{equation}
+This is a linear ODE with a constant matrix on each clock cell. Matrix exponentials, joined continuously at the cell boundaries, give a unique global trajectory. The equation holds away from the switching times, equivalently almost everywhere and in integral form. The trajectory is measurable in its initial data and parameters.
+
+The local and total energies are
+\begin{equation}\label{model:energy}
+ e_i(z)=\frac12\bigl(|p_i|^2+|q_i-q_{i-1}|^2+\omega^2|q_i|^2\bigr),
+ \qquad E_N(z)=\sum_i e_i(z)=\frac12 z^THz.
+\end{equation}
+The elastic part preserves $E_N$, and $p_i\cdot Jp_i=0$. Hence $E_N$ is conserved along \eqref{model:ode}, including across the clock switches. Define
+\[
+ \pi_N^{\rm cat}(t)=\frac1N\sum_{i\in\Z_N}e_i\bigl(z(N^2t)\bigr)\delta_{i/N},
+ \qquad Y_N^{\rm cat}(t,\varphi)=\langle\pi_N^{\rm cat}(t),\varphi\rangle.
+\]
+Here and below $s$ denotes microscopic physical time and $t$ denotes diffusive time. This convention is important: the comparison is performed up to physical time $N^2T$.
+
+\subsection{Admissibility of the initial laws}\label{model:initial}
+For each $N$, the initial law is a probability law on $(z_0,(y_i),\sigma)$. We impose the following conditions, with a probability measure $\rho$ on $\T=\R/\Z$.
+\begin{enumerate}[label=(I\arabic*)]
+\item $E_N(z_0)=N$ almost surely.
+\item The fast vector $(y_i)$ has product Haar law and is independent of $z_0$.
+\item $\sigma\in[0,1)$ almost surely. It may depend on both $z_0$ and the fast vector.
+\item For every continuous periodic $\varphi$,
+\[
+ \E Y_N^{\rm cat}(0,\varphi)\longrightarrow\int_\T\varphi\dd\rho.
+\]
+\item For some fixed nonnegative integer $m_0$,
+\begin{equation}\label{model:concentration}
+ \eta_N:=\sup_{\|\varphi\|_{C^{m_0}}\le1}
+ \Var\bigl(Y_N^{\rm cat}(0,\varphi)\bigr)\longrightarrow0.
+\end{equation}
+One may take the maximum of the supremum norms of derivatives up to order $m_0$ in this definition.
+\item With $w_0=H^{1/2}z_0$, there is one finite $K_4$ such that
+\begin{equation}\label{model:fourth}
+ \sup_{N\ge3}\sup_{|a|=1}\E|a^Tw_0|^4\le K_4.
+\end{equation}
+\end{enumerate}
+There is no Gaussian, equilibrium, isotropy, or site-independence assumption on $z_0$. Condition \eqref{model:fourth} controls all directions in energy coordinates. In particular, Cauchy--Schwarz implies
+\begin{equation}\label{model:second}
+ \E[w_0w_0^T]\preceq\sqrt{K_4}\,I_{4N}.
+\end{equation}
+This is a bound on the second-moment matrix and does not require $\E w_0=0$.
+
+\subsection{Topology and heat flow}\label{model:weak}
+Fix the real Fourier tests
+\[
+ \varphi_0=1,\quad \varphi_1=0,\quad
+ \varphi_{2\ell}(u)=\cos(2\pi\ell u),\quad
+ \varphi_{2\ell+1}(u)=\sin(2\pi\ell u)\quad(\ell\ge1),
+\]
+and set $k_j=2\pi\lfloor j/2\rfloor$. For probability measures define
+\begin{equation}\label{model:metric}
+ d_w(\mu,\nu)=\sum_{j=0}^{\infty}2^{-(j+1)}
+ \bigl(|\langle\mu-\nu,\varphi_j\rangle|\wedge1\bigr).
+\end{equation}
+This is a metric and it metrizes weak convergence. Indeed, convergence of this metric gives convergence of every Fourier coefficient. Trigonometric polynomials are uniformly dense in continuous periodic functions, and both measures have mass one. Conversely, weak convergence controls each finite partial sum, and the tail from index $J$ is at most $2^{-J}$. The same deterministic tail bound holds uniformly over time.
+
+Set
+\begin{equation}\label{model:D}
+ D(\omega)=\frac{2}{2+\omega^2+\omega\sqrt{\omega^2+4}},
+ \qquad P_t=\exp(2D(\omega)t\partial_u^2).
+\end{equation}
+The periodic heat flow $P_t^*\rho$ is characterized by
+\begin{equation}\label{model:heat-modes}
+ \langle P_t^*\rho,\varphi_j\rangle
+   =e^{-2D(\omega)k_j^2t}\langle\rho,\varphi_j\rangle.
+\end{equation}
+The periodic heat kernel gives existence for every initial probability measure. Testing the weak heat equation against the Fourier modes gives the scalar ODE in \eqref{model:heat-modes}; uniqueness follows from the same density argument. This also proves continuity of $t\mapsto P_t^*\rho$ in $d_w$, including at $t=0$.
+
+\begin{theorem}[Dynamic empirical-energy law of large numbers]\label{model:main}
+Fix $\omega>0$ and any sequence of admissible initial laws. For every fixed $\alpha>4$, every sequence $0<\varepsilon_N\le N^{-\alpha}$, every finite $T\ge0$, and every $a>0$,
+\begin{equation}\label{model:main-eq}
+ \Pp_N\left\{\sup_{0\le t\le T}
+ d_w\bigl(\pi_N^{\rm cat}(t),P_t^*\rho\bigr)>a\right\}
+ \longrightarrow0.
+\end{equation}
+The probability is taken under the original joint law, including its common phase. The proof uses the external finite-window and independent-sum coupling results stated in the strong-approximation section.
+\end{theorem}
+
+The common phase is one scalar, not one phase per site. The scale condition includes arbitrarily small positive $\varepsilon_N$, in particular exponential and super-exponential choices. No bound of the form $\log(1/\varepsilon_N)=O(\log N)$ is imposed.
+
+\section{Proof strategy and the quantities that must vanish}\label{sec:strategy}
+
+The proof has three inputs. Their estimates are stated here so that a reader can see precisely how the microscopic argument reaches the final assertion.
+
+\begin{proposition}[One-site input]\label{strategy:sa}
+For $S_k(y)=\sum_{i=0}^{k-1}b(\mathcal T^iy)$ there exists a constant $C$ such that, for every integer $L\ge0$, a coupling of a Haar point $Y$ and a standard Brownian motion $W$ satisfies
+\begin{equation}\label{strategy:sa-eq}
+ \E\max_{0\le k\le L}|S_k(Y)-W(k)/\sqrt2|^2
+ \le C[1+\log(2+L)]^4.
+\end{equation}
+The coupling may depend on $L$, while $C$ does not.
+\end{proposition}
+
+\begin{proposition}[Transfer on a diffusive horizon]\label{strategy:pc}
+For fixed $N,\varepsilon,T$ there is one coupling, valid for every time and every test, of the original cat trajectory with the Wiener reference trajectory, such that for bounded $\varphi$ and $0<\varepsilon\le1$,
+\begin{equation}\label{strategy:pc-eq}
+ \E\sup_{t\le T}|Y_N^{\rm cat}(t,\varphi)-Y_N^{\rm ref}(t,\varphi)|^2
+ \le C_{\omega,T,K_4}\|\varphi\|_\infty^2N^4\varepsilon
+ \left[1+\log\left(2+\frac{N^2T}{\varepsilon}\right)\right]^4.
+\end{equation}
+The reference marginal is the original slow law times independent Brownian drivers.
+\end{proposition}
+
+\begin{proposition}[Reference dynamic limit]\label{strategy:ref}
+The reference system is
+\begin{equation}\label{strategy:sde}
+ \dd\bar q_i=\bar p_i\dd s,\qquad
+ \dd\bar p_i=-(K\bar q)_i\dd s+\frac1{\sqrt2}J\bar p_i\circ\dd B_i(s),
+\end{equation}
+where the $B_i$ are independent standard Brownian motions, independent of the slow initial state. Under the slow conditions above,
+\[
+ \sup_{t\le T}d_w(\pi_N^{\rm ref}(t),P_t^*\rho)\longrightarrow0
+ \quad\hbox{in probability.}
+\]
+\end{proposition}
+
+The reference proof consists of three estimates for each fixed mode: a conditional mean converging uniformly over the energy shell, a conditional variance averaged over the initial law of order $K_4/N$, and a time-modulus estimate. The first fixes the heat coefficient; the other two turn a deterministic mean profile into a dynamic law of large numbers.
+
+Why does the scale threshold equal four in this argument? The angle error from \eqref{strategy:sa-eq} is multiplied by $\sqrt\varepsilon$. Comparing two gauge ODEs costs the square of the physical horizon, $(N^2T)^2$, in the maximal second moment. Energy normalization turns the sum of site errors into a site average, so no extra factor $N$ remains. Thus the decisive budget is $N^4\varepsilon$ times a fixed logarithmic power. The number four is a cost of this comparison estimate; no optimality assertion is made.
+
+The formal record supplies an additional check on the reference theorem and the transfer. It is not used as a black-box replacement for the mathematical explanations below. Its exact scope is given after the proof.
