@@ -4,6 +4,7 @@ title: "A dynamic law of large numbers for heat transport under cat-map forcing"
 authors:
   - name: "xxxxx119"
 version: "public-v3"
+commit: "e3ff6081e991d27ab682d1ca5211f2aeb43b2b2c"
 date-released: "2026-12-07"
 doi: "10.5281/zenodo.24942107"
 repository-code: "https://github.com/xxxxx119/cat-map-heat-transport"
