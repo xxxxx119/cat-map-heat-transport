@@ -1,0 +1,14 @@
+Reader edition 2 — visual inspection, 7 December 2026
+
+Stable English PDF: 30 pages; SHA-256 34672cc5f09547ef3a08835233ac9fc354d3d17cc44445c152ea339d85c416e3.
+All 30 pages were rendered. Contact sheets for all pages were inspected, with individual-page inspection of the revised proof (pages 7–9) and pages 24, 27–30. The table of contents was checked after the final reference-resolving build.
+The Japanese guide has 6 pages; all were rendered and inspected.
+No visible clipping, missing characters, overlapping equations, broken table rows, or missing pagination was found. The final English page contains only the continuation of the references. Final LaTeX logs contain no unresolved references, citations, or overfull-box warnings.
+
+Initial reader build from the wrong working directory failed to find sections/model_strategy.tex. Rebuilding from paper/ resolved it. Additional passes resolved the changed table of contents and references; only the stable final build is distributed.
+These are layout checks, not mathematical peer review or Lean verification.
+
+Prepublication consistency pass — 7 December 2026:
+Rebuilt both PDFs with two passes each; all four build exits were 0. Compared 72-dpi page renders with the preceding unpublished working PDFs: English pages 28 and 29 changed; the other 28 pages were pixel-identical. Japanese page 6 changed; pages 1–5 were pixel-identical. Opened the changed pages at review resolution. No clipped text, overlapping formulas or off-page content was found. Page counts remain 30 and 6. This is an editorial check, not independent mathematical review.
+
+Public-v3 release metadata pass, 7 December 2026: rebuilt the English reader and Japanese guide and rendered all 36 pages. Compared with the immediately preceding working PDFs at 72 dpi: only reader page 1 and Japanese pages 1 and 6 changed. Opened and visually inspected those three changed pages; no clipped text, missing glyphs, or malformed formulas observed. English reader: 30 pages; Japanese guide: 6 pages. The guide initially overflowed to 7 pages after adding a DOI bullet; moved the historical public-v1 DOI to its existing prose reference, rebuilt, and verified 6 pages. No mathematical or Lean verification claimed.

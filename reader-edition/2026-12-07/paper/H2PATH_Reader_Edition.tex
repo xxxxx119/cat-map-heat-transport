@@ -1,0 +1,74 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm,mathrsfs}
+\usepackage{booktabs,longtable,array,enumitem}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{graphicx,fancyhdr}
+\usepackage{url}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue,breaklinks=true]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\hypersetup{pdftitle={A dynamic law of large numbers for heat transport under cat-map forcing: reader edition},pdfauthor={xxxxx119},pdfsubject={Mathematical exposition with explicit proof dependencies}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Law}{\mathcal L}
+\newcommand{\sourcecommit}{7b7940cf05a8152726d69bdd2c58676ccf155ace}
+\newcommand{\archivecommit}{a924ed9954ca6bf5b7c39ac56dbe6a90a47842c6}
+\newcommand{\sourcefile}[2]{\href{https://github.com/xxxxx119/cat-map-heat-transport/blob/\sourcecommit/#1}{#2}}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\setlist{itemsep=3pt,topsep=5pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small H2PATH: reader edition}
+\fancyhead[R]{\small 7 December 2026}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\title{A dynamic law of large numbers for heat transport under cat-map forcing\\[5pt]\large A mathematical exposition for independent review}
+\author{xxxxx119}
+\date{Reader edition 2 --- 7 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We present the argument for a dynamic law of large numbers for the empirical energy of a pinned periodic harmonic chain with two momentum components per site. The fast deterministic driver is the torus automorphism with matrix $\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)$, observed through $\sin(2\pi(y_1+2y_2))$. For product Haar fast data independent of the initial slow state, an exact energy shell, initial empirical concentration, and a uniform directional fourth-moment bound, the proposed conclusion is convergence in probability to periodic heat flow, uniformly on finite intervals of diffusive time, whenever $0<\varepsilon_N\le N^{-\alpha}$ with any fixed $\alpha>4$. The proof separates a finite-horizon one-site strong approximation, an energy-preserving rotation-gauge comparison, and a stochastic reference limit. The finite-memory construction, its two Gaussian couplings, the reference fluctuation estimate, and the passage from fixed times to a time maximum are written as ordinary mathematical arguments. The diffusion coefficient is identified by a pinned Green-function calculation. The archived Lean development proves the reference theorem and the transfer conditional on the precise one-site coupling; that coupling itself is not formalized. This reader edition reorganizes the frozen research record and has not undergone independent expert peer review.
+\end{abstract}
+\noindent\textbf{Reading convention.} All arguments needed to follow the proof are expressed below in mathematical notation. Lean identifiers occur only in the verification appendix. The external inputs are stated where used and collected in the source map. No knowledge of a proof assistant is required.
+
+\medskip
+\noindent\textbf{Version.} Reader edition 2, \href{https://doi.org/10.5281/zenodo.24942107}{public-v3}, replaces the finite-window proof in \S4.1 by the direct reset construction recorded in the frozen H2PATH audit \cite{H2PATHArchive}. The theorem and later proof are unchanged. The earlier \href{https://doi.org/10.5281/zenodo.24849389}{public-v2} edition retains the CDKM/Young route.
+\tableofcontents
+\clearpage
+\input{sections/model_strategy}
+\input{sections/strong_approximation}
+\input{sections/path_comparison}
+\input{sections/reference_fluctuations}
+\input{sections/mean_response}
+\input{sections/final_bridge}
+\appendix
+\input{sections/review_appendix}
+\input{references}
+\end{document}

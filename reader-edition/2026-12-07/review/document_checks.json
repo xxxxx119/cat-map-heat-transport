@@ -1,0 +1,34 @@
+{
+  "scope": "Editorial, source-link and PDF checks only; no Lean rerun or proof certification.",
+  "tex_files": 10,
+  "labels": 129,
+  "duplicate_labels": [],
+  "unresolved_references": [],
+  "unresolved_citations": [],
+  "unexpected_control_characters": [],
+  "missing_pinned_source_paths": [],
+  "pdfs": [
+    {
+      "file": "H2PATH_Reader_Edition.pdf",
+      "pages": 30,
+      "bytes": 520859,
+      "sha256": "2facba7fea36ad0feb5cec9f0c5e88c089a106f9f65c115b10c770209f9f94d0",
+      "empty_text_pages": [],
+      "out_of_page_text_boxes": [],
+      "log_warnings": [],
+      "rendered_pages": 30,
+      "visual_inspection": "Recorded separately after opening the rendered images."
+    },
+    {
+      "file": "H2PATH_Reading_Guide_JA.pdf",
+      "pages": 6,
+      "bytes": 240006,
+      "sha256": "bf7655eac3f59d611af604b9828bd4742e7c1d74103db8e398ea96326edb5903",
+      "empty_text_pages": [],
+      "out_of_page_text_boxes": [],
+      "log_warnings": [],
+      "rendered_pages": 6,
+      "visual_inspection": "Recorded separately after opening the rendered images."
+    }
+  ]
+}

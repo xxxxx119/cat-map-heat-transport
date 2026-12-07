@@ -1,0 +1,129 @@
+\section{Closing the dynamic limit and returning to the cat law}
+\label{sec:final}
+
+This section combines the estimates without exchanging a time supremum and an
+expectation. It also records where the assumptions on the initial empirical
+field enter.
+
+\subsection{From the three reference estimates to one uniform Fourier limit}
+
+Fix a mode $\varphi_j$ and put
+\[
+ \rho_j=\langle\rho,\varphi_j\rangle,\qquad
+ h_j(t)=e^{-2Dk_j^2t},\qquad
+ Y_N(t)=Y_N^{\mathrm{ref}}(t,\varphi_j).
+\]
+The same initial observation $Y_N(0)$ occurs in the cat and reference
+marginals. Let $m_N(t,z)=\E_zY_N(t)$. Theorem~\ref{mr:theorem} gives
+\[
+ a_N=\sup_{\varepsilon>0}\sup_{E_N(z)=N}\sup_{t\le T}
+       |m_N(t,z)-h_j(t)Y_N(0;z)|\longrightarrow0.
+\]
+Only this deterministic supremum over conditional means is used. It is not
+a supremum of a random fluctuation.
+
+Write $b_N=\E Y_N(0)-\rho_j$. The initial assumptions imply
+$b_N\to0$ and
+$\Var(Y_N(0))\le\|\varphi_j\|_{C^{m_0}}^2\eta_N\to0$.
+The conditional variance identity and Proposition~\ref{rf:variance} give
+\begin{align}
+ \E|Y_N(t)-h_j(t)\rho_j|^2
+ &=\E\Var(Y_N(t)\mid z_0)
+       +\E|m_N(t,z_0)-h_j(t)\rho_j|^2 \notag\\
+ &\le\frac{6K_4}{N}+3a_N^2
+       +3\|\varphi_j\|_{C^{m_0}}^2\eta_N+3|b_N|^2
+       =:r_{N,j,T}\longrightarrow0 .
+ \label{final:fixed}
+\end{align}
+This estimate is uniform in the deterministic time $t\le T$ and in the
+positive scale. It does not by itself prove a bound on $\E\sup_t|\cdot|^2$.
+
+To obtain the required probability of a time maximum, fix $a>0$.
+Choose $h>0$ small enough that the deterministic function
+$t\mapsto h_j(t)\rho_j$ varies by at most $a$ on intervals of length $h$,
+and that $h\le a/[4(24k_j^2+1)]$.
+Take a finite grid $0=t_0<\cdots<t_M=T$ of mesh at most $h$.
+The grid is selected before $N$ and has no dependence on $\varepsilon$.
+On the event that the reference modulus at scale $h$ is at most $a$,
+every time is within $h$ of a grid time and therefore
+\[
+ \sup_{t\le T}|Y_N(t)-h_j(t)\rho_j|
+ \le \max_{\ell\le M}|Y_N(t_\ell)-h_j(t_\ell)\rho_j|+2a.
+\]
+Consequently, for all sufficiently large $N$,
+\begin{equation}
+ \Pp\!\left\{\sup_{t\le T}|Y_N(t)-h_j(t)\rho_j|>3a\right\}
+ \le\frac{(M+1)r_{N,j,T}}{a^2}
+       +\frac{18432k_j^2TK_4}{Na^2}\longrightarrow0.
+ \label{final:mode-max}
+\end{equation}
+We used \eqref{rf:modulus}, together with monotonicity of the modulus in $h$,
+for the second term and a finite union bound
+for the first. For $j=0,1$ the assertion follows directly from mass
+conservation and the zero test. For $T=0$ no time grid is needed.
+
+\subsection{The weak metric and the final transfer}
+
+For any integer $J\ge1$, the definition of $d_w$ yields the pathwise inequality
+\begin{equation}
+ \sup_{t\le T}d_w(\pi_N^{\mathrm{ref}}(t),P_t^*\rho)
+ \le
+ \sum_{j<J}2^{-(j+1)}
+     \left(\sup_{t\le T}
+        |Y_N^{\mathrm{ref}}(t,\varphi_j)-h_j(t)\rho_j|\wedge1\right)
+       +2^{-J}.
+ \label{final:metric-cut}
+\end{equation}
+First choose $J$ to make the deterministic tail small. Equation
+\eqref{final:mode-max} then controls the finitely many remaining terms.
+This proves Proposition~\ref{strategy:ref}.
+It is a direct proof of uniform-in-time convergence in probability;
+no unproved tightness assertion is inserted.
+
+Now let $\alpha>4$ and $0<\varepsilon_N\le N^{-\alpha}$.
+For each $N$ use the common coupling of Proposition~\ref{strategy:pc}.
+For every fixed $j$, Markov's inequality, Proposition~\ref{pc:bound}, and
+\eqref{pc:uniform-vanishing} imply
+\[
+ \sup_{t\le T}
+ |Y_N^{\mathrm{cat}}(t,\varphi_j)-Y_N^{\mathrm{ref}}(t,\varphi_j)|
+ \longrightarrow0
+ \quad\hbox{in probability on this coupling}.
+\]
+The finite-test and summable-tail argument in
+\eqref{final:metric-cut} gives
+\[
+ \sup_{t\le T}
+ d_w(\pi_N^{\mathrm{cat}}(t),\pi_N^{\mathrm{ref}}(t))
+ \longrightarrow0
+ \quad\hbox{in probability}.
+\]
+The triangle inequality completes the proof of Theorem~\ref{model:main}.
+The cat component of the coupling has exactly the original joint law of
+$(z_0,y,\sigma)$, so the conclusion is a statement about that original law,
+not only about an auxiliary process. There is no need to couple different
+values of $N$ on one space.
+
+The trajectories are continuous even at cat clock switches. Thus each
+time supremum of a Fourier observation can be taken over a fixed countable
+dense set. The weak metric is a uniformly convergent sum of continuous
+functions of time. This verifies the measurability of the events used
+in the argument.
+
+\subsection{What the final budget does and does not require}
+
+The proof uses the following three vanishing quantities:
+\begin{equation}
+ N^4\varepsilon_N
+   \left[1+\log\!\left(2+N^2T/\varepsilon_N\right)\right]^4,\qquad
+ K_4/N,\qquad
+ a_N^2+\eta_N+|b_N|^2.
+ \label{final:budget}
+\end{equation}
+The first is the cat-to-reference comparison. The second controls reference
+fluctuations and the forward martingale modulus. The last contains the
+uniform mean error and the two initial empirical-field assumptions.
+The time grid used for the reference limit is finite after the desired
+accuracy is fixed; it does not introduce a factor $N^2/\varepsilon_N$.
+The result includes every positive sequence below the polynomial upper
+bound. No restriction on how fast $\varepsilon_N$ may decrease is added.

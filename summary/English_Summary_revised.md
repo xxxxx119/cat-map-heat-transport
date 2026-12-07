@@ -1,9 +1,9 @@
 H2PATH
-Research summary / 26 November 2026
+Research summary / 7 December 2026 / public-v3
 
 # A dynamic law of large numbers for heat transport under cat-map forcing
 
-For the specified cat-map-driven harmonic chain, we prove a dynamic law of large numbers for empirical energy under the original initial assumptions for every fixed α > 4. The proof draws on cited results. Lean formalizes the three conditions needed for the reference hydrodynamic limit and the transfer from a one-site strong approximation to the original cat law. The model-specific proof of this approximation is on paper. Its Lean formalization remains open. Novelty remains undetermined, and the work awaits external review.
+For the specified cat-map-driven harmonic chain, we prove a dynamic law of large numbers for empirical energy under the original initial assumptions for every fixed α > 4. This summary accompanies [reader edition 2](https://doi.org/10.5281/zenodo.24942107), which uses a direct reset construction for the dynamical input. Lean formalizes the three reference-limit conditions and the transfer from a one-site strong approximation to the original cat law. The model-specific proof of that approximation is on paper; its Lean formalization remains open. Novelty remains undetermined, and external review is pending.
 
 ## The microscopic model
 
@@ -13,7 +13,7 @@ There are N ≥ 3 sites. The position q and momentum p at each site have two com
 
 Let π<sub>N</sub>(s) put mass e<sub>i</sub>(s)/N at i/N on the unit circle. Local energy is half the sum of squared momentum, squared left-bond displacement, and ω² times the squared position. On the shell of total energy N this is a probability measure. For an admissible initial profile ρ, write P<sub>t</sub>ρ for the periodic heat flow with diffusivity 2D(ω), where D(ω) = 2/(2 + ω² + ω√(ω² + 4)).
 
-For every α > 4, 0 < ε<sub>N</sub> ≤ N<sup>−α</sup>, finite T ≥ 0 and δ > 0,  
+For every fixed α > 4, every sequence 0 < ε<sub>N</sub> ≤ N<sup>−α</sup>, finite T ≥ 0 and δ > 0,  
 Pr { sup<sub>0 ≤ t ≤ T</sub> d(π<sub>N</sub>(N²t), P<sub>t</sub>ρ) > δ } → 0 as N grows.
 
 Lean states the target under the original law, including its common clock, using a summable weighted Fourier distance with each discrepancy truncated at one and the heat multiplier exp(−2Dk²t) for angular wave number k. The paper explains why this distance metrizes weak convergence on the circle and why the multipliers give periodic heat flow.
@@ -27,7 +27,7 @@ Take density 3/2 on the left half of the circle and 1/2 on the right. Set e<sub>
 Model, theorem and initial data · 1 / 3
 
 H2PATH
-Research summary / 26 November 2026
+Research summary / 7 December 2026 / public-v3
 
 # From a single cat orbit to the physical chain
 
@@ -41,11 +41,13 @@ The variance rate 1/2 follows exactly from Fourier orthogonality on the torus. T
 
 ## How the finite-window argument supplies A on paper
 
-A two-state coding of the square root of the cat map realizes the Haar orbit. Small cylinder sets for the two-step shift give a first-return partition with exponential tails. Along one return word the torus differences have consistent Euclidean lifts. The stable initial and unstable terminal components bound all intermediate distances, verifying the metric hypotheses in CDKM. The one-sided return-word shift has constant inverse Jacobian on each branch. A zero-word self-loop gives period one for this chosen partition.
+A direct reset construction supplies the dynamical input. Put β = (1 + √5)/2 and q = 1/β. At each digit time, independently reset the state to zero with probability q; otherwise flip the state. The last reset in the past determines a stationary two-state chain. A two-sided linear-series coding sends it to Haar measure on the torus, and every second step gives the specified cat map.
 
-The finite-window construction gives an exponentially small mean error for a bounded function of independent innovations. In a window of radius m, blocks of length 6m have conditionally independent interiors after their separators are fixed. The two separator contributions to the conditional variance telescope. This permits a first independent-sum Gaussian coupling conditionally on the separators and a second coupling for independent Gaussian mixtures. Zaitsev’s statement of Sakhanenko’s theorem supplies the exponential maximal estimate in each application. Choosing m proportional to log(2 + L) gives the displayed squared cost. Conditional sampling recovers the actual Haar point from its finite observation vector.
+Group the reset variables in pairs. A reset in the first m positions of a window makes the retained central digits exact; the failure probability is q<sup>2m</sup>. Geometric series tails contribute O(q<sup>m</sup>). Conditional averaging gives centered approximants bounded by one on a single iid innovation space, with mean error at most (8πβ + 4) exp(−m log β), uniformly in time and window width. This is the independent construction already recorded in [the strong-approximation audit, §2](../research/manuscripts/AUDIT_A_STRONG_APPROXIMATION.md), now adopted by reader revision 2. The frozen return-tower/CDKM presentation is retained as historical material; it is not an input to this route.
 
-[Cuny, Dedecker, Korepanov & Merlevède, §§2–3](https://arxiv.org/pdf/2307.12714v2#page=4)   ·   [Zaitsev, Theorem 1](https://arxiv.org/pdf/math/0304373v1#page=2)
+For a window of radius m, blocks of length 6m have conditionally independent interiors after their separators are fixed. The two separator contributions to the conditional variance telescope. A first Gaussian coupling is conditional on the separators; a second couples independent Gaussian mixtures. Zaitsev’s statement of Sakhanenko’s theorem supplies both exponential maximal estimates. Measurable selection as in El Karoui–Tan and regular conditional distributions attach these couplings while preserving the existing variables. Taking m proportional to log(2 + L) gives the displayed squared cost. Conditional sampling from the exact finite observation vector recovers a Haar point and its whole orbit law.
+
+[Zaitsev, Theorem 1](https://arxiv.org/pdf/math/0304373v1#page=2)   ·   [El Karoui–Tan, Theorem 2.23(ii)](https://arxiv.org/pdf/1310.3363v1#page=14)
 
 ## Using the coupling at diffusive times
 
@@ -54,7 +56,7 @@ The one-site conditional kernel attaches Wiener paths to the fast coordinates un
 One-site coupling and path comparison · 2 / 3
 
 H2PATH
-Research summary / 26 November 2026
+Research summary / 7 December 2026 / public-v3
 
 # Wiener reference dynamics and formal status
 
@@ -76,7 +78,7 @@ originalSupply_of_skeleton : oneSiteSkeletonApprox → OriginalSupply
 cat_lln_of_skeleton : oneSiteSkeletonApprox → catDynamicLLNTarget
 ```
 
-The first declaration supplies the mean-response, variance and time-oscillation conditions for the Wiener reference process. The next two retain the analytic input A. The paper proof of A uses the finite-window results of CDKM, Sakhanenko’s theorem as stated by Zaitsev, and the model-specific construction on page 2. A Lean proof term for A remains outstanding. The archive’s build and checker records give the scope of each machine run.
+The first declaration supplies the mean-response, variance and time-oscillation conditions for the Wiener reference process. The next two retain the analytic input A. Its paper proof here uses the direct reset construction, Sakhanenko’s theorem as stated by Zaitsev, measurable selection as in El Karoui–Tan, and regular conditional distributions. It has no CDKM or return-tower dependency. A Lean proof term for A remains outstanding. The frozen archive and its build/checker records are unchanged; this edition changes the exposition, not the scope of those machine runs.
 
 ## Comparison and review status
 

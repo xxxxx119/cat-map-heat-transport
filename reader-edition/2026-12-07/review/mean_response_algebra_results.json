@@ -1,0 +1,123 @@
+{
+  "scope": "Exact finite polynomial identity checks only; not a general proof or Lean replay",
+  "number_of_checks": 29,
+  "all_exact_zero": true,
+  "checks": [
+    {
+      "name": "N=3,d=-1: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=3,d=-1: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=3,d=0: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=3,d=1: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=3,d=1: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=3,d=2: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=3,d=2: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=3: weighted-energy",
+      "exact_zero": true
+    },
+    {
+      "name": "N=3: weighted-u",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4,d=-1: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4,d=-1: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4,d=0: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4,d=1: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4,d=1: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4,d=2: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4,d=2: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4: weighted-energy",
+      "exact_zero": true
+    },
+    {
+      "name": "N=4: weighted-u",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5,d=-1: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5,d=-1: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5,d=0: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5,d=1: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5,d=1: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5,d=2: virial-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5,d=2: cross-energy-generator",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5: weighted-energy",
+      "exact_zero": true
+    },
+    {
+      "name": "N=5: weighted-u",
+      "exact_zero": true
+    },
+    {
+      "name": "Green energy coefficient",
+      "exact_zero": true
+    },
+    {
+      "name": "Green transport coefficient",
+      "exact_zero": true
+    }
+  ]
+}

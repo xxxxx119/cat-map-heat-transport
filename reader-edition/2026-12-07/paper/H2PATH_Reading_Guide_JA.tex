@@ -1,0 +1,378 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=16pt]{geometry}
+\usepackage{fontspec}
+\IfFileExists{xeCJK.sty}{%
+  \usepackage{xeCJK}
+  \setmainfont{Latin Modern Roman}
+  \setsansfont{Latin Modern Sans}
+  \setCJKmainfont{Noto Serif CJK JP}
+  \setCJKsansfont{Noto Sans CJK JP}
+}{%
+  \setmainfont{Noto Serif CJK JP}
+  \setsansfont{Noto Sans CJK JP}
+  \XeTeXlinebreaklocale "ja"
+  \XeTeXlinebreakskip=0pt plus 1pt
+}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs,array,tabularx,enumitem,fancyhdr}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,urlcolor=MidnightBlue,breaklinks=true]{hyperref}
+\hypersetup{pdftitle={H2PATH 日本語読解・検証ガイド},pdfauthor={xxxxx119}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb T}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\sourcecommit}{7b7940cf05a8152726d69bdd2c58676ccf155ace}
+\newfontfamily\latinfont{Latin Modern Roman}
+\newcommand{\eng}[1]{{\small\latinfont\itshape #1}}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+\setlist{leftmargin=1.5em,itemsep=4pt,topsep=5pt}
+\renewcommand{\arraystretch}{1.15}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small H2PATH：日本語読解・検証ガイド}
+\fancyhead[R]{\small 2026年12月7日}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries 決定論的な回転から、熱の広がりへ}\\[5pt]
+{\large H2PATH の主張と証明を読むための日本語ガイド}\\[5pt]
+{\small 英文読者版2に付属する読解・検証ガイド（2026年12月7日）}
+\end{center}
+
+\section*{1．まず、どんな現象を調べているのか}
+
+輪につながれた \(N\) 個の振動子を考えます。それぞれに位置
+\(q_i\in\R^2\) と運動量 \(p_i\in\R^2\) があり、隣同士をつなぐ
+ばねと、各振動子を原点へ戻すばねが働きます。さらに、各場所の
+運動量の\textbf{向きだけを速く回す力}を加えます。
+
+回転するだけなら \(|p_i|\) は変わらず、その回転自体は運動エネルギーを
+増減させません。しかし、位置と運動量の向きが変われば、隣との間の
+エネルギー交換は変わります。この細かな運動を大きな空間・長い時間で
+見たとき、エネルギーの分布が熱方程式に従うか、という問いです。
+
+この回転を決めるのは、毎回独立に振る乱数ではありません。各場所に
+トーラス上の初期点 \(y_i\) を置き、
+\[
+ M=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad
+ \mathcal T(y)=My\pmod1,\qquad
+ b(y)=\sin\bigl(2\pi(y_1+2y_2)\bigr)
+\]
+を反復します。これが本研究で指定した \textbf{cat 写像}です。
+初期点が決まれば、その後の回転の列はすべて決まります。
+確率が現れるのは、初期点と振動子の初期状態に分布を与えるためです。
+
+一つの場所のエネルギーは
+\[
+ e_i=\frac12\left\{|p_i|^2+|q_i-q_{i-1}|^2+\omega^2|q_i|^2\right\},
+ \qquad \omega>0.
+\]
+中央の項は隣とのばね、最後の項は原点へ戻すばねのエネルギーです。
+全体のエネルギーを \(\sum_i e_i=N\) と固定するので、
+\[
+ \pi_N(t)=\frac1N\sum_i e_i\bigl(z(N^2t)\bigr)\,\delta_{i/N}
+\]
+は質量が一の分布になります。\(\delta_{i/N}\) は位置 \(i/N\) に質量を
+置くという意味です。空間を輪の長さ一に縮め、物理時間 \(N^2t\) を
+新しい時間 \(t\) で観察しています。
+
+\textbf{本研究の主張は、この指定模型のエネルギー分布についての定理です。}
+一般の物質やすべての決定論的な力学系から熱方程式を導いた、という
+主張ではありません。以下では、まず結論の範囲を固定し、その後で
+「どこを検査すれば結論を疑えるか」が分かるように証明を説明します。
+
+\clearpage
+\section*{2．主張の正確な範囲}
+
+細かな回転が更新される時間幅を \(\varepsilon_N\) とします。
+各更新セルでの回転速度は \(\varepsilon_N^{-1/2}b\) です。
+全場所に共通する時計の位相 \(\sigma\in[0,1)\) を許し、
+物理時刻 \(s\) の反復番号は \(\lfloor\sigma+s/\varepsilon_N\rfloor\) です。
+
+定理候補は、\textbf{どの固定した \(\alpha>4\) に対しても}、
+\(0<\varepsilon_N\le N^{-\alpha}\) を満たすすべての列について、
+任意の有限時間 \(T\ge0\)、任意の許容誤差 \(a>0\) に対し
+\[
+ \Prob\!\left\{
+   \sup_{0\le t\le T}d_w\bigl(\pi_N(t),P_t^*\rho\bigr)>a
+ \right\}\longrightarrow0
+ \qquad(N\longrightarrow\infty)
+\]
+が成り立つ、というものです。\(P_t^*\rho\) は初期分布 \(\rho\) から
+始まる周期熱方程式
+\[
+ \partial_t\mathcal E=2D(\omega)\partial_u^2\mathcal E,\qquad
+ D(\omega)=\frac{2}{\,2+\omega^2+\omega\sqrt{\omega^2+4}\,}
+\]
+の解です。初期分布は滑らかな密度に限らず、確率測度として扱います。
+\(d_w\) は正弦・余弦で測った差を、和が収束する重みで足す距離です。
+この距離による収束は、連続な試験関数で分布を観測したときの弱収束と
+一致します。
+
+\subsection*{必要な初期条件}
+\begin{enumerate}
+\item 全エネルギーは、平均だけでなく各標本で厳密に \(N\) です。
+\item fast 初期点 \(y_i\) は各場所で独立な Haar 一様分布を持ち、
+振動子の初期状態 \(z_0\) 全体から独立です。
+\item 共通位相 \(\sigma\) は \(z_0,y\) に依存してかまいません。
+場所ごとに別々の位相を持つ模型は、この定理の範囲ではありません。
+\item 初期エネルギー分布の期待値が \(\rho\) に弱収束します。
+また、ある固定の微分回数 \(m_0\) に対する \(C^{m_0}\) 単位球上で、
+初期観測量の分散が一様に零へ収束します。
+\item \(w_0=H^{1/2}z_0\)、\(H=\operatorname{diag}(K,I)\)、
+\(K=-\Delta+\omega^2I\) としたエネルギー座標で、
+\[
+ \sup_{N\ge3}\ \sup_{|v|=1}\E|v^Tw_0|^4\le K_4<\infty
+\]
+を要求します。これは全方向に共通の第四モーメント条件です。
+\end{enumerate}
+
+初期の振動子を Gaussian、平衡状態、等方的、場所ごとに独立とは
+仮定しません。例えば左半分の初期密度を \(3/2\)、右半分を \(1/2\) に
+する非一様な初期法も公開原稿に構成されています。そこでの第一正弦係数
+\(1/\pi\) は\textbf{極限プロファイル}の値です。
+
+結論の確率は、時計も含めた元の cat 模型の法則で取ります。
+また、\(\varepsilon_N=e^{-N}\) や \(e^{-N^2}\) を除外しません。
+指数 \(\alpha=4\) の端点や、それより小さい指数の成立は主張していません。
+
+\clearpage
+\section*{3．証明は、どの三つの仕事をつないでいるのか}
+
+\subsection*{第一の仕事：一つの cat 軌道を Brownian 運動に近づける}
+一つの場所について
+\(S_k(y)=\sum_{\ell=0}^{k-1}b(\mathcal T^\ell y)\) とします。
+必要なのは中心極限定理だけでなく、同じ確率空間に置いた Haar 点 \(Y\)
+と標準 Brownian 運動 \(W\) の間の、次の評価です。
+\[
+ \E\max_{0\le k\le L}
+       \left|S_k(Y)-\frac{W(k)}{\sqrt2}\right|^2
+ \le C\,[1+\log(2+L)]^4.
+\]
+一つの定数 \(C\) がすべての整数 \(L\ge0\) で使えます。
+ただし結合の仕方は \(L\) ごとに変わってよく、\(Y\) と \(W\) を独立に
+するわけではありません。どちらの周辺法則も指定どおりに保ちます。
+
+改訂版では独立な乱数による reset と幾何級数の打切りから有限窓近似を
+直接証明します。条件付き分散のずれを処理した後の Gaussian 結合は
+二段階で使い、Zaitsev が再掲する Sakhanenko の独立和の定理を引用します。
+有限窓の段階に CDKM や Young の定理は使いません。異なる時刻 \(i\ne j\) に対する
+\(\E b(\mathcal T^iy)b(\mathcal T^jy)=0\) という直交性だけでは、
+この最大二乗評価は得られません。
+
+\subsection*{第二の仕事：その誤差を、元の振動子の観測誤差へ戻す}
+回転角を積分した入力を \(v_i(s)\)、Brownian 側を
+\(\bar v_i(s)=B_i(s)/\sqrt2\) とします。
+格子間の補間も含めると、\(S=N^2T\) と
+\(\Lambda=1+\log(2+N^2T/\varepsilon)\) に対して
+\[
+ \frac1N\sum_i\E\sup_{s\le S}|v_i(s)-\bar v_i(s)|^2
+ \le C\varepsilon\Lambda^4
+\]
+となります。次に各運動量と一緒に回る座標へ移すと、比較対象は通常の
+線形 ODE になり、エネルギー座標でその発展行列は直交行列になります。
+差の積分公式を使って、先に経路ごとの時間最大を抑え、その後で初期法の
+期待値を取ります。この順序が重要です。
+
+得られる最終的な経路比較は
+\[
+ \E\sup_{t\le T}|Y_N^{\rm cat}(t,\varphi)-Y_N^{\rm ref}(t,\varphi)|^2
+ \le C_{\omega,T,K_4}\|\varphi\|_\infty^2
+                N^4\varepsilon\Lambda^4.
+\]
+物理時間の長さ \(N^2T\) を二乗するので \(N^4\) が現れます。
+場所については最大でなく平均を使い、余分な \(N\) を払わない構成です。
+共通時計の元の条件付き法則も戻しています。
+
+\subsection*{第三の仕事：参照模型自身が熱方程式へ近づくと示す}
+Brownian 回転で駆動する参照模型について、次頁の平均・分散・時間変動の
+三評価を証明します。これと上の比較を合成すると、
+\(N^4\varepsilon\Lambda^4\) が消える \(\alpha>4\) の範囲で結論に届きます。
+全 \(\varepsilon\) 域については対数を定数扱いせず、誤差式の単調性を
+確認しています。指数四はこの比較法の費用であり、物理的な最良値という
+主張ではありません。
+
+\clearpage
+\section*{4．「期待値が熱になる」だけでは、なぜ足りないのか}
+
+同じ平均を持つ確率変数でも、実際の値は大きく散らばることがあります。
+さらに、各固定時刻で散らばりが小さくても、長い区間のどこかで短い
+大きな変動が起こる可能性は、それだけでは排除できません。
+そのため参照模型では、次の三つを別々に示します。
+
+\subsection*{平均：全エネルギー殻の初期状態で同じ熱係数になる}
+正弦・余弦の一つのモード \(\varphi(u)=\sin(ku)\) または \(\cos(ku)\)
+を固定します。参照側のエネルギー観測を \(Y_N(t,\varphi)\) とすると、
+\[
+ \sup_{\varepsilon>0}\sup_{z:E_N(z)=N}\sup_{t\le T}
+ \left|\E_z^\varepsilon Y_N(t,\varphi)
+             -e^{-2Dk^2t}Y_N(0,\varphi)\right|\longrightarrow0 .
+\]
+これは、初期法で平均した後だけの主張ではありません。
+\textbf{各初期状態に共通の評価}です。
+
+英文の平均応答の章では、位置相関と運動量相関の時間積分を導入し、
+二つの具体的な二次観測量に生成子を作用させます。そこから離散の
+三項漸化式が出ます。pinning による \(2+\omega^2>2\) を使ってこれを
+解き、Green 関数
+\[
+ g(d)=\frac{\chi^{|d|}}{\omega\sqrt{\omega^2+4}},\qquad
+ \chi=\frac{2+\omega^2-\omega\sqrt{\omega^2+4}}2
+\]
+から \(D\) を同定します。「局所平衡になったはずだ」と仮定する代わりに、
+必要な時間積分の置換を証明している箇所です。
+
+\subsection*{分散：初期状態を固定した平均からのずれが消える}
+元の許容初期法で平均した評価は、各固定終端において
+\[
+ \E\left[
+  \bigl(Y_N(t,\varphi)-\E[Y_N(t,\varphi)\mid Z_0]\bigr)^2
+ \right]\le\frac{6K_4}{N}.
+\]
+ここは\textbf{初期法で平均した条件付き分散}です。全ての確定初期状態に
+一様な分散評価とは読み替えません。
+二次観測量を後退半群で動かして得たマルチンゲールと、行列交換子の
+散逸恒等式により、時間積分の費用を抑えます。初期第四モーメントと
+低い階数の交換子が、次元の費用を制御します。
+
+\subsection*{時間変動：一つの前進マルチンゲールで区間全体を抑える}
+固定終端ごとの後退マルチンゲールを並べても、終端時刻についての
+マルチンゲールにはなりません。時間最大には、エネルギー電流の恒等式から
+\textbf{別の、一つの前進マルチンゲール}を構成します。
+有限時間格子で最大不等式を適用し、経路の連続性で全時刻へ移します。
+
+短い時間幅 \(h\) の変動は、小さいドリフト、\(O(1/N)\) の端点補正、
+このマルチンゲール最大で抑えられます。有限個の時刻での収束と、
+時間変動の評価を合成して初めて、\(\sup_{t\le T}\) の収束になります。
+最後に有限個の Fourier モードを処理し、残りの重みの和を小さくして
+分布全体の距離へ戻します。
+
+\clearpage
+\section*{5．専門家が反対側から調べるなら、どこを見るか}
+
+以下は、正しさを信じるためのチェック数ではありません。
+\textbf{一つでも破れていれば、どの結論が止まるか}を明確にする読書案内です。
+各項は英文本文で式を追えるようにしています。
+
+\begin{enumerate}
+\item \textbf{一サイトの強近似は、実際に必要な強さか。}\\
+概収束や分布収束でなく、有限時間の最大誤差の二乗期待値が必要です。
+有限窓幅、時間長 \(L\)、条件付けた分離部分の値によって定数が
+増大していないかを確認します。二段の結合の独立性・中心化・分散を
+別々に点検し、最後に元の Haar 点を復元できるかまで追います。
+
+\item \textbf{比較で、初期法や時計の法則を変更していないか。}\\
+位相零の driver pair と初期 slow 状態との独立性を使って比較します。
+時計がそれらに依存していても、帰還評価が成り立つかを確認します。
+Brownian のマルチンゲール計算に、cat の未来情報を加えた
+フィルトレーションを使ってはいけません。
+
+\item \textbf{時間最大と期待値の順番を守っているか。}\\
+\(\sup_t\E|X_t|^2\) と \(\E\sup_t|X_t|^2\) は別の量です。
+比較の経路ごとの上界と、参照側の前進マルチンゲールを、
+それぞれどの段階で使ったかを確認します。
+
+\item \textbf{保存則と係数が整合するか。}\\
+試験関数を定数一にすると経験エネルギーは常に一、比較誤差は零です。
+初期時刻と長さ零の結合も較正になります。
+Brownian の角度増分の分散 \(h/2\) から、生成子の回転係数 \(1/4\)、
+最終の熱係数 \(2D\) へ、係数を追います。
+
+\item \textbf{平均応答の一様性をどこで得ているか。}\\
+平均だけは全初期殻に一様です。Green 関数の議論では、固定した有限個の
+ずれ \(d\) の評価を、全ずれの一様評価にすり替えていないか確認します。
+英文はまず有限回の漸化式を反復し、その後で \(N\) を大きく取ります。
+
+\item \textbf{最後の費用を元の観測量へ戻しているか。}\\
+時間、場所、補間、時計、Fourier の残りを含めて評価します。
+途中のよい評価だけで最終定理を結論しないこと、
+全 \(0<\varepsilon\le N^{-\alpha}\) を本当に扱っていることを確認します。
+\end{enumerate}
+
+\subsection*{形式証明が担う範囲}
+公開された Lean 証明の最終境界は、概略次の二行です。
+\[
+ \text{参照模型の平均・分散・時間変動は証明済み},\qquad
+ \text{一サイト強近似 A}\ \Longrightarrow\ \text{元の cat LLN}.
+\]
+A そのものの Lean 証明項はありません。A は、引用定理と模型固有の構成を
+用いた紙上証明の検討対象です。Lean の条件付き定理がビルドできたことは、
+その入力 A の証明でも、新規性の証明でもありません。
+また、本ガイドは既存の形式証明記録を説明するもので、その全ビルドを
+ここで再実行したという報告ではありません。
+
+\clearpage
+\section*{6．英文本文の読み方と、証拠の所在}
+
+\subsection*{最初に全体をつかむ順序}
+まず \eng{The model, initial laws, and main statement} で仮定を、
+\eng{Proof strategy and the quantities that must vanish} で入力と費用を
+確認します。その後は
+\eng{From the one-site coupling to the physical chain}、
+\eng{Closing the dynamic limit and returning to the cat law}
+の順に、強近似 A から最終結論への接続を追えます。
+
+\subsection*{自分の専門から深く検査する順序}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}p{.25\textwidth}X@{}}
+\toprule
+関心・専門 & まず読む英文の章と、確認する接続\\
+\midrule
+力学系・強近似 &
+\eng{A finite-horizon strong approximation for the cat orbit}。
+有限窓、条件付き分散、二段の Gaussian 結合、Haar 法則への帰還。\\
+確率過程・散逸 &
+\eng{The Wiener reference process: fluctuations and time regularity}。
+実際のゲージ解への Dynkin 公式、後退観測量の分散、前進電流補正の時間最大。\\
+流体極限・平均応答 &
+\eng{The mean response: identifying the heat coefficient}。
+二次観測量の正確な恒等式、誤差の一様性、Green 関数、熱係数。\\
+定理の全体監査 &
+\eng{Closing the dynamic limit and returning to the cat law} と
+\eng{Where a reviewer can check the argument}。
+全仮定、残った引用入力、元の周辺法則、形式証明との対応。\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+本文は通常の数学記号で読めます。具体的な式を疑う段階で、付録の対応表から
+元の原稿や形式証明へ移れます。例えば「この reset 構成では時刻・窓幅に
+一様な誤差評価が確認できない」「この条件付けでは独立性が失われる」という指摘は、
+その一か所だけでも有用な検証になります。
+
+\subsection*{固定した資料と、この読者版の違い}
+\begin{itemize}
+\item 読者版2（\texttt{public-v3}）の DOI：\\
+\url{https://doi.org/10.5281/zenodo.24942107}
+\item 公開リポジトリ：\\
+\url{https://github.com/xxxxx119/cat-map-heat-transport}
+\item この読者版が参照した GitHub の固定コミット：\\
+\href{https://github.com/xxxxx119/cat-map-heat-transport/tree/7b7940cf05a8152726d69bdd2c58676ccf155ace}{\texttt{7b7940cf05a8152726d69bdd2c58676ccf155ace}}
+\end{itemize}
+
+今回の読者版2は、有限窓の証明を直接 reset 構成へ差し替えた
+\texttt{public-v3} です。以前の読者版は
+\href{https://doi.org/10.5281/zenodo.24849389}{\texttt{public-v2}}、最初の固定版は
+2026年11月30日の \href{https://doi.org/10.5281/zenodo.24657701}{\texttt{public-v1}} として保持しています。
+旧読者版と凍結された主証明は CDKM・Young
+の帰還塔経路を使います。今回採用した直接証明は、凍結監査稿
+\href{https://github.com/xxxxx119/cat-map-heat-transport/blob/7b7940cf05a8152726d69bdd2c58676ccf155ace/research/manuscripts/AUDIT_A_STRONG_APPROXIMATION.md}{\texttt{AUDIT\_A\_STRONG\_APPROXIMATION.md}}
+の第2節に由来します。元の固定原稿・証明ソース・検証記録は保持しています。
+
+reset による有限窓、Sakhanenko--Zaitsev の結合定理、El Karoui--Tan の
+可測選択、正則条件付き分布の正確な依存は、
+英文本文と出典対応表にあります。CLO の期待値定理との違いも、模型と
+結論を分けて説明しています。
+
+\textbf{本資料と研究記録は AI 支援で作成されています。}
+有限検算、形式証明、引用照合はそれぞれ異なる証拠です。独立した専門家の
+査読と一般的な優先権の確認は済んでいません。この読者版は、仮定から結論までを
+人が追い、疑わしい接続を特定できるようにするためのものです。
+\end{document}

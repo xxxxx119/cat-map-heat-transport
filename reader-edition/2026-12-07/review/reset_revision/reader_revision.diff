@@ -1,0 +1,505 @@
+--- before/paper/H2PATH_Reader_Edition.tex
++++ after/paper/H2PATH_Reader_Edition.tex
+@@ -45,12 +45,12 @@
+ \pagestyle{fancy}
+ \fancyhf{}
+ \fancyhead[L]{\small H2PATH: reader edition}
+-\fancyhead[R]{\small 5 December 2026}
++\fancyhead[R]{\small 7 December 2026}
+ \fancyfoot[C]{\thepage}
+ \renewcommand{\headrulewidth}{0.3pt}
+ \title{A dynamic law of large numbers for heat transport under cat-map forcing\\[5pt]\large A mathematical exposition for independent review}
+ \author{xxxxx119}
+-\date{Reader edition 1 --- 5 December 2026}
++\date{Reader edition 2 --- working revision, 7 December 2026}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+@@ -59,7 +59,7 @@
+ \noindent\textbf{Reading convention.} All arguments needed to follow the proof are expressed below in mathematical notation. Lean identifiers occur only in the verification appendix. The external inputs are stated where used and collected in the source map. No knowledge of a proof assistant is required.
+ 
+ \medskip
+-\noindent\textbf{Version.} The mathematical source is the frozen H2PATH record \cite{H2PATHArchive}. This new exposition is a review draft; it is not the PDF stored under the original version DOI.
++\noindent\textbf{Version.} This unpublished working revision replaces the finite-window proof in \S4.1 by a direct reset construction from the frozen H2PATH record \cite{H2PATHArchive}. It preserves the theorem and the later proof. The published reader edition remains available under \href{https://doi.org/10.5281/zenodo.24849389}{public-v2}; this revised PDF has not yet been added to that record.
+ \tableofcontents
+ \clearpage
+ \input{sections/model_strategy}
+--- before/paper/references.tex
++++ after/paper/references.tex
+@@ -1,12 +1,5 @@
+ \begin{thebibliography}{10}
+ \addcontentsline{toc}{section}{References}
+-
+-\bibitem{CDKM2024}
+-C. Cuny, J. Dedecker, A. Korepanov and F. Merlev\`ede,
+-\emph{Rates in almost sure invariance principle for nonuniformly hyperbolic maps},
+-2024 version.
+-\href{https://arxiv.org/abs/2307.12714v2}{arXiv:2307.12714v2}.
+-In particular, \S\S2--3, Theorem 2.4 and Propositions 3.5, 3.7, 3.8.
+ 
+ \bibitem{Zaitsev2003}
+ A. Yu. Zaitsev,
+@@ -15,13 +8,6 @@
+ \href{https://arxiv.org/abs/math/0304373v1}{arXiv:math/0304373v1}.
+ Theorem 1, printed p.~108, states the independent-sum result of Sakhanenko
+ used here.
+-
+-\bibitem{Young1998}
+-L.-S. Young,
+-\emph{Statistical properties of dynamical systems with some hyperbolicity},
+-Annals of Mathematics \textbf{147} (1998), 585--650.
+-\href{https://cims.nyu.edu/~lsy/papers/towers-billiards.pdf}{Author's version}.
+-See \S6.1, Theorem 4.
+ 
+ \bibitem{ET2013}
+ N. El Karoui and X. Tan,
+--- before/paper/H2PATH_Reading_Guide_JA.tex
++++ after/paper/H2PATH_Reading_Guide_JA.tex
+@@ -34,7 +34,7 @@
+ \pagestyle{fancy}
+ \fancyhf{}
+ \fancyhead[L]{\small H2PATH：日本語読解・検証ガイド}
+-\fancyhead[R]{\small 2026年12月5日}
++\fancyhead[R]{\small 2026年12月7日}
+ \fancyfoot[C]{\thepage}
+ \renewcommand{\headrulewidth}{0.3pt}
+ 
+@@ -42,7 +42,7 @@
+ \begin{center}
+ {\LARGE\bfseries 決定論的な回転から、熱の広がりへ}\\[5pt]
+ {\large H2PATH の主張と証明を読むための日本語ガイド}\\[5pt]
+-{\small 英文読者版に付属する、独立検討用の解説}
++{\small 英文読者版・改訂2に付属する、未公開の検討用草稿}
+ \end{center}
+ 
+ \section*{1．まず、どんな現象を調べているのか}
+@@ -159,10 +159,10 @@
+ ただし結合の仕方は \(L\) ごとに変わってよく、\(Y\) と \(W\) を独立に
+ するわけではありません。どちらの周辺法則も指定どおりに保ちます。
+ 
+-原稿では有限窓による近似を作り、条件付き分散のずれを処理して、
+-独立列に対する Gaussian 結合を二段階で使います。
+-CDKM の有限窓に関する結果と、Zaitsev が再掲する Sakhanenko の
+-独立和の定理は、ここでの引用入力です。異なる時刻 \(i\ne j\) に対する
++改訂版では独立な乱数による reset と幾何級数の打切りから有限窓近似を
++直接証明します。条件付き分散のずれを処理した後の Gaussian 結合は
++二段階で使い、Zaitsev が再掲する Sakhanenko の独立和の定理を引用します。
++有限窓の段階に CDKM や Young の定理は使いません。異なる時刻 \(i\ne j\) に対する
+ \(\E b(\mathcal T^iy)b(\mathcal T^jy)=0\) という直交性だけでは、
+ この最大二乗評価は得られません。
+ 
+@@ -357,12 +357,12 @@
+ \href{https://github.com/xxxxx119/cat-map-heat-transport/tree/7b7940cf05a8152726d69bdd2c58676ccf155ace}{\texttt{7b7940cf05a8152726d69bdd2c58676ccf155ace}}
+ \end{itemize}
+ 
+-DOI は2026年11月30日の \texttt{public-v1} を指します。
+-この日本語ガイドと英文読者版は、保存済み資料を読みやすく組み直した
+-\textbf{別の検討用草稿}であり、その DOI に収録された版そのものではありません。
+-元の固定原稿・証明ソース・検証記録は保持しています。
+-
+-帰還構造、CDKM の有限窓、Sakhanenko の結合定理、可測選択の正確な依存は、
++上の DOI は2026年11月30日の \texttt{public-v1} を指します。
++前回の読者版は \href{https://doi.org/10.5281/zenodo.24849389}{\texttt{public-v2}} に
++公開されています。今回の改訂2は、有限窓の証明を直接 reset 構成へ差し替えた
++\textbf{未公開の作業版}です。元の固定原稿・証明ソース・検証記録は保持しています。
++
++reset による有限窓、Sakhanenko の結合定理、可測選択の正確な依存は、
+ 英文本文と出典対応表にあります。CLO の期待値定理との違いも、模型と
+ 結論を分けて説明しています。
+ 
+--- before/paper/sections/model_strategy.tex
++++ after/paper/sections/model_strategy.tex
+@@ -103,7 +103,7 @@
+  d_w\bigl(\pi_N^{\rm cat}(t),P_t^*\rho\bigr)>a\right\}
+  \longrightarrow0.
+ \end{equation}
+-The probability is taken under the original joint law, including its common phase. The proof uses the external finite-window and independent-sum coupling results stated in the strong-approximation section.
++The probability is taken under the original joint law, including its common phase. The proof uses the explicit finite-window construction and the cited independent-sum coupling theorem in the strong-approximation section.
+ \end{theorem}
+ 
+ The common phase is one scalar, not one phase per site. The scale condition includes arbitrarily small positive $\varepsilon_N$, in particular exponential and super-exponential choices. No bound of the form $\log(1/\varepsilon_N)=O(\log N)$ is imposed.
+--- before/paper/sections/strong_approximation.tex
++++ after/paper/sections/strong_approximation.tex
+@@ -55,155 +55,131 @@
+ processes for all times are realized on the same space.
+ \end{lemma}
+ 
+-We use the finite-window results of Cuny, Dedecker, Korepanov and
+-Merlev\`ede~\cite[\S\S2--3]{CDKM2024}, abbreviated CDKM in this section. The
+-application below identifies the return partition and its measure; it does not
+-infer the lemma from the almost sure invariance principle stated later in that
+-paper. Readers interested first in the coupling can proceed to
+-\S\ref{sa:independent} after noting precisely the four conclusions in
+-\eqref{sa:window-bound}.
+-
+-\subsubsection*{A concrete return model for the specified map}
++For this particular map, the finite-window input has an elementary
++construction. We first realize a stationary digit chain by independent resets,
++identify its torus image as Haar, and then erase the remote past and future
++at an exponentially small cost.
++
++\subsubsection*{Independent resets and the exact Haar orbit}
+ 
+ Put $\beta=(1+\sqrt5)/2$, $q=\beta^{-1}$, $r=-q$, and
+-$D=\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)$, so $D^2=M$.
+-Consider the stationary two-state Markov chain with transition matrix
++$D=\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)$, so that
++$q+q^2=1$ and $D^2=M$. On $\Omega=[0,1)^{\Z}$ with product Lebesgue measure,
++let $U_n$ be the coordinate variables. A reset occurs when $U_n<q$.
++For each $n$, the probability that no reset occurs at any $k\le n$ is
++$\lim_{a\to\infty}(1-q)^a=0$. On the shift-invariant Borel set of probability
++one where every time has a preceding reset, define
++\[
++ R_n=\max\{k\le n:U_k<q\},\qquad d_n=(n-R_n)\bmod2.
++\]
++Set all digits to zero on its null complement. On the full-measure set,
++$\{R_n=k\}$ is specified by $U_k<q$ and $U_{k+1},\ldots,U_n\ge q$;
++the digits are therefore measurable and commute with shifts. Almost surely they obey
++\[
++ d_n=\begin{cases}0,&U_n<q,\\1-d_{n-1},&U_n\ge q.\end{cases}
++\]
++Since $U_n$ is independent of the preceding uniforms, this is the stationary
++two-state Markov chain with transition matrix and stationary probabilities
+ \[
+  P=\begin{pmatrix}q&q^2\\1&0\end{pmatrix},\qquad
+  \pi_0=\frac1{1+q^2},\quad \pi_1=\frac{q^2}{1+q^2}.
+ \]
+-It is reversible, since $\pi_0q^2=\pi_1$. For a two-sided sample $(d_n)$ define
++It is reversible, since $\pi_0q^2=\pi_1$. Define the absolutely convergent
++series and linear map
+ \[
+  x_n=\sum_{a\ge0}d_{n+a}q^{a+1},\qquad
+  u_n=\sum_{a\ge1}d_{n-a}r^{a-1},\qquad
+  H(x,z)=\frac1{\sqrt5}(\beta x-rz,\ x-z).
+ \]
+-The series converge absolutely. Since $H(1,1)=(1,0)$ and
+-$H\operatorname{diag}(\beta,r)=DH$, their recurrences show that
++The recurrences $x_{n+1}=\beta x_n-d_n$ and
++$-u_{n+1}=r(-u_n)-d_n$, together with
++$H(1,1)=(1,0)$ and $H\operatorname{diag}(\beta,r)=DH$, show that
+ $y_n=H(x_n,-u_n)\pmod{\Z^2}$ satisfies $y_{n+1}=Dy_n$.
+ 
+-Here the invariant measure can be checked directly. Conditional on $d_n=i$,
+-the past and future are independent and $x_n,u_n$ are uniform on, respectively,
++The torus law can be checked directly. Conditional on $d_n=i$, the past and
++future are independent and $x_n,u_n$ are uniform on, respectively,
+ \[
+  I_0=[0,q],\ I_1=[q,1],\qquad
+  U_0=[-1,\beta],\ U_1=[-1,q].
+ \]
+ Indeed, $x_n=q(d_n+x_{n+1})$ gives the partitions
+-$I_0=qI_0\cup qI_1$ and $I_1=q(1+I_0)$, whose length ratios are $q,q^2$.
+-Reversibility and $u_n=d_{n-1}+ru_{n-1}$ similarly give
+-$U_0=rU_0\cup(1+rU_1)$ and $U_1=rU_0$. These uniform laws solve the conditional
+-recurrences; contraction by $q$ proves uniqueness of their solutions.
+-The two rectangles $I_i\times(-U_i)$ have areas $\beta$ and $q$, total
+-$\sqrt5$, and their stationary weights have exactly that ratio.
+-The density on their union is therefore $1/\sqrt5$.
+-As $|\det H|=1/\sqrt5$, the image measure on the torus is absolutely
+-continuous with respect to Haar and is $D$-invariant. Every nonzero integer
+-frequency has an infinite orbit under $D^{\mathsf T}$; the Fourier criterion
+-therefore gives Haar ergodicity. An invariant absolutely continuous
+-probability measure consequently equals Haar. In particular $(b(y_{2i}))$
+-has precisely the required cat-orbit law.
+-
+-This description also gives an almost everywhere one-to-one coding. The two
+-images under $H$ have unit density before the lattice quotient. Their
+-pushforward density is the integer-valued number of interior preimages and
+-equals one almost everywhere. The interval partitions above recover each
+-successive or preceding digit uniquely away from their endpoints. Remove the
+-boundaries and all their forward and backward images. On the resulting
+-invariant Borel set of full measure, the physical point and its full digit
+-sequence determine one another.
+-
+-Fix a sufficiently large integer $B$. At physical time $k$ use the word state
+-$w_k=(d_{2k-B},\ldots,d_{2k+B})$. Its evolution drops two digits and appends
+-two digits, and is a finite-state Markov chain. It is irreducible; inserting a
+-long string of zeros connects any two allowed words. The all-zero word $w_*$
+-has a one-step self-loop of positive probability $q^2$. Points in a common
+-word state have diameter at most $C_Hq^B$, by the tails of the two coordinate
+-series. Choose $B$ so that this diameter is bounded by $\delta$, where
+-\[
+- 0<\delta<\tfrac12,\qquad (1+\|M\|_{\op})\delta<1.
+-\]
+-Let $Y_*=\{w_0=w_*\}$, let $h$ be its first positive return time under $M$,
+-and partition it by the complete finite return word, including all intermediate
+-word states. Write $F=M^h$ for the induced map. Its invariant probability is
+-normalized Haar on $Y_*$. The first-return tower reconstructs Haar: each point
+-is located above its last return, and the normalization is
+-$\E(h\mid Y_*)=1/\mathrm{Haar}(Y_*)$. There are $a>0$ and an integer $d$
+-such that the chance of hitting $w_*$ in the next $d$ steps, from any word
+-state, is at least $a$. Repeating this bound gives an exponential tail for $h$.
+-
+-The metric assumptions of CDKM are particularly transparent for this
+-partition. If two points follow the same return word of length $h$, let $v_i$
+-be the shortest lift of their torus difference at time $i$, $0\le i\le h$.
+-All these differences have norm at most $\delta$.
+-The vector $Mv_i-v_{i+1}$ is integral and has norm less than one, hence is zero.
+-Thus the lifts satisfy $v_{i+1}=Mv_i$ throughout the entire return.
+-With $\lambda=(3+\sqrt5)/2$ and the orthogonal stable and unstable
+-projections $P_s,P_u$ of the symmetric matrix $M$,
+-\begin{equation}\label{sa:lifts}
+- v_i=M^iP_sv_0+M^{-(h-i)}P_uv_h,
+- \qquad |v_i|\le\lambda^{-i}|v_0|+\lambda^{-(h-i)}|v_h|.
+-\end{equation}
+-In particular $d(M^iy,M^iz)\le d(y,z)+d(Fy,Fz)$, which is CDKM's condition
+-(2.2). If the first $s$ return words agree, apply the same calculation to
+-their concatenation. Since each return lasts at least one step, at the $j$th
+-return, $0\le j\le s$, it gives
+-\[
+- d(F^jy,F^jz)\le\delta\bigl(\lambda^{-j}+\lambda^{-(s-j)}\bigr).
+-\]
+-For $j>s$ or $s=0$ use the bounded diameter of the torus; for $s=\infty$
+-pass to the limit along finite common words. These statements are exactly
+-CDKM's condition (2.1), with $\gamma=\lambda^{-1}$ and an enlarged fixed
+-constant.
+-
+-Declare two points in the base equivalent when their future return words
+-agree. These are stable leaves by \eqref{sa:lifts}, and every return branch
+-is saturated by such leaves. At each return the Markov state is $w_*$, so the
+-successive return words are independent with their common first-return law
+-$(p_a)$. The stable quotient is the one-sided Bernoulli shift on these words.
+-The inverse branch which prefixes $a$ has Jacobian $p_a$ with respect to the
+-quotient probability measure; in particular its logarithmic distortion is
+-zero. The realized two-sided return codes form a Borel set: concatenate the
+-words, compute the point from the convergent coordinate series, and require
+-that this point lies in the recurrent base and recodes to the original word
+-sequence. Each requirement is Borel and there are only countably many of them.
+-This checks the coding measurability as well as the full-branch and measure
+-conditions in CDKM \S2.1.1.
+-
+-The first-return tower is itself a Markov-shift tower in the sense of CDKM
+-\S2.1.2. Its physical projection is Lipschitz in the tower separation metric:
+-when $s$ successive return words agree in both directions at a common height,
+-the current points are separated from both ends of the common segment by at
+-least $s-1$ physical steps, and \eqref{sa:lifts} bounds their distance by
+-$2\delta\lambda^{1-s}$. Unequal heights or immediate disagreement have
+-symbolic distance one and use the torus diameter bound. The self-loop at
+-$w_*$ ensures that the roof heights have greatest common divisor one. Thus
+-the renewal chain used below is aperiodic. No unverified removal of a tower
+-period is needed for this chosen partition. Young's Anosov construction
+-\cite[\S6.1, Theorem~4]{Young1998} provides a general alternative source of a
+-return model; the explicit choice above fixes the details needed here.
+-
+-\begin{proof}[Completion of Lemma~\ref{sa:window} from the cited results]
+-CDKM Theorem~2.4 supplies a measure-preserving Lipschitz tower representation
+-from the preceding return data; the explicit Markov-shift tower just described
+-can also be used directly. CDKM \S\S3.2--3.4 realize its stationary orbit
+-through a stationary renewal chain with independent innovations. The next
+-innovation is independent of the previous states and innovations. Proposition
+-3.5(4) turns the exponential roof tail into an exponential meeting-time tail.
+-
+-To specify the window construction, fix $i,m$, keep the chain and its
+-innovations through time $i+m$, and replace all later innovations by an
+-independent copy with the same law. Average the observable of this spliced
+-trajectory over the new future, obtaining $X_{m,i}$ in CDKM's notation.
+-Then set
+-\[
+- X_i^{(m)}=\E[X_{m,i}\mid\xi_{i-m},\ldots,\xi_{i+m}].
+-\]
+-The spliced trajectory has the original stationary law, so this operation
+-preserves the zero mean. Conditional expectation preserves the bound one.
+-CDKM Proposition~3.8(2), using Proposition~3.7(2), gives the last inequality
+-in \eqref{sa:window-bound} with a positive exponential constant. The
+-construction is shift-covariant on one two-sided innovation space, which
+-supplies the same function $G_m$ at every time. This proves all assertions.
++$I_0=qI_0\cup qI_1$ and $I_1=q(1+I_0)$, with the transition weights $q,q^2$.
++Reversibility and $u_n=d_{n-1}+ru_{n-1}$ give
++$U_0=rU_0\cup(1+rU_1)$ and $U_1=rU_0$, with the same weights.
++These uniform distributions solve the conditional recurrences. Iterating
++either recurrence contracts the dependence on a bounded terminal value by
++$q^a$, proving uniqueness and hence the asserted laws of the series.
++The rectangles $I_i\times(-U_i)$ have areas $\beta$ and $q$; their stationary
++weights divided by their areas both equal $1/\sqrt5$. As
++$|\det H|=1/\sqrt5$, the image torus law $\mu$ is absolutely continuous
++with respect to Haar. Stationarity makes it $D$-invariant.
++For every integer frequency $k$, $\widehat\mu(k)=\widehat\mu(D^{\mathsf T}k)$.
++Every nonzero integer frequency has an infinite $D^{\mathsf T}$-orbit,
++since no positive power of $D$ has eigenvalue one. That orbit has an
++unbounded subsequence, so the Riemann--Lebesgue lemma makes its common
++Fourier coefficient zero. Thus $\mu$ is Haar. On this one space,
++\[
++ X_i=b(y_{2i})=b(M^iy_0),\qquad i\in\Z,
++\]
++has the full required orbit law, with zero mean and absolute value at most one.
++Only a measurable factor to the torus is used; an inverse coding is unnecessary.
++
++\begin{proof}[Proof of Lemma~\ref{sa:window}]
++Pair the uniforms into iid standard Borel innovations
++$\xi_i=(U_{2i},U_{2i+1})$. Fix $i\in\Z$, $m\ge1$, and write $n=2i$.
++The window $(\xi_{i-m},\ldots,\xi_{i+m})$ consists of exactly the uniforms
++$U_{n-2m},\ldots,U_{n+2m+1}$.
++Start a provisional chain with $\widehat d_{n-2m-1}=0$ and apply the same
++reset rule across that window. Let $E_{i,m}$ be the event that a reset occurs
++at one of the $m$ positions $n-2m,\ldots,n-m-1$. Then
++\begin{equation}\label{sa:reset-tail}
++ \Pp(E_{i,m}^{\mathrm c})=(1-q)^m=q^{2m}.
++\end{equation}
++On $E_{i,m}$ the two chains agree after the first such reset, in particular
++throughout $[n-m,n+m]$. Form the window-measurable quantities
++\[
++ \widehat x=\sum_{a=0}^{m}\widehat d_{n+a}q^{a+1},\qquad
++ \widehat u=\sum_{a=1}^{m}\widehat d_{n-a}r^{a-1},\qquad
++ V_{i,m}=b\bigl(H(\widehat x,-\widehat u)\bmod\Z^2\bigr).
++\]
++They use only the prescribed uniforms, and $|V_{i,m}|\le1$. On $E_{i,m}$,
++\[
++ |x_n-\widehat x|\le\frac{q^{m+2}}{1-q},\qquad
++ |u_n-\widehat u|\le\frac{q^m}{1-q}.
++\]
++For this observable $(1,2)H(x,-u)=\beta x+qu$. The Lipschitz bound for sine
++therefore gives $|X_i-V_{i,m}|\le4\pi\beta q^m$ on $E_{i,m}$.
++On its complement use the bound two, obtaining
++\begin{equation}\label{sa:reset-approx}
++ \E|X_i-V_{i,m}|\le4\pi\beta q^m+2q^{2m}.
++\end{equation}
++
++For clarity, the conditional averages can all use one Borel function at each
++width. Regard $X_0$ as a bounded Borel function $F$ of the paired product
++sequence, with one-coordinate law $\nu=\mathrm{Leb}_{[0,1)^2}$, and set
++\[
++ G_m(z)=\int F(z\oplus v)\,
++       \nu^{\otimes(\Z\setminus[-m,m])}(\dd v).
++\]
++Here $z\oplus v$ inserts the fixed window $z$ into the outside sequence.
++Parameter integration makes $G_m$ Borel and bounded by one. Product
++independence and shift covariance show that
++$X_i^{(m)}=G_m(\xi_{i-m},\ldots,\xi_{i+m})$ is a version of
++$\E[X_i\mid\xi_{i-m},\ldots,\xi_{i+m}]$ for every $i$. These countably many
++identities hold simultaneously almost surely, and Fubini gives
++$\E X_i^{(m)}=\E X_i=0$. Since $V_{i,m}$ is window-measurable,
++conditional Jensen and \eqref{sa:reset-approx} yield
++\begin{align*}
++ \E|X_i-X_i^{(m)}|
++ &\le2\E|X_i-V_{i,m}|\\
++ &\le8\pi\beta q^m+4q^{2m}
++ \le(8\pi\beta+4)e^{-m\log\beta}.
++\end{align*}
++Thus \eqref{sa:window-bound} holds with
++$C_0=8\pi\beta+4$ and $c_0=\log\beta$, independent of $i,m$.
++The construction takes place on the same stationary space for all times and
++widths. No return partition, tower, or invariance principle is needed for
++this finite-window lemma.
+ \end{proof}
+ 
+ \subsection{The independent-sum theorem and its uniform scale}
+--- before/paper/sections/review_appendix.tex
++++ after/paper/sections/review_appendix.tex
+@@ -55,10 +55,10 @@
+ \eqref{rf:current-identity}, and Theorem~\ref{mr:theorem}.
+ These computations identify both the heat coefficient and the fluctuation
+ control for the actual Wiener process.
+-\item Read Section~\ref{sa:section} with the cited CDKM and Zaitsev
+-statements available. The sensitive steps are the return partition,
+-the conditional variance telescoping, and the two different independent
+-sequences to which Sakhanenko is applied.
++\item Read Section~\ref{sa:section} with Zaitsev's independent-sum theorem
++available. Check the reset construction, exact Haar law, and common-space
++finite-window estimate, followed by the conditional variance telescoping and
++the two different independent sequences to which Sakhanenko is applied.
+ \end{enumerate}
+ 
+ The following are useful attempts to falsify the proof, not substitutes
+@@ -86,10 +86,11 @@
+ \begin{center}
+ \small\texttt{7b7940cf05a8152726d69bdd2c58676ccf155ace}.
+ \end{center}
+-Its mathematical files agree with the frozen public record
+-\cite{H2PATHArchive}; the later repository revision adds publication links
+-and navigation. The following map gives convenient entry points, rather
+-than requiring the reader to reconstruct the research chronology.
++The theorem and the downstream arguments are those of the frozen public
++record \cite{H2PATHArchive}. Reader revision 2 adopts the direct reset
++construction already recorded in the strong-approximation audit, \S2,
++in place of revision 1's return-tower presentation. The following map gives
++entry points into that record; it does not change the archived sources.
+ 
+ \begin{longtable}{>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.70\textwidth}}
+ \toprule
+@@ -102,10 +103,10 @@
+ One-site coupling &
+ \sourcefile{research/manuscripts/H2PATH_PC_AUDIT_1_proof.md}{PC audit,
+ finite-window and finite-memory argument};
+-\sourcefile{research/manuscripts/AUDIT_A_STRONG_APPROXIMATION.md}{detailed
+-strong-approximation audit};
+-\sourcefile{research/A_CITATION_AUDIT.md}{chosen return partition and
+-citation conditions}.\\[4pt]
++\sourcefile{research/manuscripts/AUDIT_A_STRONG_APPROXIMATION.md}{strong-approximation
++audit, \S2: direct reset and Haar construction}.
++The earlier \sourcefile{research/A_CITATION_AUDIT.md}{return-tower citation audit}
++is retained as historical material.\\[4pt]
+ Two independent-sum applications &
+ \sourcefile{references/Zaitsev_Theorem_1_crosswalk.md}{Zaitsev theorem
+ crosswalk}, with the cited theorem stated in
+@@ -128,14 +129,13 @@
+ \bottomrule
+ \end{longtable}
+ 
+-The external analytic inputs for the one-site result are:
+-the CDKM finite-window representation and meeting-time estimates, the
+-independent-sum strong approximation stated by Zaitsev, and measurable
+-selection/disintegration for the coupling constructions. Each is stated
+-or identified at its use. The proof does not replace their hypotheses by
+-the name of a general invariance principle. Young's theorem is recorded
+-as an alternative source of a return model; the adopted argument verifies
+-one concrete return structure.
++The finite-window input is proved directly by the reset construction.
++The remaining cited inputs for the one-site result are the independent-sum
++strong approximation stated by Zaitsev and measurable selection/disintegration
++for the coupling constructions, together with standard elementary probability
++and Fourier facts. Each is stated or identified at its use. The adopted
++finite-window proof has no CDKM or Young dependency; the historical sources
++retain the alternative return-tower route.
+ 
+ The reference section uses standard finite-dimensional stochastic calculus,
+ conditional restarting under independent Brownian increments, and the
+--- before/notes/REPRODUCE_READER_EDITION.md
++++ after/notes/REPRODUCE_READER_EDITION.md
+@@ -46,3 +46,9 @@
+ ## Editorial verification record
+ 
+ `review/document_checks.json` records the source labels, citations, PDF page counts, text extraction, page-boundary checks, and LaTeX warning scan. `review/visual_check.txt` records the human-facing visual inspection of rendered pages. `review/source_preservation.json` records comparison of all 334 pinned original source files with a fresh archive download. These are separate from mathematical peer review.
++
++## Reader edition 2 checks
++
++`review/reset_revision/reset_algebra_check.py` and its JSON output record exact algebra, finite reset-synchronization diagnostics, and preservation of the frozen source tree and downstream proof. The preservation part needs the baseline files in the local working copy; those historical backup files are not duplicated in the small review package. The JSON record states the checked scope. The finite reset checks are not a proof of Haar law or the final dynamic LLN.
++
++This is an unpublished working revision dated 7 December 2026. GitHub, Zenodo, and the email thread were not changed. The source and log records from the previous edition remain distinguishable from the new document builds.
+--- before/notes/README_READER_EDITION.md
++++ after/notes/README_READER_EDITION.md
+@@ -1,6 +1,6 @@
+ # H2PATH — human-readable review edition
+ 
+-Reader edition 1 · 5 December 2026
++Reader edition 2 · unpublished working revision · 7 December 2026
+ 
+ ## 日本語
+ 
+@@ -8,14 +8,16 @@
+ 
+ 最初に読むファイルは次の二つです。
+ 
+-- **H2PATH_Reader_Edition.pdf（英文・30頁）**：模型、初期仮定、主定理、引用する強近似、経路比較、参照模型、熱係数、最終接続を一冊にまとめています。数学者の検討用です。
++- **H2PATH_Reader_Edition.pdf（英文・30頁）**：模型、初期仮定、主定理、一サイト強近似、経路比較、参照模型、熱係数、最終接続を一冊にまとめています。数学者の検討用です。
+ - **H2PATH_Reading_Guide_JA.pdf（日本語・6頁）**：物理的な問い、証明の三段階、平均と分散と時間最大を分ける理由、検査すべき箇所を説明します。
+ 
+ 英文論文の付録 B に、読む順序、引用先、固定版の対応原稿、Lean の正確な境界を記しています。Lean のコードを先に読む必要はありません。編集可能な LaTeX 原稿は `paper/`、組版の再現方法は `REPRODUCE.md` にあります。
+ 
+ ### 今回の版の位置づけ
+ 
+-元の模型・初期法・共通時計・すべての固定 α > 4・すべての正の ε_N ≤ N^(−α) という範囲を維持しています。強近似 A は CDKM と Zaitsev が記載する Sakhanenko の定理を用いた紙上の論証です。A の Lean 証明項は未完です。既存の形式証明の最終境界は `oneSiteSkeletonApprox → catDynamicLLNTarget` のままです。
++元の模型・初期法・共通時計・すべての固定 α > 4・すべての正の ε_N ≤ N^(−α) という範囲を維持しています。§4.1 の有限窓近似を、保存済み監査稿にも記録されていた直接 reset 構成に差し替えました。時刻・窓幅に一様な定数と共通の Borel 関数を明記し、この部分の CDKM・Young 依存を除きました。§4.2–4.4 と §§5–8 は変更していません。強近似 A の後段では、Zaitsev が記載する Sakhanenko の定理と可測選択・条件付き分布を引き続き使います。A の Lean 証明項は未完です。既存の形式証明の最終境界は `oneSiteSkeletonApprox → catDynamicLLNTarget` のままです。
++
++この改訂はまだ GitHub・Zenodo に反映しておらず、メールも送っていません。公開済み読者版は https://doi.org/10.5281/zenodo.24849389 にあります。
+ 
+ この版の作成時に新しい Lean ビルドや専門家査読は行っていません。文書検査と有限代数検算の記録は `review/` にあり、いずれも一般証明の正しさを認証するものではありません。研究と本書の作成には AI を使用しています。
+ 
+@@ -25,7 +27,7 @@
+ 
+ The paper can be read without knowledge of Lean. Appendix B maps its arguments to the pinned research sources and identifies sensitive steps. Editable LaTeX sources are included in `paper/`.
+ 
+-This is a new review draft, not a replacement for the frozen Zenodo publication. No new Lean build or external expert review was performed for this edition. The one-site strong approximation is presented as a cited mathematical argument and remains unformalized. The archived final formal implication is still:
++This unpublished working revision replaces the finite-window proof in §4.1 by the elementary reset route already recorded in the frozen research audit. It supplies the exact common-space construction, a Borel window function, and constants uniform in time and window width. The later strong-coupling and transfer arguments are unchanged. CDKM and Young are no longer inputs to the adopted finite-window proof; Sakhanenko–Zaitsev and measurable gluing remain. The published reader edition is still the one at https://doi.org/10.5281/zenodo.24849389. No email or public upload was made for this revision. No new Lean build or external expert review was performed. The one-site strong approximation remains unformalized. The archived final formal implication is still:
+ 
+ ```
+ oneSiteSkeletonApprox → catDynamicLLNTarget

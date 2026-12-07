@@ -1,0 +1,915 @@
+{
+  "title": "Exact bounded diagnostics for the elementary reset finite-window construction",
+  "checked_at_utc": "2026-12-07T14:21:25.313033+00:00",
+  "python_version": "3.12.16",
+  "sympy_version": "1.14.0",
+  "script_sha256": "3b4f5deced43178cf9a1143de16b2c142b76fa62ce9a9832ecf667befeb18672",
+  "scope": "Exact algebra, exhaustive binary reset schedules for m=1,2,3, and source-preservation comparisons. No simulation or distributional inference.",
+  "summary": {
+    "passed": true,
+    "preservation_status": "checked",
+    "check_count": 67,
+    "passed_check_count": 67,
+    "failed_check_count": 0,
+    "check_counts_by_group": {
+      "quadratic_field": 7,
+      "markov_chain": 6,
+      "linear_map": 6,
+      "interval_recurrences": 16,
+      "rectangle_weights": 6,
+      "error_coefficients": 4,
+      "reset_enumeration": 12,
+      "preservation": 10
+    },
+    "exact_scalar_equation_count": 69,
+    "reset_schedules_enumerated": 17472,
+    "starting_digit_cases_enumerated": 34944,
+    "early_reset_starting_digit_cases_checked": 30272,
+    "retained_index_comparisons": 208576,
+    "reset_violations": 0
+  },
+  "checks": [
+    {
+      "group": "quadratic_field",
+      "name": "q is strictly between zero and one",
+      "passed": true
+    },
+    {
+      "group": "quadratic_field",
+      "name": "beta > 1 and r < 0",
+      "passed": true
+    },
+    {
+      "group": "quadratic_field",
+      "name": "q + q^2 = 1",
+      "passed": true,
+      "left": "-1/2 + (-1/2 + sqrt(5)/2)**2 + sqrt(5)/2",
+      "right": "1",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "quadratic_field",
+      "name": "beta q = 1",
+      "passed": true,
+      "left": "(-1/2 + sqrt(5)/2)*(1/2 + sqrt(5)/2)",
+      "right": "1",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "quadratic_field",
+      "name": "1 - q = q^2",
+      "passed": true,
+      "left": "3/2 - sqrt(5)/2",
+      "right": "(-1/2 + sqrt(5)/2)**2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "quadratic_field",
+      "name": "beta = 1 + q",
+      "passed": true,
+      "left": "1/2 + sqrt(5)/2",
+      "right": "1/2 + sqrt(5)/2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "quadratic_field",
+      "name": "D^2 = M",
+      "passed": true,
+      "left": "Matrix([[2, 1], [1, 1]])",
+      "right": "Matrix([[2, 1], [1, 1]])",
+      "scalar_equations": 4,
+      "exact_residuals": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "markov_chain",
+      "name": "reset rule has the stated transition matrix",
+      "passed": true,
+      "left": "Matrix([[-1/2 + sqrt(5)/2, 3/2 - sqrt(5)/2], [1, 0]])",
+      "right": "Matrix([[-1/2 + sqrt(5)/2, (-1/2 + sqrt(5)/2)**2], [1, 0]])",
+      "scalar_equations": 4,
+      "exact_residuals": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "markov_chain",
+      "name": "P has unit row sums",
+      "passed": true,
+      "left": "Matrix([[-1/2 + (-1/2 + sqrt(5)/2)**2 + sqrt(5)/2], [1]])",
+      "right": "Matrix([[1], [1]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "markov_chain",
+      "name": "stationary weights sum to one",
+      "passed": true,
+      "left": "(-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1) + 1/((-1/2 + sqrt(5)/2)**2 + 1)",
+      "right": "1",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "markov_chain",
+      "name": "pi P = pi",
+      "passed": true,
+      "left": "Matrix([[(-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1) + (-1/2 + sqrt(5)/2)/((-1/2 + sqrt(5)/2)**2 + 1), (-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1)]])",
+      "right": "Matrix([[1/((-1/2 + sqrt(5)/2)**2 + 1), (-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1)]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "markov_chain",
+      "name": "detailed balance",
+      "passed": true,
+      "left": "Matrix([[(-1/2 + sqrt(5)/2)/((-1/2 + sqrt(5)/2)**2 + 1), (-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1)], [(-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1), 0]])",
+      "right": "Matrix([[(-1/2 + sqrt(5)/2)/((-1/2 + sqrt(5)/2)**2 + 1), (-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1)], [(-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1), 0]])",
+      "scalar_equations": 4,
+      "exact_residuals": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "markov_chain",
+      "name": "pi_0 q^2 = pi_1",
+      "passed": true,
+      "left": "(-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1)",
+      "right": "(-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1)",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "linear_map",
+      "name": "H(1,1) = (1,0)",
+      "passed": true,
+      "left": "Matrix([[sqrt(5)*(-1/2 + sqrt(5)/2)/5 + sqrt(5)*(1/2 + sqrt(5)/2)/5], [0]])",
+      "right": "Matrix([[1], [0]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "linear_map",
+      "name": "H diag(beta,r) = D H",
+      "passed": true,
+      "left": "Matrix([[sqrt(5)*(1/2 + sqrt(5)/2)**2/5, sqrt(5)*(-1/2 + sqrt(5)/2)*(1/2 - sqrt(5)/2)/5], [sqrt(5)*(1/2 + sqrt(5)/2)/5, -sqrt(5)*(1/2 - sqrt(5)/2)/5]])",
+      "right": "Matrix([[sqrt(5)/5 + sqrt(5)*(1/2 + sqrt(5)/2)/5, -sqrt(5)/5 + sqrt(5)*(-1/2 + sqrt(5)/2)/5], [sqrt(5)*(1/2 + sqrt(5)/2)/5, sqrt(5)*(-1/2 + sqrt(5)/2)/5]])",
+      "scalar_equations": 4,
+      "exact_residuals": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "linear_map",
+      "name": "det H = -1/sqrt(5)",
+      "passed": true,
+      "left": "-sqrt(5)/5",
+      "right": "-sqrt(5)/5",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "linear_map",
+      "name": "abs(det H) = 1/sqrt(5)",
+      "passed": true,
+      "left": "sqrt(5)/5",
+      "right": "sqrt(5)/5",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "linear_map",
+      "name": "observable row (1,2) H(x,-u) has coefficients (beta,q)",
+      "passed": true,
+      "left": "Matrix([[sqrt(5)*(1/2 + sqrt(5)/2)/5 + 2*sqrt(5)/5, -sqrt(5)*(-1/2 + sqrt(5)/2)/5 + 2*sqrt(5)/5]])",
+      "right": "Matrix([[1/2 + sqrt(5)/2, -1/2 + sqrt(5)/2]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "linear_map",
+      "name": "coordinate recurrences give the torus orbit modulo an integer vector",
+      "passed": true,
+      "left": "Matrix([[sqrt(5)*(1/2 + sqrt(5)/2)*(-digit + x*(1/2 + sqrt(5)/2))/5 + sqrt(5)*(-1/2 + sqrt(5)/2)*(-digit + z*(1/2 - sqrt(5)/2))/5], [sqrt(5)*(-digit + x*(1/2 + sqrt(5)/2))/5 - sqrt(5)*(-digit + z*(1/2 - sqrt(5)/2))/5]])",
+      "right": "Matrix([[-digit + x*(sqrt(5)/5 + sqrt(5)*(1/2 + sqrt(5)/2)/5) + z*(-sqrt(5)/5 + sqrt(5)*(-1/2 + sqrt(5)/2)/5)], [sqrt(5)*x*(1/2 + sqrt(5)/2)/5 + sqrt(5)*z*(-1/2 + sqrt(5)/2)/5]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "q I0 endpoints",
+      "passed": true,
+      "left": "Matrix([[0], [(-1/2 + sqrt(5)/2)**2]])",
+      "right": "Matrix([[0], [(-1/2 + sqrt(5)/2)**2]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "q I1 endpoints",
+      "passed": true,
+      "left": "Matrix([[(-1/2 + sqrt(5)/2)**2], [-1/2 + sqrt(5)/2]])",
+      "right": "Matrix([[(-1/2 + sqrt(5)/2)**2], [-1/2 + sqrt(5)/2]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "q I0 and q I1 meet at a shared endpoint",
+      "passed": true,
+      "left": "(-1/2 + sqrt(5)/2)**2",
+      "right": "(-1/2 + sqrt(5)/2)**2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "q I0 union q I1 covers I0 endpoints",
+      "passed": true,
+      "left": "Matrix([[0], [-1/2 + sqrt(5)/2]])",
+      "right": "Matrix([[0], [-1/2 + sqrt(5)/2]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "q(1 + I0) = I1 endpoints",
+      "passed": true,
+      "left": "Matrix([[-1/2 + sqrt(5)/2], [-1/2 + (-1/2 + sqrt(5)/2)**2 + sqrt(5)/2]])",
+      "right": "Matrix([[-1/2 + sqrt(5)/2], [1]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "q I0 weight in I0 = q",
+      "passed": true,
+      "left": "(3/2 - sqrt(5)/2)/(-1/2 + sqrt(5)/2)",
+      "right": "-1/2 + sqrt(5)/2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "q I1 weight in I0 = q^2",
+      "passed": true,
+      "left": "(-2 + sqrt(5))/(-1/2 + sqrt(5)/2)",
+      "right": "(-1/2 + sqrt(5)/2)**2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "q(1+I0) weight in I1 = 1",
+      "passed": true,
+      "left": "1",
+      "right": "1",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "r U0 endpoints",
+      "passed": true,
+      "left": "Matrix([[(1/2 - sqrt(5)/2)*(1/2 + sqrt(5)/2)], [-1/2 + sqrt(5)/2]])",
+      "right": "Matrix([[-1], [-1/2 + sqrt(5)/2]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "1 + r U1 endpoints",
+      "passed": true,
+      "left": "Matrix([[(-1/2 + sqrt(5)/2)*(1/2 - sqrt(5)/2) + 1], [1/2 + sqrt(5)/2]])",
+      "right": "Matrix([[-1/2 + sqrt(5)/2], [1/2 + sqrt(5)/2]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "r U0 and 1+r U1 meet at a shared endpoint",
+      "passed": true,
+      "left": "-1/2 + sqrt(5)/2",
+      "right": "(-1/2 + sqrt(5)/2)*(1/2 - sqrt(5)/2) + 1",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "r U0 union (1+r U1) covers U0 endpoints",
+      "passed": true,
+      "left": "Matrix([[(1/2 - sqrt(5)/2)*(1/2 + sqrt(5)/2)], [1/2 + sqrt(5)/2]])",
+      "right": "Matrix([[-1], [1/2 + sqrt(5)/2]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "r U0 = U1 endpoints",
+      "passed": true,
+      "left": "Matrix([[(1/2 - sqrt(5)/2)*(1/2 + sqrt(5)/2)], [-1/2 + sqrt(5)/2]])",
+      "right": "Matrix([[-1], [-1/2 + sqrt(5)/2]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "r U0 weight in U0 = q",
+      "passed": true,
+      "left": "(1/2 + sqrt(5)/2)/(sqrt(5)/2 + 3/2)",
+      "right": "-1/2 + sqrt(5)/2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "1+r U1 weight in U0 = q^2",
+      "passed": true,
+      "left": "1/(sqrt(5)/2 + 3/2)",
+      "right": "(-1/2 + sqrt(5)/2)**2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "interval_recurrences",
+      "name": "r U0 weight in U1 = 1",
+      "passed": true,
+      "left": "1",
+      "right": "1",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "rectangle_weights",
+      "name": "rectangle zero has area beta",
+      "passed": true,
+      "left": "(-1/2 + sqrt(5)/2)*(sqrt(5)/2 + 3/2)",
+      "right": "1/2 + sqrt(5)/2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "rectangle_weights",
+      "name": "rectangle one has area q",
+      "passed": true,
+      "left": "(1/2 + sqrt(5)/2)*(3/2 - sqrt(5)/2)",
+      "right": "-1/2 + sqrt(5)/2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "rectangle_weights",
+      "name": "total rectangle area = sqrt(5)",
+      "passed": true,
+      "left": "(1/2 + sqrt(5)/2)*(3/2 - sqrt(5)/2) + (-1/2 + sqrt(5)/2)*(sqrt(5)/2 + 3/2)",
+      "right": "sqrt(5)",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "rectangle_weights",
+      "name": "pi_0 / area_0 = 1/sqrt(5)",
+      "passed": true,
+      "left": "1/((-1/2 + sqrt(5)/2)*(sqrt(5)/2 + 3/2)*((-1/2 + sqrt(5)/2)**2 + 1))",
+      "right": "sqrt(5)/5",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "rectangle_weights",
+      "name": "pi_1 / area_1 = 1/sqrt(5)",
+      "passed": true,
+      "left": "(-1/2 + sqrt(5)/2)**2/((1/2 + sqrt(5)/2)*(3/2 - sqrt(5)/2)*((-1/2 + sqrt(5)/2)**2 + 1))",
+      "right": "sqrt(5)/5",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "rectangle_weights",
+      "name": "stationary weights equal normalized rectangle areas",
+      "passed": true,
+      "left": "Matrix([[1/((-1/2 + sqrt(5)/2)**2 + 1), (-1/2 + sqrt(5)/2)**2/((-1/2 + sqrt(5)/2)**2 + 1)]])",
+      "right": "Matrix([[sqrt(5)*(-1/2 + sqrt(5)/2)*(sqrt(5)/2 + 3/2)/5, sqrt(5)*(1/2 + sqrt(5)/2)*(3/2 - sqrt(5)/2)/5]])",
+      "scalar_equations": 2,
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "group": "error_coefficients",
+      "name": "geometric-tail and sine coefficient = 4*pi*beta after factoring q^m",
+      "passed": true,
+      "left": "2*pi*(-1/2 + (-1/2 + sqrt(5)/2)**2*(1/2 + sqrt(5)/2) + sqrt(5)/2)/(3/2 - sqrt(5)/2)",
+      "right": "4*pi*(1/2 + sqrt(5)/2)",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "error_coefficients",
+      "name": "(1-q)^m = q^(2m) for m=1",
+      "passed": true,
+      "left": "3/2 - sqrt(5)/2",
+      "right": "(-1/2 + sqrt(5)/2)**2",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "error_coefficients",
+      "name": "(1-q)^m = q^(2m) for m=2",
+      "passed": true,
+      "left": "(3/2 - sqrt(5)/2)**2",
+      "right": "(-1/2 + sqrt(5)/2)**4",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "error_coefficients",
+      "name": "(1-q)^m = q^(2m) for m=3",
+      "passed": true,
+      "left": "(3/2 - sqrt(5)/2)**3",
+      "right": "(-1/2 + sqrt(5)/2)**6",
+      "scalar_equations": 1,
+      "exact_residuals": [
+        "0"
+      ]
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=1: paired window and retained index coverage",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=1: all schedules and both starting digits enumerated",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=1: early reset event counted exactly",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=1: every retained digit agrees on early-reset event",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=2: paired window and retained index coverage",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=2: all schedules and both starting digits enumerated",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=2: early reset event counted exactly",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=2: every retained digit agrees on early-reset event",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=3: paired window and retained index coverage",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=3: all schedules and both starting digits enumerated",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=3: early reset event counted exactly",
+      "passed": true
+    },
+    {
+      "group": "reset_enumeration",
+      "name": "m=3: every retained digit agrees on early-reset event",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "every archived snapshot file matches its before manifest hash",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "finite_window_lemma_statement_and_labels: byte-for-byte unchanged",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "entire_suffix_from_independent_sum_subsection: byte-for-byte unchanged",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "sections 5-8: path_comparison.tex byte-for-byte unchanged",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "sections 5-8: reference_fluctuations.tex byte-for-byte unchanged",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "sections 5-8: mean_response.tex byte-for-byte unchanged",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "sections 5-8: final_bridge.tex byte-for-byte unchanged",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "334 source files exist in baseline and current tree",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "source file path set is unchanged",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "name": "all source file SHA-256 hashes are unchanged",
+      "passed": true
+    }
+  ],
+  "reset_enumerations": [
+    {
+      "m": 1,
+      "n": 0,
+      "window_indices": [
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "early_reset_indices": [
+        -2
+      ],
+      "retained_indices": [
+        -1,
+        0,
+        1
+      ],
+      "schedule_count": 64,
+      "expected_schedule_count": 64,
+      "early_reset_schedule_count": 32,
+      "expected_early_reset_schedule_count": 32,
+      "no_early_reset_schedule_count": 32,
+      "starting_digit_cases": 128,
+      "early_reset_starting_digit_cases_checked": 64,
+      "retained_index_comparisons": 192,
+      "violation_count": 0,
+      "first_violations": []
+    },
+    {
+      "m": 2,
+      "n": 0,
+      "window_indices": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "early_reset_indices": [
+        -4,
+        -3
+      ],
+      "retained_indices": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "schedule_count": 1024,
+      "expected_schedule_count": 1024,
+      "early_reset_schedule_count": 768,
+      "expected_early_reset_schedule_count": 768,
+      "no_early_reset_schedule_count": 256,
+      "starting_digit_cases": 2048,
+      "early_reset_starting_digit_cases_checked": 1536,
+      "retained_index_comparisons": 7680,
+      "violation_count": 0,
+      "first_violations": []
+    },
+    {
+      "m": 3,
+      "n": 0,
+      "window_indices": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "early_reset_indices": [
+        -6,
+        -5,
+        -4
+      ],
+      "retained_indices": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "schedule_count": 16384,
+      "expected_schedule_count": 16384,
+      "early_reset_schedule_count": 14336,
+      "expected_early_reset_schedule_count": 14336,
+      "no_early_reset_schedule_count": 2048,
+      "starting_digit_cases": 32768,
+      "early_reset_starting_digit_cases_checked": 28672,
+      "retained_index_comparisons": 200704,
+      "violation_count": 0,
+      "first_violations": []
+    }
+  ],
+  "preservation": {
+    "manifest_count": 348,
+    "archive_sha256": "5e224279dde4375b86744f5fd4009803eb1e77ed6dddbcebcab6e408bf7af6ae",
+    "manifest_sha256": "d9b5937aa68355b00ad7363f8d751b89e8ce80dfb7d3232f8f6b2204bbc0a977",
+    "archive_file_count": 14,
+    "archive_manifest_mismatches": [],
+    "archive_current_comparison": [
+      {
+        "path": "paper/H2PATH_Reader_Edition.tex",
+        "status": "changed",
+        "before_sha256": "35565ba6b9c3d9aabc8a74af437e500966527c87e7e8c3750cd7349c404fe0e8",
+        "current_sha256": "61c99dd5621515ee5d4d683cbda6fd9248e32bbde729957923fff704bbca5f1d"
+      },
+      {
+        "path": "paper/references.tex",
+        "status": "changed",
+        "before_sha256": "9cb54ab3188a697e0159d786cba187eaf885f77b19ed461c710a6e1e3ac2a1a5",
+        "current_sha256": "5a482c68c0f16ef06fc33cb95f92c8da9e176d8429c14945897971dcb3f5b6dc"
+      },
+      {
+        "path": "paper/H2PATH_Reading_Guide_JA.tex",
+        "status": "changed",
+        "before_sha256": "fc2feaf9a559270b3ef52ff4de67ffa2eba10e376caf2c8edd228231bbe9d84c",
+        "current_sha256": "f868e6aa537d3256132e409870ff4e9a744320bb0b498537a006389e8916429d"
+      },
+      {
+        "path": "paper/sections/model_strategy.tex",
+        "status": "changed",
+        "before_sha256": "2918ad72d1ab2c6f75306a012ce04607d7b76636926218b599fad94569166de2",
+        "current_sha256": "4b6232bd04c754895598852bf94ac825d27b91c4b26ba6fcdb9f690cabc1d84a"
+      },
+      {
+        "path": "paper/sections/mean_response.tex",
+        "status": "unchanged",
+        "before_sha256": "539355d672ccbdbe6de90a10a5f502c487333d482c0160dcbe15b3684de5bc81",
+        "current_sha256": "539355d672ccbdbe6de90a10a5f502c487333d482c0160dcbe15b3684de5bc81"
+      },
+      {
+        "path": "paper/sections/strong_approximation.tex",
+        "status": "changed",
+        "before_sha256": "51055345e688808ec671cc227442db2de3c1345b0e2efce39fde788503be31fd",
+        "current_sha256": "cdc54d32a1e01ba8bced87af5425338ef0211c533009626aa5bbafeb13907afe"
+      },
+      {
+        "path": "paper/sections/final_bridge.tex",
+        "status": "unchanged",
+        "before_sha256": "a313a2527aea901206f496f4d9563d7f687f5c744fafb9f7ed57d43e7aaba0db",
+        "current_sha256": "a313a2527aea901206f496f4d9563d7f687f5c744fafb9f7ed57d43e7aaba0db"
+      },
+      {
+        "path": "paper/sections/reference_fluctuations.tex",
+        "status": "unchanged",
+        "before_sha256": "1c19661409617cce150ec4f84211bdb6ec36e78bbcd52cf98c26e02cc6ac6bcd",
+        "current_sha256": "1c19661409617cce150ec4f84211bdb6ec36e78bbcd52cf98c26e02cc6ac6bcd"
+      },
+      {
+        "path": "paper/sections/review_appendix.tex",
+        "status": "changed",
+        "before_sha256": "d23e912941dc8214f9a3f2940ac073a1b76506fcca1e7e9b819168e1da0d97dc",
+        "current_sha256": "efed5789f693ed3442bf49cb4022b4250d760c09540144c21f51ec4e2ee39e1d"
+      },
+      {
+        "path": "paper/sections/path_comparison.tex",
+        "status": "unchanged",
+        "before_sha256": "247c1da996773d2c69f8b517c2c4c3e27249b7e2e17e7ecd42e4b05dcbfbc0f7",
+        "current_sha256": "247c1da996773d2c69f8b517c2c4c3e27249b7e2e17e7ecd42e4b05dcbfbc0f7"
+      },
+      {
+        "path": "notes/REPRODUCE_READER_EDITION.md",
+        "status": "changed",
+        "before_sha256": "8eb1967763fd4e39425d84ad3aed64821805813ef4cf8b6193e2e46b9b80245c",
+        "current_sha256": "f5b4c2628b6fef709c2e661407aaa0a77aef5d04c0ff42a489fcc584e4329804"
+      },
+      {
+        "path": "notes/README_READER_EDITION.md",
+        "status": "changed",
+        "before_sha256": "b9a4d5744e46203564dfbd49ecac7a7e9159a69cd47828b00d60184e2a50475e",
+        "current_sha256": "c5659b7e4afbab47d1ce36e3f1998cb393afb121c1240079ff6a0b4145854f9c"
+      },
+      {
+        "path": "deliverables/H2PATH_Reader_Edition.pdf",
+        "status": "changed",
+        "before_sha256": "f5bfdf6964b18e1f1b0cd6341016af9b85961dc2c47537a7f0ffcf6e542cc8be",
+        "current_sha256": "34672cc5f09547ef3a08835233ac9fc354d3d17cc44445c152ea339d85c416e3"
+      },
+      {
+        "path": "deliverables/H2PATH_Reading_Guide_JA.pdf",
+        "status": "changed",
+        "before_sha256": "592cc8dc01e1755905940b329d2172ea8eede488f7a8b524196bcbf428a48c06",
+        "current_sha256": "196cc9eeff0b117ed05abeb41fba3f917ec028ccca925f3fa6181f458da5b71d"
+      }
+    ],
+    "strong_approximation_regions": {
+      "finite_window_lemma_statement_and_labels": {
+        "unchanged": true,
+        "before_bytes": 636,
+        "current_bytes": 636,
+        "before_sha256": "2061fe852e29fe3dd1bab76be31cadc3c727771c59469d4a313ac48df7a4c0bd",
+        "current_sha256": "2061fe852e29fe3dd1bab76be31cadc3c727771c59469d4a313ac48df7a4c0bd"
+      },
+      "entire_suffix_from_independent_sum_subsection": {
+        "unchanged": true,
+        "before_bytes": 13249,
+        "current_bytes": 13249,
+        "before_sha256": "cf621df39e28bec756f6c049317f6640dab4af6e43eb72c60f8a00c4c63a35d9",
+        "current_sha256": "cf621df39e28bec756f6c049317f6640dab4af6e43eb72c60f8a00c4c63a35d9"
+      }
+    },
+    "sections_5_to_8": [
+      {
+        "path": "paper/sections/path_comparison.tex",
+        "unchanged": true,
+        "sha256": "247c1da996773d2c69f8b517c2c4c3e27249b7e2e17e7ecd42e4b05dcbfbc0f7"
+      },
+      {
+        "path": "paper/sections/reference_fluctuations.tex",
+        "unchanged": true,
+        "sha256": "1c19661409617cce150ec4f84211bdb6ec36e78bbcd52cf98c26e02cc6ac6bcd"
+      },
+      {
+        "path": "paper/sections/mean_response.tex",
+        "unchanged": true,
+        "sha256": "539355d672ccbdbe6de90a10a5f502c487333d482c0160dcbe15b3684de5bc81"
+      },
+      {
+        "path": "paper/sections/final_bridge.tex",
+        "unchanged": true,
+        "sha256": "a313a2527aea901206f496f4d9563d7f687f5c744fafb9f7ed57d43e7aaba0db"
+      }
+    ],
+    "source_tree": {
+      "baseline_file_count": 334,
+      "current_file_count": 334,
+      "matching_file_count": 334,
+      "missing_files": [],
+      "added_files": [],
+      "changed_files": [],
+      "comparison_method": "Current SHA-256 hashes against before_hashes.json; source files are not included in before.zip."
+    },
+    "status": "checked"
+  },
+  "limitations": [
+    "The finite enumeration checks only m=1,2,3 at representative index n=0 and both possible preceding digits. It is not a proof for all widths or of a stationary two-sided process.",
+    "The symbolic identities and interval weights do not prove conditional uniform laws, uniqueness of the conditional distribution recurrences, Haar pushforward, or the Riemann-Lebesgue argument.",
+    "Measurability, simultaneous conditional-expectation versions, Fubini, and the general exponential L1 bound require the written proof; they are not certified by this script.",
+    "The error-coefficient check verifies the displayed algebraic constant only, not the probability argument around it.",
+    "Preservation checks concern the bytes or SHA-256 hashes read at this run; they do not reverify the preserved mathematics, compile Lean, or rebuild PDFs.",
+    "The source tree is checked against before_hashes.json; source contents need not be included in before.zip.",
+    "If the snapshot inputs are absent or --skip-preservation is requested, preservation is marked not_rerun and successful algebra checks make no preservation claim."
+  ]
+}

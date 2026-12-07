@@ -1,0 +1,145 @@
+{
+  "edition": "Reader edition 2 — 7 December 2026",
+  "version": "public-v3",
+  "date": "2026-12-07",
+  "doi": "10.5281/zenodo.24942107",
+  "scope": "File identity, not mathematical validity",
+  "source_commit": "7b7940cf05a8152726d69bdd2c58676ccf155ace",
+  "files": [
+    {
+      "path": "H2PATH_Reader_Edition.pdf",
+      "bytes": 520859,
+      "sha256": "2facba7fea36ad0feb5cec9f0c5e88c089a106f9f65c115b10c770209f9f94d0"
+    },
+    {
+      "path": "H2PATH_Reading_Guide_JA.pdf",
+      "bytes": 240006,
+      "sha256": "bf7655eac3f59d611af604b9828bd4742e7c1d74103db8e398ea96326edb5903"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5363,
+      "sha256": "02cf6e33c493e26eabb8c5c042386c9264e9bd4c22f6a5c7b8ea107f36d3388d"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 3658,
+      "sha256": "86ca84d082f671f660d48b35ca1d83051d2d82691065587a26171c07cde03361"
+    },
+    {
+      "path": "paper/H2PATH_Reader_Edition.tex",
+      "bytes": 4756,
+      "sha256": "89761748241936c60718ad46c171fefb5f7084f1cc2663bbadf87bdc23b2735b"
+    },
+    {
+      "path": "paper/H2PATH_Reading_Guide_JA.tex",
+      "bytes": 20421,
+      "sha256": "ed0d886e5c96405708539b48328ecf06e8c5d067f58960eec7597da298294f81"
+    },
+    {
+      "path": "paper/references.tex",
+      "bytes": 1378,
+      "sha256": "5a482c68c0f16ef06fc33cb95f92c8da9e176d8429c14945897971dcb3f5b6dc"
+    },
+    {
+      "path": "paper/sections/final_bridge.tex",
+      "bytes": 5228,
+      "sha256": "a313a2527aea901206f496f4d9563d7f687f5c744fafb9f7ed57d43e7aaba0db"
+    },
+    {
+      "path": "paper/sections/mean_response.tex",
+      "bytes": 13002,
+      "sha256": "539355d672ccbdbe6de90a10a5f502c487333d482c0160dcbe15b3684de5bc81"
+    },
+    {
+      "path": "paper/sections/model_strategy.tex",
+      "bytes": 10823,
+      "sha256": "4b6232bd04c754895598852bf94ac825d27b91c4b26ba6fcdb9f690cabc1d84a"
+    },
+    {
+      "path": "paper/sections/path_comparison.tex",
+      "bytes": 8398,
+      "sha256": "247c1da996773d2c69f8b517c2c4c3e27249b7e2e17e7ecd42e4b05dcbfbc0f7"
+    },
+    {
+      "path": "paper/sections/reference_fluctuations.tex",
+      "bytes": 16930,
+      "sha256": "1c19661409617cce150ec4f84211bdb6ec36e78bbcd52cf98c26e02cc6ac6bcd"
+    },
+    {
+      "path": "paper/sections/review_appendix.tex",
+      "bytes": 9121,
+      "sha256": "2524998077f46c31c199ce63a96ac0aeb2a4a2aeb5521c5b9f75f7df0a77dba9"
+    },
+    {
+      "path": "paper/sections/strong_approximation.tex",
+      "bytes": 21931,
+      "sha256": "cdc54d32a1e01ba8bced87af5425338ef0211c533009626aa5bbafeb13907afe"
+    },
+    {
+      "path": "review/H2PATH_Reader_Edition.log",
+      "bytes": 32163,
+      "sha256": "c3ab70b2b3fb33904d61732e5ae5ca306eb6f864e4ad4254ef866ffe321e3fb8"
+    },
+    {
+      "path": "review/H2PATH_Reading_Guide_JA.log",
+      "bytes": 26236,
+      "sha256": "a76f451a1665efc59d7b77aca3c2fa41e8a0ed7c6c872145f207ebbda5e7b195"
+    },
+    {
+      "path": "review/READER_EDITION_NOTES.md",
+      "bytes": 5784,
+      "sha256": "4416661e87d4d4feaf906785212fa6cf3a22979451afbcac31df359ad1c26998"
+    },
+    {
+      "path": "review/document_checks.json",
+      "bytes": 1085,
+      "sha256": "5a933e4d216f090bc65ecd9a119449104fd441cf8f972331faad1ab40c1d818e"
+    },
+    {
+      "path": "review/mean_response_algebra_check.py",
+      "bytes": 3998,
+      "sha256": "ebde3dc7eeb3b660c9279016fd66ba9bcf85191ee72edc545481a80be2e95ebc"
+    },
+    {
+      "path": "review/mean_response_algebra_results.json",
+      "bytes": 2533,
+      "sha256": "56e3681aca362f2c0b6e80f964bae8c6b546a203a0444d80304f2d2dead48623"
+    },
+    {
+      "path": "review/reset_revision/reader_revision.diff",
+      "bytes": 30583,
+      "sha256": "4503c67579688d6c19c91644316cf5d37c61576110b3d941384e4f1af6a7b7a3"
+    },
+    {
+      "path": "review/reset_revision/reset_algebra_check.py",
+      "bytes": 18159,
+      "sha256": "3b4f5deced43178cf9a1143de16b2c142b76fa62ce9a9832ecf667befeb18672"
+    },
+    {
+      "path": "review/reset_revision/reset_algebra_results.json",
+      "bytes": 28028,
+      "sha256": "2a1980d3fdff386376cdb72a6df0855fab30a685d642273922db3396e0fe3088"
+    },
+    {
+      "path": "review/source_preservation.json",
+      "bytes": 240,
+      "sha256": "675e1e8b9d84297a890703677c9fc5474c86d424d0afced384c58913e4541897"
+    },
+    {
+      "path": "review/visual_check.txt",
+      "bytes": 2241,
+      "sha256": "654c9a55bab6cfe9a064b1fa1497ef7cf97324c3eec51ae01f1e9a282ad4f367"
+    },
+    {
+      "path": "source_receipt.json",
+      "bytes": 388,
+      "sha256": "9cd6f8c58399d710d04dd06e2bbee259bd4d815c97d1e988146d980dfa78b87a"
+    },
+    {
+      "path": "verify_manifest.py",
+      "bytes": 861,
+      "sha256": "ad541e98d8298d2f486775bfc01d8ec7bec99d85adc2736765eef963507d2e8a"
+    }
+  ]
+}

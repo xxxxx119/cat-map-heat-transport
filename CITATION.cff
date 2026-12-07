@@ -1,14 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite the versioned Zenodo reader edition (public-v2) using preferred-citation. The DOI identifies the frozen GitHub snapshot, not subsequent branch changes. Independent expert review and priority assessment are pending."
+message: "Please cite Reader edition 2 (public-v3) using preferred-citation. The DOI identifies this versioned release; earlier editions retain their own DOIs. Independent expert review and priority assessment are pending."
 title: "A dynamic law of large numbers for heat transport under cat-map forcing"
 authors:
   - name: "xxxxx119"
-version: "public-v2"
-commit: "8ad10e201594e642a07028941e1bf3b321814c0d"
-date-released: "2026-12-05"
-doi: "10.5281/zenodo.24849389"
+version: "public-v3"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24942107"
 repository-code: "https://github.com/xxxxx119/cat-map-heat-transport"
-repository-artifact: "https://doi.org/10.5281/zenodo.24849389"
+repository-artifact: "https://doi.org/10.5281/zenodo.24942107"
 url: "https://github.com/xxxxx119/cat-map-heat-transport"
 type: software
 preferred-citation:
@@ -17,6 +16,6 @@ preferred-citation:
   authors:
     - name: "xxxxx119"
   year: 2026
-  version: "public-v2"
-  doi: "10.5281/zenodo.24849389"
-  url: "https://doi.org/10.5281/zenodo.24849389"
+  version: "public-v3"
+  doi: "10.5281/zenodo.24942107"
+  url: "https://doi.org/10.5281/zenodo.24942107"
